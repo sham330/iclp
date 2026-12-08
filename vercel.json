@@ -1091,6 +1091,3016 @@
       "statusCode": 301
     },
     {
+      "source": "/courses/database-management-system/alation-data-catalog-training",
+      "destination": "/courses/database-management-system/alation-data-catalog-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/database-management-system/alation-data-catalog-training/",
+      "destination": "/courses/database-management-system/alation-data-catalog-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/oracle/oracle-r12-in-chennai",
+      "destination": "/courses/oracle/oracle-r12-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/oracle/oracle-r12-in-chennai/",
+      "destination": "/courses/oracle/oracle-r12-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap-courses/sap-fica-online-training-chennai",
+      "destination": "/courses/sap-courses/sap-fica-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap-courses/sap-fica-online-training-chennai/",
+      "destination": "/courses/sap-courses/sap-fica-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap-courses/sap-fico-bangalore",
+      "destination": "/courses/sap-courses/sap-fico-training-in-bangalore/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap-courses/sap-fico-bangalore/",
+      "destination": "/courses/sap-courses/sap-fico-training-in-bangalore/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/data-science-artificial-intelligence/data-science-course-online",
+      "destination": "/courses/data-science-artificial-intelligence/data-science-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/data-science-artificial-intelligence/data-science-course-online/",
+      "destination": "/courses/data-science-artificial-intelligence/data-science-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/database-management-system/bootstrap-course-training-in-chennai",
+      "destination": "/courses/database-management-system/bootstrap-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/database-management-system/bootstrap-course-training-in-chennai/",
+      "destination": "/courses/database-management-system/bootstrap-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/digital-marketing-business-tools/workday-payroll-training",
+      "destination": "/courses/digital-marketing-business-tools/workday-payroll-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/digital-marketing-business-tools/workday-payroll-training/",
+      "destination": "/courses/digital-marketing-business-tools/workday-payroll-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap-courses/sap-bpc",
+      "destination": "/courses/sap-courses/sap-bpc-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap-courses/sap-bpc/",
+      "destination": "/courses/sap-courses/sap-bpc-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/oracle/oracle-procure-to-pay",
+      "destination": "/courses/oracle/oracle-procure-to-pay-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/oracle/oracle-procure-to-pay/",
+      "destination": "/courses/oracle/oracle-procure-to-pay-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/oracle/oracle-customercare-in-chennai",
+      "destination": "/courses/oracle/oracle-customercare-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/oracle/oracle-customercare-in-chennai/",
+      "destination": "/courses/oracle/oracle-customercare-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/basic-web-designing-course-in-chennai",
+      "destination": "/courses/database-management-system/basic-web-designing-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/basic-web-designing-course-in-chennai/",
+      "destination": "/courses/database-management-system/basic-web-designing-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/database-management-system/tally-accounting-online-training",
+      "destination": "/courses/database-management-system/tally-accounting-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/database-management-system/tally-accounting-online-training/",
+      "destination": "/courses/database-management-system/tally-accounting-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/programming/c-cpp-programming-course-training-in-chennai",
+      "destination": "/courses/programming/c-cpp-programming-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/programming/c-cpp-programming-course-training-in-chennai/",
+      "destination": "/courses/programming/c-cpp-programming-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/programming/r-programming-online-training-in-chennai",
+      "destination": "/courses/programming/r-programming-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/programming/r-programming-online-training-in-chennai/",
+      "destination": "/courses/programming/r-programming-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/database-management-system/data-steward-training",
+      "destination": "/courses/database-management-system/data-steward-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/database-management-system/data-steward-training/",
+      "destination": "/courses/database-management-system/data-steward-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/networking/ccna-online-training-in-chennai",
+      "destination": "/courses/networking/ccna-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/networking/ccna-online-training-in-chennai/",
+      "destination": "/courses/networking/ccna-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/oracle-scm-near-me",
+      "destination": "/courses/oracle/oracle-scm-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/oracle-scm-near-me/",
+      "destination": "/courses/oracle/oracle-scm-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/coursedetails/R Programming",
+      "destination": "/courses/programming/r-programming-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/coursedetails/R Programming/",
+      "destination": "/courses/programming/r-programming-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/coursedetails/R%20Programming",
+      "destination": "/courses/programming/r-programming-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/coursedetails/R%20Programming/",
+      "destination": "/courses/programming/r-programming-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/cisco-ucs-training",
+      "destination": "/courses/cloud-computing-devops/cisco-ucs-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/cisco-ucs-training/",
+      "destination": "/courses/cloud-computing-devops/cisco-ucs-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/cloud-computing-devops/salesforce-online-training-in-chennai",
+      "destination": "/courses/cloud-computing-devops/salesforce-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/cloud-computing-devops/salesforce-online-training-in-chennai/",
+      "destination": "/courses/cloud-computing-devops/salesforce-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/crm-enterprise-solutions/appian-online-training",
+      "destination": "/courses/crm-enterprise-solutions/appian-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/crm-enterprise-solutions/appian-online-training/",
+      "destination": "/courses/crm-enterprise-solutions/appian-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/cybersecurity-ethical-hacking/cism-certification-online-training-in-chennai",
+      "destination": "/courses/cybersecurity-ethical-hacking/cism-certification-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/cybersecurity-ethical-hacking/cism-certification-online-training-in-chennai/",
+      "destination": "/courses/cybersecurity-ethical-hacking/cism-certification-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/data-science-artificial-intelligence/business-analyst-online-training",
+      "destination": "/courses/data-science-artificial-intelligence/business-analyst-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/data-science-artificial-intelligence/business-analyst-online-training/",
+      "destination": "/courses/data-science-artificial-intelligence/business-analyst-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/database-management-system/basic-web-designing-course-in-chennai",
+      "destination": "/courses/database-management-system/basic-web-designing-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/database-management-system/basic-web-designing-course-in-chennai/",
+      "destination": "/courses/database-management-system/basic-web-designing-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/digital-marketing-business-tools/hardware-networking-training",
+      "destination": "/courses/digital-marketing-business-tools/hardware-networking-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/digital-marketing-business-tools/hardware-networking-training/",
+      "destination": "/courses/digital-marketing-business-tools/hardware-networking-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/digital-marketing-business-tools/plc-scada-training",
+      "destination": "/courses/digital-marketing-business-tools/plc-scada-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/digital-marketing-business-tools/plc-scada-training/",
+      "destination": "/courses/digital-marketing-business-tools/plc-scada-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/digital-marketing-business-tools/workday-studio-training",
+      "destination": "/courses/digital-marketing-business-tools/workday-studio-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/digital-marketing-business-tools/workday-studio-training/",
+      "destination": "/courses/digital-marketing-business-tools/workday-studio-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/ibm/ibm-tivoli",
+      "destination": "/courses/ibm/ibm-tivoli-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/ibm/ibm-tivoli/",
+      "destination": "/courses/ibm/ibm-tivoli-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/ibm/ibm-watson-analytics",
+      "destination": "/courses/ibm/ibm-watson-analytics-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/ibm/ibm-watson-analytics/",
+      "destination": "/courses/ibm/ibm-watson-analytics-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/microsoft/excel-macros-and-vba-online-training",
+      "destination": "/courses/microsoft/excel-macros-and-vba-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/microsoft/excel-macros-and-vba-online-training/",
+      "destination": "/courses/microsoft/excel-macros-and-vba-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap-courses/sap-apo",
+      "destination": "/courses/sap-courses/sap-apo-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap-courses/sap-apo/",
+      "destination": "/courses/sap-courses/sap-apo-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/web-development/groovy-and-grails-online-training",
+      "destination": "/courses/full-stack-development/groovy-and-grails-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/web-development/groovy-and-grails-online-training/",
+      "destination": "/courses/full-stack-development/groovy-and-grails-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/cloud-computing-devops/aws-online-training-in-chennai",
+      "destination": "/courses/cloud-computing-devops/aws-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/cloud-computing-devops/aws-online-training-in-chennai/",
+      "destination": "/courses/cloud-computing-devops/aws-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/cloud-computing-devops/rpa-training-chennai",
+      "destination": "/courses/cloud-computing-devops/rpa-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/cloud-computing-devops/rpa-training-chennai/",
+      "destination": "/courses/cloud-computing-devops/rpa-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/cloud-computing-devops/uipath-certification-training",
+      "destination": "/courses/cloud-computing-devops/uipath-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/cloud-computing-devops/uipath-certification-training/",
+      "destination": "/courses/cloud-computing-devops/uipath-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/corel-draw/coreldraw-masterclass",
+      "destination": "/courses/corel-draw/coreldraw-masterclass-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/corel-draw/coreldraw-masterclass/",
+      "destination": "/courses/corel-draw/coreldraw-masterclass-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/data-integration/collibra-online-training-course",
+      "destination": "/courses/data-integration/collibra-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/data-integration/collibra-online-training-course/",
+      "destination": "/courses/data-integration/collibra-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/data-integration/informatica-ilm-online-training",
+      "destination": "/courses/data-integration/informatica-ilm-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/data-integration/informatica-ilm-online-training/",
+      "destination": "/courses/data-integration/informatica-ilm-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/data-integration/informatica-power-center-course",
+      "destination": "/courses/data-integration/informatica-power-center-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/data-integration/informatica-power-center-course/",
+      "destination": "/courses/data-integration/informatica-power-center-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/digital-marketing-business-tools/digital-marketing-online-training-in-chennai",
+      "destination": "/courses/digital-marketing-business-tools/digital-marketing-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/digital-marketing-business-tools/digital-marketing-online-training-in-chennai/",
+      "destination": "/courses/digital-marketing-business-tools/digital-marketing-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/full-stack-development/groovy-and-grails-online-training",
+      "destination": "/courses/full-stack-development/groovy-and-grails-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/full-stack-development/groovy-and-grails-online-training/",
+      "destination": "/courses/full-stack-development/groovy-and-grails-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/networking/ccnp-online-training",
+      "destination": "/courses/networking/ccnp-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/networking/ccnp-online-training/",
+      "destination": "/courses/networking/ccnp-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/oracle/oracle-order-management",
+      "destination": "/courses/oracle/oracle-order-management-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/oracle/oracle-order-management/",
+      "destination": "/courses/oracle/oracle-order-management-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap-courses/online-sap-fico-training-usa",
+      "destination": "/courses/sap-courses/sap-fico-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap-courses/online-sap-fico-training-usa/",
+      "destination": "/courses/sap-courses/sap-fico-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap-courses/sap-bpc-in-chennai",
+      "destination": "/courses/sap-courses/sap-bpc-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap-courses/sap-bpc-in-chennai/",
+      "destination": "/courses/sap-courses/sap-bpc-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap-courses/sap-fico-hyderabad",
+      "destination": "/courses/sap-courses/sap-fico-training-in-hyderabad/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap-courses/sap-fico-hyderabad/",
+      "destination": "/courses/sap-courses/sap-fico-training-in-hyderabad/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap-courses/sap-is-banking",
+      "destination": "/courses/sap-courses/sap-is-banking-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap-courses/sap-is-banking/",
+      "destination": "/courses/sap-courses/sap-is-banking-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap-courses/sap-mm-chennai",
+      "destination": "/courses/sap-courses/sap-mm-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap-courses/sap-mm-chennai/",
+      "destination": "/courses/sap-courses/sap-mm-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap-courses/sap-scm",
+      "destination": "/courses/sap-courses/sap-scm-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap-courses/sap-scm/",
+      "destination": "/courses/sap-courses/sap-scm-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/software-testing-quality-assurance/jmeter-online-training-in-chennai",
+      "destination": "/courses/software-testing-quality-assurance/jmeter-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/software-testing-quality-assurance/jmeter-online-training-in-chennai/",
+      "destination": "/courses/software-testing-quality-assurance/jmeter-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/software-testing-quality-assurance/manual-testing-course-online-training-in-chennai",
+      "destination": "/courses/software-testing-quality-assurance/manual-testing-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/software-testing-quality-assurance/manual-testing-course-online-training-in-chennai/",
+      "destination": "/courses/software-testing-quality-assurance/manual-testing-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/web-development/j-query-developer-online-training-chennnai",
+      "destination": "/courses/full-stack-development/j-query-developer-training-chennnai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/web-development/j-query-developer-online-training-chennnai/",
+      "destination": "/courses/full-stack-development/j-query-developer-training-chennnai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/web-development/wordpress-online-training-in-chennai",
+      "destination": "/courses/full-stack-development/wordpress-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/web-development/wordpress-online-training-in-chennai/",
+      "destination": "/courses/full-stack-development/wordpress-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/cybersecurity-ethical-hacking/certified-information-systems-auditor-cisa",
+      "destination": "/courses/cybersecurity-ethical-hacking/certified-information-systems-auditor-cisa-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/cybersecurity-ethical-hacking/certified-information-systems-auditor-cisa/",
+      "destination": "/courses/cybersecurity-ethical-hacking/certified-information-systems-auditor-cisa-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/data-science-artificial-intelligence/certified-scrum-master-training-chennai",
+      "destination": "/courses/data-science-artificial-intelligence/certified-scrum-master-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/data-science-artificial-intelligence/certified-scrum-master-training-chennai/",
+      "destination": "/courses/data-science-artificial-intelligence/certified-scrum-master-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/data-science-artificial-intelligence/soap-ui-online-training",
+      "destination": "/courses/software-testing-quality-assurance/soap-ui-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/data-science-artificial-intelligence/soap-ui-online-training/",
+      "destination": "/courses/software-testing-quality-assurance/soap-ui-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/database-management-system/basic-graphic-designing-course-in-chennai",
+      "destination": "/courses/database-management-system/basic-graphic-designing-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/database-management-system/basic-graphic-designing-course-in-chennai/",
+      "destination": "/courses/database-management-system/basic-graphic-designing-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/database-management-system/hr-analytics-training",
+      "destination": "/courses/database-management-system/hr-analytics-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/database-management-system/hr-analytics-training/",
+      "destination": "/courses/database-management-system/hr-analytics-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/full-stack-development/php-online-training-in-chennai",
+      "destination": "/courses/web-development/php-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/full-stack-development/php-online-training-in-chennai/",
+      "destination": "/courses/web-development/php-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/ibm/ibm-bpm-administration",
+      "destination": "/courses/ibm/ibm-bpm-administration-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/ibm/ibm-bpm-administration/",
+      "destination": "/courses/ibm/ibm-bpm-administration-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/ibm/ibm-qradar-siem",
+      "destination": "/courses/ibm/ibm-qradar-siem-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/ibm/ibm-qradar-siem/",
+      "destination": "/courses/ibm/ibm-qradar-siem-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/ibm/websphere-application-server",
+      "destination": "/courses/ibm/websphere-application-server-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/ibm/websphere-application-server/",
+      "destination": "/courses/ibm/websphere-application-server-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/oracle/oracle-customercare",
+      "destination": "/courses/oracle/oracle-customercare-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/oracle/oracle-customercare/",
+      "destination": "/courses/oracle/oracle-customercare-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap-courses/sap-banking",
+      "destination": "/courses/sap-courses/sap-banking-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap-courses/sap-banking/",
+      "destination": "/courses/sap-courses/sap-banking-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap-courses/sap-is-insurance",
+      "destination": "/courses/sap-courses/sap-is-insurance-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap-courses/sap-is-insurance/",
+      "destination": "/courses/sap-courses/sap-is-insurance-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap-courses/sap-plm",
+      "destination": "/courses/sap-courses/sap-plm-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap-courses/sap-plm/",
+      "destination": "/courses/sap-courses/sap-plm-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap-courses/sap-wm",
+      "destination": "/courses/sap-courses/sap-wm-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap-courses/sap-wm/",
+      "destination": "/courses/sap-courses/sap-wm-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/software-testing-quality-assurance/clinical-research-pharmacovigilance-certification-course",
+      "destination": "/courses/software-testing-quality-assurance/clinical-research-pharmacovigilance-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/software-testing-quality-assurance/clinical-research-pharmacovigilance-certification-course/",
+      "destination": "/courses/software-testing-quality-assurance/clinical-research-pharmacovigilance-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/software-testing-quality-assurance/hospital-administration-certification-course",
+      "destination": "/courses/software-testing-quality-assurance/hospital-administration-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/software-testing-quality-assurance/hospital-administration-certification-course/",
+      "destination": "/courses/software-testing-quality-assurance/hospital-administration-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/ui-and-ux/salesforce-admin-training-chennai-certification",
+      "destination": "/courses/ui-and-ux/salesforce-admin-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/ui-and-ux/salesforce-admin-training-chennai-certification/",
+      "destination": "/courses/ui-and-ux/salesforce-admin-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/web-development/css-online-training",
+      "destination": "/courses/full-stack-development/css-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/web-development/css-online-training/",
+      "destination": "/courses/full-stack-development/css-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/cloud-devops/devops-course-online-bangalore",
+      "destination": "/courses/cloud-courses/devops-training-in-bangalore/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/cloud-devops/devops-course-online-bangalore/",
+      "destination": "/courses/cloud-courses/devops-training-in-bangalore/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/cybersecurity-ethical-hacking/cyber-ark-training",
+      "destination": "/courses/cybersecurity-ethical-hacking/cyber-ark-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/cybersecurity-ethical-hacking/cyber-ark-training/",
+      "destination": "/courses/cybersecurity-ethical-hacking/cyber-ark-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/data-integration/alation-data-catalog-course",
+      "destination": "/courses/database-management-system/alation-data-catalog-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/data-integration/alation-data-catalog-course/",
+      "destination": "/courses/database-management-system/alation-data-catalog-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/database-management-system/automation-testing-online-training-in-chennai",
+      "destination": "/courses/database-management-system/automation-testing-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/database-management-system/automation-testing-online-training-in-chennai/",
+      "destination": "/courses/database-management-system/automation-testing-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/database-management-system/healthcare-analytics-course",
+      "destination": "/courses/database-management-system/healthcare-analytics-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/database-management-system/healthcare-analytics-course/",
+      "destination": "/courses/database-management-system/healthcare-analytics-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/digital-marketing-business-tools/cyber-law-training",
+      "destination": "/courses/digital-marketing-business-tools/cyber-law-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/digital-marketing-business-tools/cyber-law-training/",
+      "destination": "/courses/digital-marketing-business-tools/cyber-law-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/digital-marketing-business-tools/digital-marketing-online-training-bangalore",
+      "destination": "/courses/digital-marketing-courses/digital-marketing-training-in-bangalore/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/digital-marketing-business-tools/digital-marketing-online-training-bangalore/",
+      "destination": "/courses/digital-marketing-courses/digital-marketing-training-in-bangalore/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/digital-marketing-business-tools/pega-online-training",
+      "destination": "/courses/digital-marketing-business-tools/pega-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/digital-marketing-business-tools/pega-online-training/",
+      "destination": "/courses/digital-marketing-business-tools/pega-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/full-stack-development/node-js-online-training-in-chennai",
+      "destination": "/courses/full-stack-development/node-js-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/full-stack-development/node-js-online-training-in-chennai/",
+      "destination": "/courses/full-stack-development/node-js-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/full-stack-development/react-js-online-training-in-chennai",
+      "destination": "/courses/full-stack-development/react-js-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/full-stack-development/react-js-online-training-in-chennai/",
+      "destination": "/courses/full-stack-development/react-js-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/full-stack-development/wordpress-online-training-in-chennai",
+      "destination": "/courses/full-stack-development/wordpress-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/full-stack-development/wordpress-online-training-in-chennai/",
+      "destination": "/courses/full-stack-development/wordpress-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/ibm/ibm-data-power",
+      "destination": "/courses/ibm/ibm-data-power-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/ibm/ibm-data-power/",
+      "destination": "/courses/ibm/ibm-data-power-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/oracle/oracle-grc-control-suit-fundamentals-vers",
+      "destination": "/courses/oracle/oracle-grc-control-suit-fundamentals-vers-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/oracle/oracle-grc-control-suit-fundamentals-vers/",
+      "destination": "/courses/oracle/oracle-grc-control-suit-fundamentals-vers-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/programming/c-sharp-online-training",
+      "destination": "/courses/programming/c-sharp-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/programming/c-sharp-online-training/",
+      "destination": "/courses/programming/c-sharp-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/programming/control-m-training-chennai",
+      "destination": "/courses/programming/control-m-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/programming/control-m-training-chennai/",
+      "destination": "/courses/programming/control-m-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap-courses/sap-fieldglass",
+      "destination": "/courses/sap-courses/sap-fieldglass-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap-courses/sap-fieldglass/",
+      "destination": "/courses/sap-courses/sap-fieldglass-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap-courses/sap-successfactors-online-training-in-chennai",
+      "destination": "/courses/sap-courses/sap-successfactors-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap-courses/sap-successfactors-online-training-in-chennai/",
+      "destination": "/courses/sap-courses/sap-successfactors-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/software-testing-online-training",
+      "destination": "/courses/software-testing-quality-assurance/software-testing-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/software-testing-online-training/",
+      "destination": "/courses/software-testing-quality-assurance/software-testing-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/software-testing-quality-assurance/etl-testing-online-training-in-chennai",
+      "destination": "/courses/software-testing-quality-assurance/etl-testing-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/software-testing-quality-assurance/etl-testing-online-training-in-chennai/",
+      "destination": "/courses/software-testing-quality-assurance/etl-testing-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/system-administration/unix-shell-scripting-online-training-in-chennai",
+      "destination": "/courses/system-administration/unix-shell-scripting-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/system-administration/unix-shell-scripting-online-training-in-chennai/",
+      "destination": "/courses/system-administration/unix-shell-scripting-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/ui-and-ux/ar-vr-technologies-training",
+      "destination": "/courses/ui-and-ux/ar-vr-technologies-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/ui-and-ux/ar-vr-technologies-training/",
+      "destination": "/courses/ui-and-ux/ar-vr-technologies-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/ui-and-ux/ui-ux-designer-online-training-in-chennai",
+      "destination": "/courses/ui-and-ux/ui-ux-designer-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/ui-and-ux/ui-ux-designer-online-training-in-chennai/",
+      "destination": "/courses/ui-and-ux/ui-ux-designer-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/web-development/html-developer-online-training-in-chennai",
+      "destination": "/courses/full-stack-development/html-developer-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/web-development/html-developer-online-training-in-chennai/",
+      "destination": "/courses/full-stack-development/html-developer-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/wordpress-online-training-in-chennai",
+      "destination": "/courses/full-stack-development/wordpress-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/wordpress-online-training-in-chennai/",
+      "destination": "/courses/full-stack-development/wordpress-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/crm-enterprise-solutions/salesforce-online-training-in-chennai",
+      "destination": "/courses/cloud-computing-devops/salesforce-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/crm-enterprise-solutions/salesforce-online-training-in-chennai/",
+      "destination": "/courses/cloud-computing-devops/salesforce-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/cybersecurity-ethical-hacking/cyber-security-online-training-in-chennai",
+      "destination": "/courses/cybersecurity-ethical-hacking/cyber-security-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/cybersecurity-ethical-hacking/cyber-security-online-training-in-chennai/",
+      "destination": "/courses/cybersecurity-ethical-hacking/cyber-security-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/data-integration/informatica-mdm-online-training",
+      "destination": "/courses/data-integration/informatica-mdm-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/data-integration/informatica-mdm-online-training/",
+      "destination": "/courses/data-integration/informatica-mdm-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/data-science-artificial-intelligence/machine-learning-using-python",
+      "destination": "/courses/data-science-artificial-intelligence/machine-learning-using-python-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/data-science-artificial-intelligence/machine-learning-using-python/",
+      "destination": "/courses/data-science-artificial-intelligence/machine-learning-using-python-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/database-management-system/hospital-administration-course",
+      "destination": "/courses/software-testing-quality-assurance/hospital-administration-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/database-management-system/hospital-administration-course/",
+      "destination": "/courses/software-testing-quality-assurance/hospital-administration-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/digital-marketing-business-tools/autocad-training",
+      "destination": "/courses/digital-marketing-business-tools/autocad-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/digital-marketing-business-tools/autocad-training/",
+      "destination": "/courses/digital-marketing-business-tools/autocad-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/full-stack-development/full-stack-developer-online-training",
+      "destination": "/courses/full-stack-development/full-stack-developer-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/full-stack-development/full-stack-developer-online-training/",
+      "destination": "/courses/full-stack-development/full-stack-developer-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/ibm/ibm-aix",
+      "destination": "/courses/ibm/ibm-aix-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/ibm/ibm-aix/",
+      "destination": "/courses/ibm/ibm-aix-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/ibm/ibm-cloud-essentials",
+      "destination": "/courses/ibm/ibm-cloud-essentials-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/ibm/ibm-cloud-essentials/",
+      "destination": "/courses/ibm/ibm-cloud-essentials-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/programming/perl-scripting-online-training",
+      "destination": "/courses/programming/perl-scripting-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/programming/perl-scripting-online-training/",
+      "destination": "/courses/programming/perl-scripting-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/programming/type-script-online-training",
+      "destination": "/courses/programming/type-script-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/programming/type-script-online-training/",
+      "destination": "/courses/programming/type-script-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap-courses/sap-fico-training-in-usa",
+      "destination": "/courses/sap-courses/sap-fico-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap-courses/sap-fico-training-in-usa/",
+      "destination": "/courses/sap-courses/sap-fico-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap-courses/sap-srm",
+      "destination": "/courses/sap-courses/sap-srm-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap-courses/sap-srm/",
+      "destination": "/courses/sap-courses/sap-srm-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap/sap-fico-chennai",
+      "destination": "/courses/sap-courses/sap-fico-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap/sap-fico-chennai/",
+      "destination": "/courses/sap-courses/sap-fico-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/software-testing-quality-assurance/loadrunner-online-training-in-chennai",
+      "destination": "/courses/software-testing-quality-assurance/loadrunner-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/software-testing-quality-assurance/loadrunner-online-training-in-chennai/",
+      "destination": "/courses/software-testing-quality-assurance/loadrunner-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/ui-and-ux/salesforce-admin-training-india-certification",
+      "destination": "/courses/ui-and-ux/salesforce-admin-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/ui-and-ux/salesforce-admin-training-india-certification/",
+      "destination": "/courses/ui-and-ux/salesforce-admin-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/web-development/full-stack-developer-online-training",
+      "destination": "/courses/full-stack-development/full-stack-developer-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/web-development/full-stack-developer-online-training/",
+      "destination": "/courses/full-stack-development/full-stack-developer-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/crm-enterprise-solutions/primavera-p6-online-training",
+      "destination": "/courses/crm-enterprise-solutions/primavera-p6-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/crm-enterprise-solutions/primavera-p6-online-training/",
+      "destination": "/courses/crm-enterprise-solutions/primavera-p6-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/database-management-system/mobile-development-training",
+      "destination": "/courses/database-management-system/mobile-development-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/database-management-system/mobile-development-training/",
+      "destination": "/courses/database-management-system/mobile-development-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/database-management-system/programming-basics-training",
+      "destination": "/courses/database-management-system/programming-basics-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/database-management-system/programming-basics-training/",
+      "destination": "/courses/database-management-system/programming-basics-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/digital-marketing-business-tools/oracle-fusion-financials",
+      "destination": "/courses/oracle/oracle-fusion-financials-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/digital-marketing-business-tools/oracle-fusion-financials/",
+      "destination": "/courses/oracle/oracle-fusion-financials-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/full-stack-development/angular-developer-online-training-in-chennai",
+      "destination": "/courses/full-stack-development/angular-developer-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/full-stack-development/angular-developer-online-training-in-chennai/",
+      "destination": "/courses/full-stack-development/angular-developer-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/microsoft/microsoft-dynamics-online-training",
+      "destination": "/courses/microsoft/microsoft-dynamics-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/microsoft/microsoft-dynamics-online-training/",
+      "destination": "/courses/microsoft/microsoft-dynamics-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/microsoft/microsoft-excel-online-training-in-chennai",
+      "destination": "/courses/microsoft/microsoft-excel-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/microsoft/microsoft-excel-online-training-in-chennai/",
+      "destination": "/courses/microsoft/microsoft-excel-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/ibm-cognos",
+      "destination": "/courses/ibm/ibm-cognos-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/ibm-cognos/",
+      "destination": "/courses/ibm/ibm-cognos-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/ai-ml-training",
+      "destination": "/courses/data-science-artificial-intelligence/ai-ml-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/ai-ml-training/",
+      "destination": "/courses/data-science-artificial-intelligence/ai-ml-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/salesforce-admin-training-chennai-certification",
+      "destination": "/courses/ui-and-ux/salesforce-admin-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/salesforce-admin-training-chennai-certification/",
+      "destination": "/courses/ui-and-ux/salesforce-admin-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap/sap-is-banking",
+      "destination": "/courses/sap-courses/sap-is-banking-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap/sap-is-banking/",
+      "destination": "/courses/sap-courses/sap-is-banking-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/web-development/python-full-stack-developer-online-training-in-chennai",
+      "destination": "/courses/full-stack-development/python-full-stack-developer-online-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/web-development/python-full-stack-developer-online-training-in-chennai/",
+      "destination": "/courses/full-stack-development/python-full-stack-developer-online-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/oracle/oracle-oaf",
+      "destination": "/courses/oracle/oracle-oaf-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/oracle/oracle-oaf/",
+      "destination": "/courses/oracle/oracle-oaf-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap-courses/sap-bobj",
+      "destination": "/courses/sap-courses/sap-bobj-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap-courses/sap-bobj/",
+      "destination": "/courses/sap-courses/sap-bobj-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/database-management-system/msql-online-training-in-chennai",
+      "destination": "/courses/database-management-system/msql-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/database-management-system/msql-online-training-in-chennai/",
+      "destination": "/courses/database-management-system/msql-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/full-stack-development/css-online-training",
+      "destination": "/courses/full-stack-development/css-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/full-stack-development/css-online-training/",
+      "destination": "/courses/full-stack-development/css-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/pega",
+      "destination": "/courses/digital-marketing-business-tools/pega-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/pega/",
+      "destination": "/courses/digital-marketing-business-tools/pega-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap-courses/sap-is-insurance-in-chennai",
+      "destination": "/courses/sap-courses/sap-is-insurance-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap-courses/sap-is-insurance-in-chennai/",
+      "destination": "/courses/sap-courses/sap-is-insurance-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/database-management-system/food-technology-course",
+      "destination": "/courses/database-management-system/food-technology-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/database-management-system/food-technology-course/",
+      "destination": "/courses/database-management-system/food-technology-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap-courses/sap-solution-manager",
+      "destination": "/courses/sap-courses/sap-solution-manager-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap-courses/sap-solution-manager/",
+      "destination": "/courses/sap-courses/sap-solution-manager-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/ibm-mainframe-developer",
+      "destination": "/courses/ibm/ibm-mainframe-developer-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/ibm-mainframe-developer/",
+      "destination": "/courses/ibm/ibm-mainframe-developer-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/ibm/ibm-mainframe-developer",
+      "destination": "/courses/ibm/ibm-mainframe-developer-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/ibm/ibm-mainframe-developer/",
+      "destination": "/courses/ibm/ibm-mainframe-developer-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/oracle/oracle-weblogic-server",
+      "destination": "/courses/oracle/oracle-weblogic-server-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/oracle/oracle-weblogic-server/",
+      "destination": "/courses/oracle/oracle-weblogic-server-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap-courses/sap-mm-hyderabad",
+      "destination": "/courses/sap-courses/sap-mm-training-in-hyderabad/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap-courses/sap-mm-hyderabad/",
+      "destination": "/courses/sap-courses/sap-mm-training-in-hyderabad/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap/sap-mm-chennai",
+      "destination": "/courses/sap-courses/sap-mm-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap/sap-mm-chennai/",
+      "destination": "/courses/sap-courses/sap-mm-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/oracle/oracle-application-framework",
+      "destination": "/courses/oracle/oracle-application-framework-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/oracle/oracle-application-framework/",
+      "destination": "/courses/oracle/oracle-application-framework-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap/sap-crm",
+      "destination": "/courses/sap-courses/sap-crm-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap/sap-crm/",
+      "destination": "/courses/sap-courses/sap-crm-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap-sales-cloud-\\(c4c\\)-training",
+      "destination": "/courses/sap-courses/sap-sales-cloud-(c4c)-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap-sales-cloud-\\(c4c\\)-training/",
+      "destination": "/courses/sap-courses/sap-sales-cloud-(c4c)-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap/sap-mdg",
+      "destination": "/courses/sap-courses/sap-mdg-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap/sap-mdg/",
+      "destination": "/courses/sap-courses/sap-mdg-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/digital-marketing-business-tools/video-editing-training",
+      "destination": "/courses/digital-marketing-business-tools/video-editing-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/digital-marketing-business-tools/video-editing-training/",
+      "destination": "/courses/digital-marketing-business-tools/video-editing-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/oracle/oracle-cloud-infrastructure",
+      "destination": "/courses/oracle/oracle-cloud-infrastructure-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/oracle/oracle-cloud-infrastructure/",
+      "destination": "/courses/oracle/oracle-cloud-infrastructure-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap-courses/sap-is-retail",
+      "destination": "/courses/sap-courses/sap-is-retail-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap-courses/sap-is-retail/",
+      "destination": "/courses/sap-courses/sap-is-retail-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/workday-payroll-training",
+      "destination": "/courses/digital-marketing-business-tools/workday-payroll-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/workday-payroll-training/",
+      "destination": "/courses/digital-marketing-business-tools/workday-payroll-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap-courses/sap-fico-chennai",
+      "destination": "/courses/sap-courses/sap-fico-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap-courses/sap-fico-chennai/",
+      "destination": "/courses/sap-courses/sap-fico-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap-fico-chennai",
+      "destination": "/courses/sap-courses/sap-fico-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap-fico-chennai/",
+      "destination": "/courses/sap-courses/sap-fico-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap/sap-sales-cloud-\\(c4c\\)-training",
+      "destination": "/courses/sap-courses/sap-sales-cloud-(c4c)-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap/sap-sales-cloud-\\(c4c\\)-training/",
+      "destination": "/courses/sap-courses/sap-sales-cloud-(c4c)-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/database-management-system/pl-and-sql-online-training-in-chennai",
+      "destination": "/courses/database-management-system/pl-and-sql-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/database-management-system/pl-and-sql-online-training-in-chennai/",
+      "destination": "/courses/database-management-system/pl-and-sql-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/data-science-artificial-intelligence/ai-ml-training",
+      "destination": "/courses/data-science-artificial-intelligence/ai-ml-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/data-science-artificial-intelligence/ai-ml-training/",
+      "destination": "/courses/data-science-artificial-intelligence/ai-ml-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/ibm-data-power",
+      "destination": "/courses/ibm/ibm-data-power-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/ibm-data-power/",
+      "destination": "/courses/ibm/ibm-data-power-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/oracle/oracle-r12",
+      "destination": "/courses/oracle/oracle-r12-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/oracle/oracle-r12/",
+      "destination": "/courses/oracle/oracle-r12-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap-plm",
+      "destination": "/courses/sap-courses/sap-plm-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap-plm/",
+      "destination": "/courses/sap-courses/sap-plm-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/machine-learning-online-course-chennai",
+      "destination": "/courses/data-science-artificial-intelligence/machine-learning-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/machine-learning-online-course-chennai/",
+      "destination": "/courses/data-science-artificial-intelligence/machine-learning-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/oracle/oracle-developer",
+      "destination": "/courses/oracle/oracle-developer-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/oracle/oracle-developer/",
+      "destination": "/courses/oracle/oracle-developer-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap-ariba-training-in-chennai",
+      "destination": "/courses/sap-courses/sap-ariba-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap-ariba-training-in-chennai/",
+      "destination": "/courses/sap-courses/sap-ariba-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/oracle/Oracle Financials",
+      "destination": "/courses/oracle/oracle-financials-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/oracle/Oracle Financials/",
+      "destination": "/courses/oracle/oracle-financials-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/oracle/Oracle%20Financials",
+      "destination": "/courses/oracle/oracle-financials-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/oracle/Oracle%20Financials/",
+      "destination": "/courses/oracle/oracle-financials-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap/sap-basis-administration",
+      "destination": "/courses/sap-courses/sap-basis-administration-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap/sap-basis-administration/",
+      "destination": "/courses/sap-courses/sap-basis-administration-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap-fico-hyderabad",
+      "destination": "/courses/sap-courses/sap-fico-training-in-hyderabad/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap-fico-hyderabad/",
+      "destination": "/courses/sap-courses/sap-fico-training-in-hyderabad/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/salesforce-online-training-in-chennai",
+      "destination": "/courses/cloud-computing-devops/salesforce-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/salesforce-online-training-in-chennai/",
+      "destination": "/courses/cloud-computing-devops/salesforce-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/web-development/php-online-training-in-chennai",
+      "destination": "/courses/web-development/php-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/web-development/php-online-training-in-chennai/",
+      "destination": "/courses/web-development/php-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap/sap-fico-hyderabad",
+      "destination": "/courses/sap-courses/sap-fico-training-in-hyderabad/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap/sap-fico-hyderabad/",
+      "destination": "/courses/sap-courses/sap-fico-training-in-hyderabad/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap/sap-ariba-training",
+      "destination": "/courses/sap-courses/sap-ariba-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap/sap-ariba-training/",
+      "destination": "/courses/sap-courses/sap-ariba-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap-fico-bangalore",
+      "destination": "/courses/sap-courses/sap-fico-training-in-bangalore/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap-fico-bangalore/",
+      "destination": "/courses/sap-courses/sap-fico-training-in-bangalore/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/oracle-hyperion-epm",
+      "destination": "/courses/oracle/oracle-hyperion-epm-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/oracle-hyperion-epm/",
+      "destination": "/courses/oracle/oracle-hyperion-epm-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap-fica-online-training-chennai",
+      "destination": "/courses/sap-courses/sap-fica-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap-fica-online-training-chennai/",
+      "destination": "/courses/sap-courses/sap-fica-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap/sap-healthcare",
+      "destination": "/courses/sap-courses/sap-healthcare-training-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap/sap-healthcare/",
+      "destination": "/courses/sap-courses/sap-healthcare-training-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap-courses/sap-mm-bangalore",
+      "destination": "/courses/sap-courses/sap-mm-training-in-bangalore/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap-courses/sap-mm-bangalore/",
+      "destination": "/courses/sap-courses/sap-mm-training-in-bangalore/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap/sap-solution-manager",
+      "destination": "/courses/sap-courses/sap-solution-manager-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap/sap-solution-manager/",
+      "destination": "/courses/sap-courses/sap-solution-manager-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/oracle/oracle-hcm",
+      "destination": "/courses/oracle/oracle-hcm-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/oracle/oracle-hcm/",
+      "destination": "/courses/oracle/oracle-hcm-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap/sap-is-utilities",
+      "destination": "/courses/sap-courses/sap-is-utilities-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap/sap-is-utilities/",
+      "destination": "/courses/sap-courses/sap-is-utilities-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap/sap-is-retail",
+      "destination": "/courses/sap-courses/sap-is-retail-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap/sap-is-retail/",
+      "destination": "/courses/sap-courses/sap-is-retail-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/r-programming-online-training-in-chennai",
+      "destination": "/courses/programming/r-programming-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/r-programming-online-training-in-chennai/",
+      "destination": "/courses/programming/r-programming-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/ibm/ibm-cognos",
+      "destination": "/courses/ibm/ibm-cognos-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/ibm/ibm-cognos/",
+      "destination": "/courses/ibm/ibm-cognos-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/oracle/oracle-scm",
+      "destination": "/courses/oracle/oracle-scm-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/oracle/oracle-scm/",
+      "destination": "/courses/oracle/oracle-scm-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/oracle-procure-to-pay",
+      "destination": "/courses/oracle/oracle-procure-to-pay-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/oracle-procure-to-pay/",
+      "destination": "/courses/oracle/oracle-procure-to-pay-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/aws-devops-training-in-chennai",
+      "destination": "/courses/data-science-artificial-intelligence/aws-devops-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/aws-devops-training-in-chennai/",
+      "destination": "/courses/data-science-artificial-intelligence/aws-devops-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap/SAP MM",
+      "destination": "/courses/sap-courses/sap-mm-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap/SAP MM/",
+      "destination": "/courses/sap-courses/sap-mm-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap/SAP%20MM",
+      "destination": "/courses/sap-courses/sap-mm-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap/SAP%20MM/",
+      "destination": "/courses/sap-courses/sap-mm-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap-apo",
+      "destination": "/courses/sap-courses/sap-apo-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap-apo/",
+      "destination": "/courses/sap-courses/sap-apo-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap/sap-data-archiving",
+      "destination": "/courses/sap-courses/sap-data-archiving-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap/sap-data-archiving/",
+      "destination": "/courses/sap-courses/sap-data-archiving-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/oracle/oracle-scm-chennai",
+      "destination": "/courses/oracle/oracle-scm-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/oracle/oracle-scm-chennai/",
+      "destination": "/courses/oracle/oracle-scm-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap/sap-plm",
+      "destination": "/courses/sap-courses/sap-plm-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap/sap-plm/",
+      "destination": "/courses/sap-courses/sap-plm-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap-ps",
+      "destination": "/courses/sap-courses/sap-ps-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap-ps/",
+      "destination": "/courses/sap-courses/sap-ps-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/msql-online-training-in-chennai",
+      "destination": "/courses/database-management-system/msql-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/msql-online-training-in-chennai/",
+      "destination": "/courses/database-management-system/msql-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/hospital-administration-course",
+      "destination": "/courses/software-testing-quality-assurance/hospital-administration-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/hospital-administration-course/",
+      "destination": "/courses/software-testing-quality-assurance/hospital-administration-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/oracle-oaf",
+      "destination": "/courses/oracle/oracle-oaf-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/oracle-oaf/",
+      "destination": "/courses/oracle/oracle-oaf-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/certified-scrum-master-training-chennai",
+      "destination": "/courses/data-science-artificial-intelligence/certified-scrum-master-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/certified-scrum-master-training-chennai/",
+      "destination": "/courses/data-science-artificial-intelligence/certified-scrum-master-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/cyber-security-online-training-in-chennai",
+      "destination": "/courses/cybersecurity-ethical-hacking/cyber-security-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/cyber-security-online-training-in-chennai/",
+      "destination": "/courses/cybersecurity-ethical-hacking/cyber-security-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/azure-devops-training-in-chennai",
+      "destination": "/courses/cloud-computing-devops/azure-devops-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/azure-devops-training-in-chennai/",
+      "destination": "/courses/cloud-computing-devops/azure-devops-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/oracle-developer",
+      "destination": "/courses/oracle/oracle-developer-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/oracle-developer/",
+      "destination": "/courses/oracle/oracle-developer-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/jmeter-online-training-in-chennai",
+      "destination": "/courses/software-testing-quality-assurance/jmeter-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/jmeter-online-training-in-chennai/",
+      "destination": "/courses/software-testing-quality-assurance/jmeter-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/automation-testing-online-training-in-chennai",
+      "destination": "/courses/database-management-system/automation-testing-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/automation-testing-online-training-in-chennai/",
+      "destination": "/courses/database-management-system/automation-testing-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap-fieldglass",
+      "destination": "/courses/sap-courses/sap-fieldglass-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap-fieldglass/",
+      "destination": "/courses/sap-courses/sap-fieldglass-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/vmware-vsphere-training-in-chennai",
+      "destination": "/courses/cloud-computing-devops/vmware-vsphere-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/vmware-vsphere-training-in-chennai/",
+      "destination": "/courses/cloud-computing-devops/vmware-vsphere-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/aws-devops",
+      "destination": "/courses/data-science-artificial-intelligence/aws-devops-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/aws-devops/",
+      "destination": "/courses/data-science-artificial-intelligence/aws-devops-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/loadrunner-online-training-in-chennai",
+      "destination": "/courses/software-testing-quality-assurance/loadrunner-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/loadrunner-online-training-in-chennai/",
+      "destination": "/courses/software-testing-quality-assurance/loadrunner-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/machine-learning-using-r-course",
+      "destination": "/courses/data-science-artificial-intelligence/machine-learning-using-r-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/machine-learning-using-r-course/",
+      "destination": "/courses/data-science-artificial-intelligence/machine-learning-using-r-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/tally-gst-training",
+      "destination": "/courses/digital-marketing-business-tools/tally-gst-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/tally-gst-training/",
+      "destination": "/courses/digital-marketing-business-tools/tally-gst-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/machine-learning-using-python",
+      "destination": "/courses/data-science-artificial-intelligence/machine-learning-using-python-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/machine-learning-using-python/",
+      "destination": "/courses/data-science-artificial-intelligence/machine-learning-using-python-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap/sap-fieldglass",
+      "destination": "/courses/sap-courses/sap-fieldglass-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap/sap-fieldglass/",
+      "destination": "/courses/sap-courses/sap-fieldglass-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/ceh-advanced-training-in-chennai",
+      "destination": "/courses/cloud-computing-devops/ceh-advanced-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/ceh-advanced-training-in-chennai/",
+      "destination": "/courses/cloud-computing-devops/ceh-advanced-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/mern-stack-training-in-chennnai",
+      "destination": "/courses/cloud-computing-devops/mern-stack-training-in-chennnai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/mern-stack-training-in-chennnai/",
+      "destination": "/courses/cloud-computing-devops/mern-stack-training-in-chennnai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/photoshop-certification",
+      "destination": "/courses/sap-courses/photoshop-certification-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/photoshop-certification/",
+      "destination": "/courses/sap-courses/photoshop-certification-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/perl-scripting-online-training",
+      "destination": "/courses/programming/perl-scripting-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/perl-scripting-online-training/",
+      "destination": "/courses/programming/perl-scripting-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/coreldraw-masterclass",
+      "destination": "/courses/corel-draw/coreldraw-masterclass-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/coreldraw-masterclass/",
+      "destination": "/courses/corel-draw/coreldraw-masterclass-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/informatica-power-center-course",
+      "destination": "/courses/data-integration/informatica-power-center-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/informatica-power-center-course/",
+      "destination": "/courses/data-integration/informatica-power-center-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/ccnp-online-training",
+      "destination": "/courses/networking/ccnp-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/ccnp-online-training/",
+      "destination": "/courses/networking/ccnp-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/salesforce-developer-training-in-chennai",
+      "destination": "/courses/cloud-computing-devops/salesforce-developer-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/salesforce-developer-training-in-chennai/",
+      "destination": "/courses/cloud-computing-devops/salesforce-developer-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/oracle-tax-reporting",
+      "destination": "/courses/oracle/oracle-tax-reporting-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/oracle-tax-reporting/",
+      "destination": "/courses/oracle/oracle-tax-reporting-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/cyber-law-training",
+      "destination": "/courses/digital-marketing-business-tools/cyber-law-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/cyber-law-training/",
+      "destination": "/courses/digital-marketing-business-tools/cyber-law-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap-fico-consultant-training",
+      "destination": "/courses/database-management-system/sap-fico-consultant-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap-fico-consultant-training/",
+      "destination": "/courses/database-management-system/sap-fico-consultant-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/c-sharp-online-training",
+      "destination": "/courses/programming/c-sharp-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/c-sharp-online-training/",
+      "destination": "/courses/programming/c-sharp-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/business-analyst-online-training",
+      "destination": "/courses/data-science-artificial-intelligence/business-analyst-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/business-analyst-online-training/",
+      "destination": "/courses/data-science-artificial-intelligence/business-analyst-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sas-course-online",
+      "destination": "/courses/data-analytics/sas-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sas-course-online/",
+      "destination": "/courses/data-analytics/sas-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/ibm-cloud-essentials",
+      "destination": "/courses/ibm/ibm-cloud-essentials-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/ibm-cloud-essentials/",
+      "destination": "/courses/ibm/ibm-cloud-essentials-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/ibm-sterling",
+      "destination": "/courses/ibm/ibm-sterling-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/ibm-sterling/",
+      "destination": "/courses/ibm/ibm-sterling-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/type-script-online-training",
+      "destination": "/courses/programming/type-script-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/type-script-online-training/",
+      "destination": "/courses/programming/type-script-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/primavera-p6-online-training",
+      "destination": "/courses/crm-enterprise-solutions/primavera-p6-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/primavera-p6-online-training/",
+      "destination": "/courses/crm-enterprise-solutions/primavera-p6-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/oracle-r12",
+      "destination": "/courses/oracle/oracle-r12-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/oracle-r12/",
+      "destination": "/courses/oracle/oracle-r12-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/ibm-aix",
+      "destination": "/courses/ibm/ibm-aix-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/ibm-aix/",
+      "destination": "/courses/ibm/ibm-aix-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/angular-developer-online-training-in-chennai",
+      "destination": "/courses/full-stack-development/angular-developer-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/angular-developer-online-training-in-chennai/",
+      "destination": "/courses/full-stack-development/angular-developer-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/manual-testing-course-online-training-in-chennai",
+      "destination": "/courses/software-testing-quality-assurance/manual-testing-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/manual-testing-course-online-training-in-chennai/",
+      "destination": "/courses/software-testing-quality-assurance/manual-testing-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/ibm-bpm-administration",
+      "destination": "/courses/ibm/ibm-bpm-administration-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/ibm-bpm-administration/",
+      "destination": "/courses/ibm/ibm-bpm-administration-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap-wm",
+      "destination": "/courses/sap-courses/sap-wm-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap-wm/",
+      "destination": "/courses/sap-courses/sap-wm-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/ethical-hacking--online-training-in-chennai",
+      "destination": "/courses/cybersecurity-ethical-hacking/ethical-hacking-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/ethical-hacking--online-training-in-chennai/",
+      "destination": "/courses/cybersecurity-ethical-hacking/ethical-hacking-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/android-development-training-chennai",
+      "destination": "/courses/programming/android-development-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/android-development-training-chennai/",
+      "destination": "/courses/programming/android-development-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/fortinet-online-training",
+      "destination": "/courses/networking/fortinet-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/fortinet-online-training/",
+      "destination": "/courses/networking/fortinet-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/dotnet-fullstack-training",
+      "destination": "/courses/cloud-computing-devops/dotnet-fullstack-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/dotnet-fullstack-training/",
+      "destination": "/courses/cloud-computing-devops/dotnet-fullstack-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/uipath-certification-training",
+      "destination": "/courses/cloud-computing-devops/uipath-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/uipath-certification-training/",
+      "destination": "/courses/cloud-computing-devops/uipath-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/alation-data-catalog-course",
+      "destination": "/courses/database-management-system/alation-data-catalog-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/alation-data-catalog-course/",
+      "destination": "/courses/database-management-system/alation-data-catalog-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/system-network-security-training-in-chennai",
+      "destination": "/courses/cloud-computing-devops/system-network-security-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/system-network-security-training-in-chennai/",
+      "destination": "/courses/cloud-computing-devops/system-network-security-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/microsoft-dynamics-online-training",
+      "destination": "/courses/microsoft/microsoft-dynamics-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/microsoft-dynamics-online-training/",
+      "destination": "/courses/microsoft/microsoft-dynamics-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap-analytic-cloud-training-in-chennai",
+      "destination": "/courses/sap-courses/sap-analytic-cloud-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap-analytic-cloud-training-in-chennai/",
+      "destination": "/courses/sap-courses/sap-analytic-cloud-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/certified-information-systems-auditor-cisa",
+      "destination": "/courses/cybersecurity-ethical-hacking/certified-information-systems-auditor-cisa-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/certified-information-systems-auditor-cisa/",
+      "destination": "/courses/cybersecurity-ethical-hacking/certified-information-systems-auditor-cisa-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/ar-vr-technologies-training",
+      "destination": "/courses/ui-and-ux/ar-vr-technologies-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/ar-vr-technologies-training/",
+      "destination": "/courses/ui-and-ux/ar-vr-technologies-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/workday-studio-training",
+      "destination": "/courses/digital-marketing-business-tools/workday-studio-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/workday-studio-training/",
+      "destination": "/courses/digital-marketing-business-tools/workday-studio-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/programming-basics-training",
+      "destination": "/courses/database-management-system/programming-basics-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/programming-basics-training/",
+      "destination": "/courses/database-management-system/programming-basics-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/oracle-weblogic-server",
+      "destination": "/courses/oracle/oracle-weblogic-server-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/oracle-weblogic-server/",
+      "destination": "/courses/oracle/oracle-weblogic-server-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/ai-for-automation-course-training-in-chennai",
+      "destination": "/courses/database-management-system/ai-for-automation-course-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/ai-for-automation-course-training-in-chennai/",
+      "destination": "/courses/database-management-system/ai-for-automation-course-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/tally-accounting-online-training",
+      "destination": "/courses/database-management-system/tally-accounting-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/tally-accounting-online-training/",
+      "destination": "/courses/database-management-system/tally-accounting-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap-data-archiving",
+      "destination": "/courses/sap-courses/sap-data-archiving-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap-data-archiving/",
+      "destination": "/courses/sap-courses/sap-data-archiving-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/docker-training-in-chennai",
+      "destination": "/courses/cloud-computing-devops/docker-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/docker-training-in-chennai/",
+      "destination": "/courses/cloud-computing-devops/docker-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/autocad-training",
+      "destination": "/courses/digital-marketing-business-tools/autocad-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/autocad-training/",
+      "destination": "/courses/digital-marketing-business-tools/autocad-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/blue-prism-training",
+      "destination": "/courses/cloud-computing-devops/blue-prism-training/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/blue-prism-training/",
+      "destination": "/courses/cloud-computing-devops/blue-prism-training/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/hardware-networking-training",
+      "destination": "/courses/digital-marketing-business-tools/hardware-networking-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/hardware-networking-training/",
+      "destination": "/courses/digital-marketing-business-tools/hardware-networking-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/plc-scada-training",
+      "destination": "/courses/digital-marketing-business-tools/plc-scada-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/plc-scada-training/",
+      "destination": "/courses/digital-marketing-business-tools/plc-scada-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/devops-course-online",
+      "destination": "/courses/cloud-computing-devops/devops-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/devops-course-online/",
+      "destination": "/courses/cloud-computing-devops/devops-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/hr-analytics-training",
+      "destination": "/courses/database-management-system/hr-analytics-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/hr-analytics-training/",
+      "destination": "/courses/database-management-system/hr-analytics-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/ibm-watson-analytics",
+      "destination": "/courses/ibm/ibm-watson-analytics-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/ibm-watson-analytics/",
+      "destination": "/courses/ibm/ibm-watson-analytics-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/digital-literacy-training",
+      "destination": "/courses/database-management-system/digital-literacy-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/digital-literacy-training/",
+      "destination": "/courses/database-management-system/digital-literacy-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/informatica-mdm-online-training",
+      "destination": "/courses/data-integration/informatica-mdm-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/informatica-mdm-online-training/",
+      "destination": "/courses/data-integration/informatica-mdm-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/certified-information-security-manager-cism",
+      "destination": "/courses/cybersecurity-ethical-hacking/certified-information-security-manager-cism-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/certified-information-security-manager-cism/",
+      "destination": "/courses/cybersecurity-ethical-hacking/certified-information-security-manager-cism-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/appian-online-training",
+      "destination": "/courses/crm-enterprise-solutions/appian-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/appian-online-training/",
+      "destination": "/courses/crm-enterprise-solutions/appian-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/full-stack-java-training-in-chennai",
+      "destination": "/courses/full-stack-development/full-stack-java-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/full-stack-java-training-in-chennai/",
+      "destination": "/courses/full-stack-development/full-stack-java-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap-bobj",
+      "destination": "/courses/sap-courses/sap-bobj-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap-bobj/",
+      "destination": "/courses/sap-courses/sap-bobj-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/motion-graphics-training",
+      "destination": "/courses/digital-marketing-business-tools/motion-graphics-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/motion-graphics-training/",
+      "destination": "/courses/digital-marketing-business-tools/motion-graphics-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/palo-alto-training",
+      "destination": "/courses/cloud-computing-devops/palo-alto-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/palo-alto-training/",
+      "destination": "/courses/cloud-computing-devops/palo-alto-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/oracle-customercare",
+      "destination": "/courses/oracle/oracle-customercare-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/oracle-customercare/",
+      "destination": "/courses/oracle/oracle-customercare-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap-le",
+      "destination": "/courses/sap-courses/sap-le-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap-le/",
+      "destination": "/courses/sap-courses/sap-le-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/pl-and-sql-online-training-in-chennai",
+      "destination": "/courses/database-management-system/pl-and-sql-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/pl-and-sql-online-training-in-chennai/",
+      "destination": "/courses/database-management-system/pl-and-sql-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/digital-marketing-online-training-bangalore",
+      "destination": "/courses/digital-marketing-courses/digital-marketing-training-in-bangalore/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/digital-marketing-online-training-bangalore/",
+      "destination": "/courses/digital-marketing-courses/digital-marketing-training-in-bangalore/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/ccsk-foundation-training-in-chennai",
+      "destination": "/courses/cloud-computing-devops/ccsk-foundation-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/ccsk-foundation-training-in-chennai/",
+      "destination": "/courses/cloud-computing-devops/ccsk-foundation-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/tableau-certification-training-in-chennai",
+      "destination": "/courses/cloud-computing-devops/tableau-certification-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/tableau-certification-training-in-chennai/",
+      "destination": "/courses/cloud-computing-devops/tableau-certification-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/digital-marketing-training-hyderabad",
+      "destination": "/courses/digital-marketing-courses/digital-marketing-training-in-hyderabad/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/digital-marketing-training-hyderabad/",
+      "destination": "/courses/digital-marketing-courses/digital-marketing-training-in-hyderabad/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap/sap-sd",
+      "destination": "/courses/sap-courses/sap-sd-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap/sap-sd/",
+      "destination": "/courses/sap-courses/sap-sd-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap/sap-analytic-cloud",
+      "destination": "/courses/sap-courses/sap-analytic-cloud-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap/sap-analytic-cloud/",
+      "destination": "/courses/sap-courses/sap-analytic-cloud-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap/SAP ABAP",
+      "destination": "/courses/sap-courses/sap-abap-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap/SAP ABAP/",
+      "destination": "/courses/sap-courses/sap-abap-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap/SAP%20ABAP",
+      "destination": "/courses/sap-courses/sap-abap-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap/SAP%20ABAP/",
+      "destination": "/courses/sap-courses/sap-abap-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap/SAP PP",
+      "destination": "/courses/sap-courses/sap-pp-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap/SAP PP/",
+      "destination": "/courses/sap-courses/sap-pp-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap/SAP%20PP",
+      "destination": "/courses/sap-courses/sap-pp-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap/SAP%20PP/",
+      "destination": "/courses/sap-courses/sap-pp-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap/SAP FICO",
+      "destination": "/courses/sap-courses/sap-fico-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap/SAP FICO/",
+      "destination": "/courses/sap-courses/sap-fico-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap/SAP%20FICO",
+      "destination": "/courses/sap-courses/sap-fico-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap/SAP%20FICO/",
+      "destination": "/courses/sap-courses/sap-fico-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/ibm-maximo-training-chennai",
+      "destination": "/courses/digital-marketing-business-tools/ibm-maximo-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/ibm-maximo-training-chennai/",
+      "destination": "/courses/digital-marketing-business-tools/ibm-maximo-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap/sap-pp",
+      "destination": "/courses/sap-courses/sap-pp-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap/sap-pp/",
+      "destination": "/courses/sap-courses/sap-pp-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/course/machine-learning-online-course",
+      "destination": "/courses/data-science-artificial-intelligence/machine-learning-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/course/machine-learning-online-course/",
+      "destination": "/courses/data-science-artificial-intelligence/machine-learning-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/f/python",
+      "destination": "/courses/programming/python-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/f/python/",
+      "destination": "/courses/programming/python-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/coursedetails/Cyber Security",
+      "destination": "/courses/cybersecurity-ethical-hacking/cyber-security-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/coursedetails/Cyber Security/",
+      "destination": "/courses/cybersecurity-ethical-hacking/cyber-security-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/coursedetails/Cyber%20Security",
+      "destination": "/courses/cybersecurity-ethical-hacking/cyber-security-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/coursedetails/Cyber%20Security/",
+      "destination": "/courses/cybersecurity-ethical-hacking/cyber-security-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/coursedetails/Digital Marketing",
+      "destination": "/courses/digital-marketing-business-tools/digital-marketing-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/coursedetails/Digital Marketing/",
+      "destination": "/courses/digital-marketing-business-tools/digital-marketing-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/coursedetails/Digital%20Marketing",
+      "destination": "/courses/digital-marketing-business-tools/digital-marketing-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/coursedetails/Digital%20Marketing/",
+      "destination": "/courses/digital-marketing-business-tools/digital-marketing-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/software-testing-quality-assurance/r12-2-oracle-order-management-in-chennai-fundamentals-certification-online-training",
+      "destination": "/courses/software-testing-quality-assurance/r12-2-oracle-order-management-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/software-testing-quality-assurance/r12-2-oracle-order-management-in-chennai-fundamentals-certification-online-training/",
+      "destination": "/courses/software-testing-quality-assurance/r12-2-oracle-order-management-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/software-testing-quality-assurance/r12-2-oracle-order-management-fundamentals-certification-online-training",
+      "destination": "/courses/software-testing-quality-assurance/r12-2-oracle-order-management-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/software-testing-quality-assurance/r12-2-oracle-order-management-fundamentals-certification-online-training/",
+      "destination": "/courses/software-testing-quality-assurance/r12-2-oracle-order-management-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/r12-2-oracle-order-management-fundamentals-certification-online-training",
+      "destination": "/courses/software-testing-quality-assurance/r12-2-oracle-order-management-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/r12-2-oracle-order-management-fundamentals-certification-online-training/",
+      "destination": "/courses/software-testing-quality-assurance/r12-2-oracle-order-management-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/programming/python-development-online-training-in-chennai",
+      "destination": "/courses/programming/python-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/programming/python-development-online-training-in-chennai/",
+      "destination": "/courses/programming/python-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/full-stack-development/python-development-online-training-in-chennai",
+      "destination": "/courses/programming/python-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/full-stack-development/python-development-online-training-in-chennai/",
+      "destination": "/courses/programming/python-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/web-development/python-development-online-training-in-chennai",
+      "destination": "/courses/programming/python-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/web-development/python-development-online-training-in-chennai/",
+      "destination": "/courses/programming/python-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/python-development-online-training-in-chennai",
+      "destination": "/courses/programming/python-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/python-development-online-training-in-chennai/",
+      "destination": "/courses/programming/python-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap-courses/sap-quality-management-\\(qm\\)-training-in-chennai",
+      "destination": "/courses/sap-courses/sap-qm-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap-courses/sap-quality-management-\\(qm\\)-training-in-chennai/",
+      "destination": "/courses/sap-courses/sap-qm-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap-quality-management-\\(qm\\)-training-in-chennai",
+      "destination": "/courses/sap-courses/sap-qm-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap-quality-management-\\(qm\\)-training-in-chennai/",
+      "destination": "/courses/sap-courses/sap-qm-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap/sap-quality-management-\\(qm\\)",
+      "destination": "/courses/sap-courses/sap-qm-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap/sap-quality-management-\\(qm\\)/",
+      "destination": "/courses/sap-courses/sap-qm-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap-courses/sap-master-data-governance-\\(mdg\\)-on-s-4hana-training-in-chennai",
+      "destination": "/courses/sap-courses/sap-mdg-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap-courses/sap-master-data-governance-\\(mdg\\)-on-s-4hana-training-in-chennai/",
+      "destination": "/courses/sap-courses/sap-mdg-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap-courses/sap-transportation-management-training-in-chennai",
+      "destination": "/courses/sap-courses/sap-tm-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap-courses/sap-transportation-management-training-in-chennai/",
+      "destination": "/courses/sap-courses/sap-tm-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap-transportation-management-training-in-chennai",
+      "destination": "/courses/sap-courses/sap-tm-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap-transportation-management-training-in-chennai/",
+      "destination": "/courses/sap-courses/sap-tm-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap/sap-transportation-management-training-in-chennai",
+      "destination": "/courses/sap-courses/sap-tm-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap/sap-transportation-management-training-in-chennai/",
+      "destination": "/courses/sap-courses/sap-tm-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap/sap-transportation-management",
+      "destination": "/courses/sap-courses/sap-tm-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/sap/sap-transportation-management/",
+      "destination": "/courses/sap-courses/sap-tm-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/coursedetails/ReactJS",
+      "destination": "/courses/full-stack-development/react-js-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/coursedetails/ReactJS/",
+      "destination": "/courses/full-stack-development/react-js-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/f/ReactJS",
+      "destination": "/courses/full-stack-development/react-js-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/f/ReactJS/",
+      "destination": "/courses/full-stack-development/react-js-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/data-science-with-python-training-in-chennai",
+      "destination": "/courses/data-science-artificial-intelligence/data-science-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/data-science-with-python-training-in-chennai/",
+      "destination": "/courses/data-science-artificial-intelligence/data-science-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
       "source": "/course",
       "destination": "/courses/",
       "statusCode": 301
