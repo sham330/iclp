@@ -229,7 +229,7 @@ export default function CorporateTraining() {
               <div className="mb-4">
                 <span className="text-sm text-gray-500 mb-2 block">Training Partner:</span>
                 <img
-                  src="/infosys.jpg"
+                  src="/Infosys.jpg"
                   alt="Infosys logo"
                  
                   className="w-[120px] h-[60px]  grayscale hover:grayscale-0 transition-all"

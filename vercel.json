@@ -4101,6 +4101,66 @@
       "statusCode": 301
     },
     {
+      "source": "/course/pega-online-training-in-chennai",
+      "destination": "/courses/digital-marketing-business-tools/pega-online-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/course/pega-online-training-in-chennai/",
+      "destination": "/courses/digital-marketing-business-tools/pega-online-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/course/sap-mm-training",
+      "destination": "/courses/sap-courses/sap-mm-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/course/sap-mm-training/",
+      "destination": "/courses/sap-courses/sap-mm-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/course/workday-finance-training-in-chennai",
+      "destination": "/courses/cloud-computing-devops/workday-finance-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/course/workday-finance-training-in-chennai/",
+      "destination": "/courses/cloud-computing-devops/workday-finance-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/course/sap-fico-training",
+      "destination": "/courses/sap-courses/sap-fico-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/course/sap-fico-training/",
+      "destination": "/courses/sap-courses/sap-fico-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/infosys.jpg",
+      "destination": "/Infosys.jpg",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog-21.png",
+      "destination": "/blog-20.jpeg",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog-40.png",
+      "destination": "/blog-39.jpeg",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog-66.jpeg",
+      "destination": "/blog-65.png",
+      "statusCode": 301
+    },
+    {
       "source": "/course",
       "destination": "/courses/",
       "statusCode": 301

@@ -392,6 +392,10 @@ const redirects = {
   '/coursedetails/ReactJS': '/courses/full-stack-development/react-js-training-in-chennai',
   '/f/ReactJS': '/courses/full-stack-development/react-js-training-in-chennai',
   '/courses/data-science-with-python-training-in-chennai': '/courses/data-science-artificial-intelligence/data-science-training-in-chennai',
+  '/course/pega-online-training-in-chennai': '/courses/digital-marketing-business-tools/pega-online-training-in-chennai',
+  '/course/sap-mm-training': '/courses/sap-courses/sap-mm-training-in-chennai',
+  '/course/workday-finance-training-in-chennai': '/courses/cloud-computing-devops/workday-finance-training-in-chennai',
+  '/course/sap-fico-training': '/courses/sap-courses/sap-fico-training-in-chennai',
   '/course': '/courses',
 };
 

@@ -5446,13 +5446,12 @@
     "Wage Type Creation and Payroll Run with Posting to Financial Accounting"
   ]
 },{
-  "course_name": "SAP GRC Process Control",
-  "name": "SAP GRC Process Control Training in Chennai",
-  "path": "sap-grc-process-control-training-in-chennai",
-
-  "description": "Join SAP GRC Process Control Training in Chennai at ICLP Technologies with real-time projects, live instructor-led online classes, certification guidance, and placement assistance. Learn SAP GRC Process Control modules including risk management, internal control management, control testing, automated monitoring, and issue remediation with hands-on implementation scenarios.",
-  "meta_title": "SAP GRC Process Control Training in Chennai",
-  "meta_description": "Take your governance, risk, and compliance career forward with SAP GRC Process Control Training in Chennai covering risk management, controls, testing, monitoring, and remediation.",
+  "course_name": "SAP Security GRC",
+  "name":"SAP Security GRC Online Training",
+  "path": "sap-security-grc-online-training-in-chennai",
+  "description": "Looking for the best SAP Security GRC Online Training? ICLP Technologies offers industry-oriented SAP Security GRC training for freshers, graduates, working professionals and SAP consultants who want to develop their careers in SAP security, governance, risk and compliance. Our SAP Security GRC Online Training program provides practical knowledge of GRC Access Control, Risk Analysis and Remediation (RAR), Super User Privilege Management (SPM), Compliant User Provisioning (CUP) and Enterprise Role Management (ERM). Learn how to identify segregation of duties (SOD) risks, build risk rules, design mitigation strategies, manage Fire Fighter access, configure provisioning workflows and generate roles through hands-on exercises. With experienced trainers, structured learning, practical assignments and placement assistance, we help learners develop the technical skills required to explore opportunities in the SAP security and compliance industry. Start your SAP Security GRC learning journey with ICLP Technologies today!",
+  "meta_title": "SAP Security GRC Online Training | ICLP Technologies",
+  "meta_description": "Join SAP Security GRC Online Training at ICLP Technologies. Learn GRC Access Control, RAR, SPM, CUP and ERM through practical exercises and placement assistance.",
   "schema": {
     "@context": "https://schema.org",
     "@graph": [
@@ -5461,7 +5460,7 @@
         "@id": "https://iclptech.in/#organization",
         "name": "ICLP Technologies",
         "url": "https://iclptech.in",
-        "logo": "https://iclptech.in/assets/logo/logo2.png",
+        "logo": "https://iclptech.in/favicon.png",
         "sameAs": [
           "https://www.instagram.com/iclp_technologies",
           "https://facebook.com/iclp-technologies",
@@ -5486,47 +5485,45 @@
       },
       {
         "@type": "Service",
-        "@id": "https://iclptech.in/courses/sap/sap-grc-process-control-training-in-chennai/#service",
-        "name": "SAP GRC Process Control Training in Chennai",
+        "@id": "https://iclptech.in/courses/data-integration/sap-security-grc-online-training-in-chennai/#service",
+        "name": "SAP Security GRC Online Training",
         "provider": {
           "@id": "https://iclptech.in/#organization"
         },
         "areaServed": "India",
-        "serviceType": "SAP GRC Process Control Functional Course with Placement Support"
+        "serviceType": "SAP Security GRC Course with Placement Support"
       },
       {
         "@type": "Course",
-        "@id": "https://iclptech.in/courses/sap/sap-grc-process-control-training-in-chennai/#course",
-        "name": "SAP GRC Process Control Training in Chennai",
-        "description": "Join SAP GRC Process Control Training in Chennai at ICLP Technologies with real-time projects, certification guidance, online classes, and placement assistance.",
+        "@id": "https://iclptech.in/courses/data-integration/sap-security-grc-online-training-in-chennai/#course",
+        "name": "SAP Security GRC Online Training",
+        "description": "Join SAP Security GRC Online Training at ICLP Technologies. Learn GRC Access Control, RAR, SPM, CUP and ERM through practical exercises and placement assistance.",
         "provider": {
           "@id": "https://iclptech.in/#organization"
         },
         "courseMode": [
-          "Online",
-          "Classroom"
+          "Online"
         ],
         "inLanguage": "English",
         "educationalLevel": "Beginner to Advanced",
-        "occupationalCredentialAwarded": "SAP GRC Process Control Course Completion Certificate",
-        "timeRequired": "PT40H",
-        "keywords": "SAP GRC Process Control Training in Chennai, SAP GRC Online Training, SAP GRC Process Control Course, SAP GRC Functional Training, SAP GRC Placement Training, SAP Governance Risk and Compliance Training, SAP GRC Process Control Certification Course, SAP GRC Training Institute",
+        "occupationalCredentialAwarded": "ICLP SAP Security GRC Course Completion Certificate",
+        "keywords": "SAP Security GRC Online Training, SAP GRC Course, SAP GRC Access Control Training, SAP Security Training, Risk Analysis and Remediation Training, Super User Privilege Management, Compliant User Provisioning, Enterprise Role Management",
         "about": [
           {
             "@type": "Thing",
-            "name": "SAP GRC"
+            "name": "SAP GRC Access Control"
           },
           {
             "@type": "Thing",
-            "name": "SAP GRC Process Control"
+            "name": "Risk Analysis and Remediation (RAR) and Segregation of Duties"
           },
           {
             "@type": "Thing",
-            "name": "Risk and Compliance Management"
+            "name": "Super User Privilege Management (SPM) and Fire Fighter Access"
           },
           {
             "@type": "Thing",
-            "name": "Internal Control Management"
+            "name": "Compliant User Provisioning (CUP) and Enterprise Role Management (ERM)"
           }
         ],
         "audience": {
@@ -5540,20 +5537,15 @@
         },
         "offers": {
           "@type": "Offer",
-          "url": "https://iclptech.in/courses/sap/sap-grc-process-control-training-in-chennai/",
+          "url": "https://iclptech.in/courses/data-integration/sap-security-grc-online-training-in-chennai/",
           "price": "Contact for fees",
           "priceCurrency": "INR",
           "availability": "https://schema.org/InStock"
-        },
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.8",
-          "ratingCount": 2850
         }
       },
       {
         "@type": "BreadcrumbList",
-        "@id": "https://iclptech.in/courses/sap/sap-grc-process-control-training-in-chennai/#breadcrumb",
+        "@id": "https://iclptech.in/courses/data-integration/sap-security-grc-online-training-in-chennai/#breadcrumb",
         "itemListElement": [
           {
             "@type": "ListItem",
@@ -5570,53 +5562,93 @@
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "SAP GRC Process Control Training",
-            "item": "https://iclptech.in/courses/sap/sap-grc-process-control-training-in-chennai/"
+            "name": "SAP Security GRC Online Training",
+            "item": "https://iclptech.in/courses/data-integration/sap-security-grc-online-training-in-chennai/"
           }
         ]
       },
       {
         "@type": "FAQPage",
-        "@id": "https://iclptech.in/courses/sap/sap-grc-process-control-training-in-chennai/#faq",
+        "@id": "https://iclptech.in/courses/data-integration/sap-security-grc-online-training-in-chennai/#faq",
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "What is SAP GRC Process Control Training?",
+            "name": "What is SAP Security GRC Online Training?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "SAP GRC Process Control Training helps students learn how to manage risks, controls, testing, monitoring, and compliance within SAP systems, covering end-to-end governance, risk, and compliance workflows."
+              "text": "SAP Security GRC Online Training teaches you how to manage user access, identify segregation of duties risks, control emergency access and automate user provisioning and role management using SAP GRC Access Control components such as RAR, SPM, CUP and ERM."
             }
           },
           {
             "@type": "Question",
-            "name": "Is SAP GRC Process Control good for freshers?",
+            "name": "Who can join SAP Security GRC Online Training?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes. Freshers from finance, audit, IT, ERP, and compliance backgrounds can start a successful career in SAP GRC Process Control."
+              "text": "Freshers, graduates, working professionals, SAP Basis and security consultants, auditors and career switchers who want to build a career in SAP security and compliance can join this training."
             }
           },
           {
             "@type": "Question",
-            "name": "Do you provide placement assistance?",
+            "name": "Does ICLP Technologies provide placement assistance?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes. ICLP Technologies provides placement support, resume preparation, interview guidance, and career assistance."
+              "text": "Yes. ICLP Technologies provides placement assistance, resume guidance, interview preparation and career support."
             }
           },
           {
             "@type": "Question",
-            "name": "Is online SAP GRC Process Control training available?",
+            "name": "Is SAP Security GRC training available online?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes. We provide SAP GRC Process Control Online Training with live instructor-led sessions and recorded classes."
+              "text": "Yes. The training is delivered online through instructor-led sessions, so you can learn from your preferred location. Contact our team for batch details."
             }
           },
           {
             "@type": "Question",
-            "name": "Do I need SAP ABAP or coding knowledge for GRC Process Control?",
+            "name": "Do I need coding knowledge to learn SAP Security GRC?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "No. SAP GRC Process Control Training mainly focuses on risk and control workflows, business process configuration, and functional implementation concepts."
+              "text": "No coding knowledge is required to get started. A basic understanding of SAP systems and user access concepts is helpful, and the training starts with an overview of GRC Access Control."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Which components are covered in the SAP Security GRC course?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The training covers GRC Access Control, Risk Analysis and Remediation (RAR), Super User Privilege Management (SPM), Compliant User Provisioning (CUP) and Enterprise Role Management (ERM), along with RFC, JCo and background job requirements."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What security and compliance topics are included in the course?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "You will learn segregation of duties (SOD), risk and rule building, remediation and mitigation strategies, Fire Fighter access, user provisioning workflows, role generation, PFCG role proposals and GRC configuration and troubleshooting."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is the duration of the SAP Security GRC Online Training program?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The duration and schedule depend on the selected batch and learning mode. Contact our team for the current batch details."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is the salary after completing an SAP Security GRC course?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Salary depends on educational qualifications, technical skills, practical experience, job role and employer. Developing strong SAP security, GRC and project skills can help candidates prepare for relevant opportunities."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How can I join SAP Security GRC Online Training?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "You can contact ICLP Technologies at +91 8681026181 to enquire about online batches and upcoming schedules."
             }
           }
         ]
@@ -5625,272 +5657,174 @@
   },
   "faqs": [
     {
-      "question": "What is SAP GRC Process Control Training?",
-      "answer": "SAP GRC Process Control Training helps students learn how to manage risks, controls, testing, monitoring, and compliance within SAP systems, covering end-to-end governance, risk, and compliance workflows."
+      "question": "What is SAP Security GRC Online Training?",
+      "answer": "SAP Security GRC Online Training teaches you how to manage user access, identify segregation of duties risks, control emergency access and automate user provisioning and role management using SAP GRC Access Control components such as RAR, SPM, CUP and ERM."
     },
     {
-      "question": "Is SAP GRC Process Control good for freshers?",
-      "answer": "Yes. Freshers from finance, audit, IT, ERP, and compliance backgrounds can start a successful career in SAP GRC Process Control."
+      "question": "Who can join SAP Security GRC Online Training?",
+      "answer": "Freshers, graduates, working professionals, SAP Basis and security consultants, auditors and career switchers who want to build a career in SAP security and compliance can join this training."
     },
     {
-      "question": "Do you provide placement assistance?",
-      "answer": "Yes. ICLP Technologies provides placement support, resume preparation, interview guidance, and career assistance."
+      "question": "Does ICLP Technologies provide placement assistance?",
+      "answer": "Yes. ICLP Technologies provides placement assistance, resume guidance, interview preparation and career support."
     },
     {
-      "question": "Is online SAP GRC Process Control training available?",
-      "answer": "Yes. We provide SAP GRC Process Control Online Training with live instructor-led sessions and recorded classes."
+      "question": "Is SAP Security GRC training available online?",
+      "answer": "Yes. The training is delivered online through instructor-led sessions, so you can learn from your preferred location. Contact our team for batch details."
     },
     {
-      "question": "Do I need SAP ABAP or coding knowledge for GRC Process Control?",
-      "answer": "No. SAP GRC Process Control Training mainly focuses on risk and control workflows, business process configuration, and functional implementation concepts."
+      "question": "Do I need coding knowledge to learn SAP Security GRC?",
+      "answer": "No coding knowledge is required to get started. A basic understanding of SAP systems and user access concepts is helpful, and the training starts with an overview of GRC Access Control."
+    },
+    {
+      "question": "Which components are covered in the SAP Security GRC course?",
+      "answer": "The training covers GRC Access Control, Risk Analysis and Remediation (RAR), Super User Privilege Management (SPM), Compliant User Provisioning (CUP) and Enterprise Role Management (ERM), along with RFC, JCo and background job requirements."
+    },
+    {
+      "question": "What security and compliance topics are included in the course?",
+      "answer": "You will learn segregation of duties (SOD), risk and rule building, remediation and mitigation strategies, Fire Fighter access, user provisioning workflows, role generation, PFCG role proposals and GRC configuration and troubleshooting."
+    },
+    {
+      "question": "What is the duration of the SAP Security GRC Online Training program?",
+      "answer": "The duration and schedule depend on the selected batch and learning mode. Contact our team for the current batch details."
+    },
+    {
+      "question": "What is the salary after completing an SAP Security GRC course?",
+      "answer": "Salary depends on educational qualifications, technical skills, practical experience, job role and employer. Developing strong SAP security, GRC and project skills can help candidates prepare for relevant opportunities."
+    },
+    {
+      "question": "How can I join SAP Security GRC Online Training?",
+      "answer": "You can contact ICLP Technologies at +91 8681026181 to enquire about online batches and upcoming schedules."
     }
   ],
   "what_youll_learn": [
-    "SAP GRC Process Control Overview",
-    "Organization and Master Data Management",
-    "Risk Management and Risk-Control Mapping",
-    "Internal Control Management",
-    "Control Testing and Assessment",
-    "Automated and Continuous Monitoring",
-    "Issue and Remediation Management",
-    "Surveys, Certification and Compliance",
-    "Workflow and BRF+ Configuration",
-    "Reporting, Dashboards, Integration and Security"
+    "Overview of GRC Access Control",
+    "GRC Landscape, Release Roadmap and Compatibility",
+    "Project Planning and Stakeholders",
+    "Pre-Implementation and Considerations",
+    "RFC, JCo and Background Job Requirements",
+    "Risk Analysis and Remediation (RAR)",
+    "Segregation of Duties (SOD)",
+    "Risk and Rule Building",
+    "Remediation and Mitigation Strategy",
+    "Super User Privilege Management (SPM)",
+    "Fire Fighter Strategy and ID Mapping",
+    "Compliant User Provisioning (CUP)",
+    "User Provisioning Workflows and Reporting",
+    "Enterprise Role Management (ERM)",
+    "Role Generation and Proposals in PFCG and GRC",
+    "GRC Configuration and Troubleshooting"
   ],
   "syllabus": [
     {
-      "module": "SAP GRC Process Control Overview",
+      "module": "Overview of GRC Access Control",
       "subtopics": [
-        "Introduction to SAP GRC",
-        "GRC Process Control concepts",
-        "GRC components",
-        "Process Control vs Access Control",
-        "Architecture and system landscape",
-        "SAP ECC & S/4HANA integration",
-        "Process Control lifecycle"
+        "Understanding GRC applications, requirements and benefits",
+        "Understanding GRC landscape",
+        "Release roadmap and compatibility"
       ]
     },
     {
-      "module": "Organization & Master Data",
+      "module": "Project Planning and Stakeholders",
+      "subtopics": []
+    },
+    {
+      "module": "Pre-Implementation and Considerations",
+      "subtopics": []
+    },
+    {
+      "module": "Understanding RFC, JCo and Background Job Requirements",
+      "subtopics": []
+    },
+    {
+      "module": "Risk Analysis and Remediation (RAR)",
       "subtopics": [
-        "Organization hierarchy",
-        "Business processes",
-        "Sub-processes",
-        "Process owners",
-        "Control owners",
-        "Control performers",
-        "Reviewers and approvers",
-        "Master data synchronization"
+        "Understanding RAR functionality",
+        "Pre- and post-installation check lists",
+        "Understanding segregation of duties (SOD)",
+        "Understanding RAR data requirements",
+        "Conducting risks and rules workshop",
+        "RAR rule building exercise",
+        "Understanding Remediation and mitigation strategy",
+        "Configuring RAR",
+        "Troubleshooting RAR"
       ]
     },
     {
-      "module": "Risk Management",
+      "module": "Super User Privilege Management (SPM)",
       "subtopics": [
-        "Risk concepts",
-        "Risk identification",
-        "Risk assessment",
-        "Risk impact and probability",
-        "Risk rating",
-        "Risk-to-process mapping",
-        "Risk-to-control mapping",
-        "Risk mitigation",
-        "Residual risk"
+        "Understanding SPM functionality",
+        "Pre- and post-installation check lists",
+        "Understanding SPM data requirements",
+        "Understanding Fire Fighter strategy",
+        "Understanding SAP role, Fire fighter ID and end user ID mapping",
+        "Configuring SPM",
+        "Troubleshooting SPM"
       ]
     },
     {
-      "module": "Internal Control Management",
+      "module": "Compliant User Provisioning",
       "subtopics": [
-        "Internal control concepts",
-        "Preventive and detective controls",
-        "Manual and automated controls",
-        "Key controls",
-        "Control objectives",
-        "Control attributes",
-        "Control owners and performers",
-        "Control documentation",
-        "Control effectiveness"
+        "User provisioning process workflow: Role request",
+        "Advanced workflows",
+        "Master data and process logic",
+        "Reporting",
+        "Workflow engine",
+        "Compliance exercise and summary",
+        "Pre- and post-installation check lists",
+        "Conclusion"
       ]
     },
     {
-      "module": "Control Testing & Assessment",
+      "module": "Enterprise Role Management",
       "subtopics": [
-        "Control testing concepts",
-        "Test plans",
-        "Test procedures",
-        "Test samples",
-        "Evidence collection",
-        "Test execution",
-        "Test results",
-        "Control self-assessment",
-        "Review and approval",
-        "Control effectiveness assessment"
-      ]
-    },
-    {
-      "module": "Automated & Continuous Monitoring",
-      "subtopics": [
-        "Automated control monitoring",
-        "Monitoring strategies",
-        "Monitoring parameters",
-        "Exception detection",
-        "Exception analysis",
-        "Continuous control monitoring",
-        "Monitoring jobs",
-        "Alerts and notifications",
-        "Manual vs automated monitoring"
-      ]
-    },
-    {
-      "module": "Issue & Remediation Management",
-      "subtopics": [
-        "Issue management",
-        "Control deficiencies",
-        "Issue creation",
-        "Issue classification",
-        "Issue severity",
-        "Issue owners",
-        "Corrective actions",
-        "Remediation plans",
-        "Evidence submission",
-        "Issue closure",
-        "Escalation"
-      ]
-    },
-    {
-      "module": "Surveys, Certification & Compliance",
-      "subtopics": [
-        "Surveys and questionnaires",
-        "Risk assessments",
-        "Control assessments",
-        "Management certification",
-        "Control certification",
-        "Certification workflow",
-        "Compliance assessments",
-        "Review and approval",
-        "Certification reporting"
-      ]
-    },
-    {
-      "module": "Workflow & BRF+",
-      "subtopics": [
-        "GRC workflow concepts",
-        "MSMP workflow",
-        "Workflow stages and paths",
-        "Agents and approvers",
-        "Agent determination",
-        "Approval and rejection",
-        "Escalation",
-        "BRF+ fundamentals",
-        "Decision tables",
-        "Dynamic agent determination",
-        "Workflow troubleshooting"
-      ]
-    },
-    {
-      "module": "Reporting & Dashboards",
-      "subtopics": [
-        "Process Control reporting",
-        "Risk reports",
-        "Control reports",
-        "Testing reports",
-        "Issue reports",
-        "Remediation reports",
-        "Compliance reports",
-        "Management dashboards",
-        "KPI monitoring",
-        "Exception reporting"
-      ]
-    },
-    {
-      "module": "Integration, Security & Administration",
-      "subtopics": [
-        "SAP ECC integration",
-        "SAP S/4HANA integration",
-        "RFC and connectors",
-        "Data synchronization",
-        "GRC security roles",
-        "Process/control owner roles",
-        "Background jobs",
-        "Application logs",
-        "Workflow monitoring",
-        "Common troubleshooting",
-        "Production support"
-      ]
-    },
-    {
-      "module": "Real-Time Implementation Project",
-      "subtopics": [
-        "End-to-end GRC Process Control implementation",
-        "Organization setup",
-        "Business process creation",
-        "Risk creation",
-        "Control creation",
-        "Risk-control mapping",
-        "Control testing",
-        "Automated monitoring",
-        "Issue creation",
-        "Remediation",
-        "Workflow configuration",
-        "BRF+ configuration",
-        "Reporting and dashboards",
-        "UAT and production scenarios"
+        "Implementation Methodology in ERM",
+        "Role Generation using ERM",
+        "Pre- and post-installation check lists",
+        "Integration with CUP and RAR",
+        "Proposals in PFCG and GRC"
       ]
     }
   ],
-  "duration": "Flexible Batches",
-  "skill_level": "Beginner to Advanced (No Coding Required)",
-  "image": "/CourseDetails/sap-grc-process-control-training-in-chennai.png",
-  "placement_assurance": true,
-  "projects": [
-    "Risk Identification and Risk-Control Mapping Scenario",
-    "End-to-End Control Testing and Assessment Case Study",
-    "Automated Continuous Monitoring Implementation",
-    "Issue and Remediation Management Project",
-    "MSMP Workflow and BRF+ Configuration Project",
-    "GRC Reporting and Dashboard Implementation"
-  ],
-  "career_benefits": {
-    "heading": "Career Benefits of SAP GRC Process Control Training in Chennai",
-    "description": "SAP GRC Process Control is one of the most in-demand governance, risk, and compliance technologies used by multinational companies across finance, manufacturing, banking, healthcare, and enterprise domains. Build a strong career in SAP GRC with practical exposure, certification guidance, and placement support.",
-    "points": [
-      "<strong>High Demand in Governance, Risk and Compliance:</strong> Large organizations actively hiring SAP GRC Process Control Consultants, Risk Analysts, and Compliance Consultants.",
-      "<strong>Attractive Salary Packages:</strong> Freshers and professionals earn competitive packages in GRC and risk management roles.",
-      "<strong>Global Job Opportunities:</strong> SAP GRC skills are valued across India, the USA, Europe, Middle East, and Asia-Pacific markets.",
-      "<strong>Enterprise Risk Technology Exposure:</strong> Gain hands-on experience with SAP's governance, risk, and compliance platform.",
-      "<strong>Entry-Level Friendly:</strong> Freshers from finance, audit, IT, ERP, and compliance backgrounds can build a successful career in SAP GRC.",
-      "<strong>Diverse Career Roles:</strong> Work as SAP GRC Process Control Consultant, Risk and Compliance Analyst, Internal Audit Consultant, or GRC Support Consultant."
-    ]
-  },
-  "who_can_learn": [
-    "MBA Graduates",
-    "Finance and Audit Professionals",
-    "ERP Consultants",
-    "Risk and Compliance Professionals",
-    "Freshers",
-    "Working Professionals",
-    "IT and Business Analysts"
-  ],
-  "curriculum_overview": {
-    "heading": "SAP GRC Process Control Functional Training Curriculum",
-    "intro": "Our SAP GRC Process Control Functional Training program delivers 100% practical, industry-focused learning with real-time projects, end-to-end risk and control workflows, and placement-oriented guidance to make you job-ready in SAP GRC."
-  },
   "why_institute": {
-    "heading": "Why Choose ICLP Technologies for SAP GRC Process Control Training?",
-    "intro": "ICLP Technologies is one of the best SAP GRC Process Control Training institutes in Chennai, offering experienced trainers, hands-on project-based learning, certification support, and dedicated placement assistance.",
+    "heading": "Why Choose ICLP Technologies for <strong>SAP Security GRC Online Training</strong>?",
+    "intro": "Choosing the right training institute is an important step towards developing your technical skills. ICLP Technologies focuses on practical learning, industry-relevant course content and career preparation to help students build a foundation in SAP Security and Governance, Risk and Compliance.",
     "instructor_expertise": {
-      "heading": "Experienced SAP GRC Trainers",
-      "description": "Learn from SAP-certified GRC professionals with real-world implementation experience in multinational companies and consulting firms."
+      "heading": "Experienced SAP Security and GRC Trainers",
+      "description": "Learn important SAP security and GRC concepts with trainer guidance, practical demonstrations and structured training sessions. Understand how GRC Access Control components work through assignments, rule building exercises, configuration activities and troubleshooting scenarios."
     },
     "training_modes": {
-      "heading": "Flexible Learning Options",
-      "description": "Choose classroom training, online training, weekday batches, or weekend batches based on your schedule.",
+      "heading": "Flexible Online Training",
+      "description": "Choose an available batch that suits your schedule and learning preferences:",
       "options": [
-        "<strong>Live Instructor-Led Classes:</strong> Interactive sessions with Q&A, screen sharing, and hands-on labs.",
-        "<strong>Real-Time Projects:</strong> Practical implementation scenarios in risk management, controls, testing, monitoring, and remediation.",
-        "<strong>Flexible Batch Timings:</strong> Suitable for working professionals, fresh graduates, and career switchers.",
-        "<strong>Recorded Access:</strong> Lifetime access to recorded sessions, assignments, and interview preparation materials."
+        "<strong>Online SAP Security GRC Training:</strong> Attend instructor-led online sessions and learn SAP security and GRC concepts through practical demonstrations, assignments and trainer interaction",
+        "<strong>Weekday and Weekend Training:</strong> Explore available batch schedules to balance your learning with academic and professional commitments",
+        "<strong>Practical Project Training:</strong> Strengthen your understanding through risk and rule workshops, configuration exercises and compliance case studies",
+        "<strong>GRC Components Training:</strong> Practice working with RAR, SPM, CUP and ERM for access risk analysis, emergency access, user provisioning and role management"
       ]
     }
+  },
+  "duration": "Contact for Duration",
+  "skill_level": "Beginner to Advanced (No Coding Knowledge Required)",
+  "image": "/CourseDetails/sap-security-grc-online-training-in-chennai.png",
+  "placement_assurance": true,
+  "projects": [
+    "RAR Risks and Rules Workshop and Rule Building Exercise",
+    "SPM Fire Fighter Configuration Exercise",
+    "CUP Compliance Exercise",
+    "ERM Role Generation and Integration Exercise"
+  ],
+  "career_benefits": {
+    "heading": "Career Benefits of <strong>SAP Security GRC Online Training</strong>",
+    "description": "SAP Security and GRC have become an important part of modern business operations. Companies use SAP GRC to control user access, prevent fraud, meet audit requirements and reduce compliance risks.",
+    "points": [
+      "<strong>Growing Demand for SAP Security Professionals:</strong> Businesses across IT, banking, healthcare, finance, manufacturing, retail and logistics use SAP systems that require secure access management",
+      "<strong>Multiple Career Opportunities:</strong> Develop the knowledge required to explore roles such as SAP Security Consultant, SAP GRC Consultant, GRC Analyst, SAP Access Control Consultant and IT Audit Analyst",
+      "<strong>Learn Industry-Relevant GRC Components:</strong> Gain practical knowledge of RAR, SPM, CUP and ERM for access risk analysis, emergency access, user provisioning and role management",
+      "<strong>Build Compliance and Audit Skills:</strong> Learn segregation of duties, risk rules and mitigation strategies that support internal controls and audit requirements",
+      "<strong>Develop Configuration and Troubleshooting Skills:</strong> Understand installation check lists, configuration steps and troubleshooting for GRC Access Control components",
+      "<strong>Build a Strong Professional Profile:</strong> Combine technical learning, practical assignments and exercise experience to strengthen your profile for SAP security and GRC job opportunities"
+    ]
   }
 },{
   "course_name": "Medical Coding",
@@ -9102,7 +9036,903 @@
       "question": "Is there placement assistance?",
       "answer": "Yes. The program includes placement support, resume building, interview preparation, and career mentoring for SAP CPI and integration‑related roles."
     }
-  ]},
+  ]},{
+  "course_name": "SAP BTP CAP",
+  "name":"SAP BTP CAP Online Training",
+  "path": "sap-btp-cap-online-training-in-chennai",
+  "description": "Looking for the best SAP BTP CAP Online Training? ICLP Technologies offers industry-oriented SAP BTP CAP training for developers, SAP consultants, graduates and working professionals who want to build cloud applications on SAP Business Technology Platform. Our SAP BTP CAP Online Training program provides practical knowledge of SAP BTP, Cloud Application Programming Model (CAP), SAP HANA Cloud, SAP Integration Suite, SAP Fiori and AI and Machine Learning services. Learn how to build scalable applications, integrate systems, secure and monitor your solutions through hands-on exercises, case studies and labs. With experienced trainers, structured learning, practical labs and placement assistance, we help learners develop the technical skills required to explore opportunities in the SAP cloud development industry. Start your SAP BTP CAP learning journey with ICLP Technologies today!",
+  "meta_title": "SAP BTP CAP Online Training | ICLP Technologies",
+  "meta_description": "Join SAP BTP CAP Online Training at ICLP Technologies. Learn CAP, HANA Cloud, Integration Suite and Fiori through practical labs and placement assistance.",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "EducationalOrganization",
+        "@id": "https://iclptech.in/#organization",
+        "name": "ICLP Technologies",
+        "url": "https://iclptech.in",
+        "logo": "https://iclptech.in/favicon.png",
+        "sameAs": [
+          "https://www.instagram.com/iclp_technologies",
+          "https://facebook.com/iclp-technologies",
+          "http://linkedin.com/company/iclp-technologies",
+          "https://twitter.com/iclp_tech",
+          "https://youtube.com/@iclp_technologies"
+        ],
+        "areaServed": {
+          "@type": "Place",
+          "name": "Chennai"
+        },
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "telephone": "+91-8681026181",
+          "contactType": "customer support",
+          "areaServed": "IN",
+          "availableLanguage": [
+            "English",
+            "Tamil"
+          ]
+        }
+      },
+      {
+        "@type": "Service",
+        "@id": "https://iclptech.in/courses/sap/sap-btp-cap-online-training-in-chennai/#service",
+        "name": "SAP BTP CAP Online Training",
+        "provider": {
+          "@id": "https://iclptech.in/#organization"
+        },
+        "areaServed": "India",
+        "serviceType": "SAP BTP CAP Course with Placement Support"
+      },
+      {
+        "@type": "Course",
+        "@id": "https://iclptech.in/courses/sap/sap-btp-cap-online-training-in-chennai/#course",
+        "name": "SAP BTP CAP Online Training",
+        "description": "Join SAP BTP CAP Online Training at ICLP Technologies. Learn CAP, HANA Cloud, Integration Suite and Fiori through practical labs and placement assistance.",
+        "provider": {
+          "@id": "https://iclptech.in/#organization"
+        },
+        "courseMode": [
+          "Online"
+        ],
+        "inLanguage": "English",
+        "educationalLevel": "Beginner to Advanced",
+        "occupationalCredentialAwarded": "ICLP SAP BTP CAP Course Completion Certificate",
+        "keywords": "SAP BTP CAP Online Training, SAP BTP Training, SAP CAP Course, SAP Cloud Application Programming Model Training, SAP HANA Cloud Training, SAP Integration Suite Training, SAP Fiori Training",
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "SAP BTP"
+          },
+          {
+            "@type": "Thing",
+            "name": "Cloud Application Programming Model (CAP)"
+          },
+          {
+            "@type": "Thing",
+            "name": "SAP HANA Cloud and SAP Integration Suite"
+          },
+          {
+            "@type": "Thing",
+            "name": "SAP Fiori"
+          }
+        ],
+        "audience": {
+          "@type": "EducationalAudience",
+          "educationalRole": "student"
+        },
+        "hasCourseInstance": {
+          "@type": "CourseInstance",
+          "courseMode": "Online",
+          "inLanguage": "English"
+        },
+        "offers": {
+          "@type": "Offer",
+          "url": "https://iclptech.in/courses/sap/sap-btp-cap-online-training-in-chennai/",
+          "price": "Contact for fees",
+          "priceCurrency": "INR",
+          "availability": "https://schema.org/InStock"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://iclptech.in/courses/sap/sap-btp-cap-online-training-in-chennai/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://iclptech.in/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Courses",
+            "item": "https://iclptech.in/courses/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "SAP BTP CAP Online Training",
+            "item": "https://iclptech.in/courses/sap/sap-btp-cap-online-training-in-chennai/"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://iclptech.in/courses/sap/sap-btp-cap-online-training-in-chennai/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What is SAP BTP CAP Online Training?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "SAP BTP CAP Online Training teaches you how to build cloud applications on SAP Business Technology Platform using the Cloud Application Programming Model (CAP), along with SAP HANA Cloud, SAP Integration Suite, SAP Fiori, AI and machine learning services, security and monitoring."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Who can join SAP BTP CAP Online Training?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Developers, SAP consultants, graduates and working professionals who want to build and manage cloud applications on SAP BTP can join this training."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does ICLP Technologies provide placement assistance?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. ICLP Technologies provides placement assistance, resume guidance, interview preparation and career support."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is SAP BTP CAP training available online?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. The training is delivered online through instructor-led sessions, so you can learn from your preferred location. Contact our team for batch details."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do I need prior SAP knowledge to learn SAP BTP CAP?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The training begins with an introduction to SAP BTP, so you can start with the fundamentals. Basic programming knowledge can help you learn faster."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Which topics are covered in the SAP BTP CAP course?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The training covers SAP BTP, SAP Cloud Platform essentials, the Cloud Application Programming Model, SAP HANA Cloud, SAP Integration Suite, AI and machine learning services, SAP Fiori and UX, security and compliance, and monitoring and operations."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is the duration of the SAP BTP CAP Online Training program?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The duration and schedule depend on the selected batch and learning mode. Contact our team for the current batch details."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Will I work on hands-on projects during the training?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. The training includes real-world case studies, hands-on exercises, practical applications and project work or labs to apply the concepts you learn."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is the salary after completing a SAP BTP CAP course?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Salary depends on educational qualifications, technical skills, practical experience, job role and employer. Developing strong technical and project skills can help candidates prepare for relevant opportunities."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How can I join SAP BTP CAP Online Training?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "You can contact ICLP Technologies at +91 8681026181 to enquire about online batches and upcoming schedules."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "question": "What is SAP BTP CAP Online Training?",
+      "answer": "SAP BTP CAP Online Training teaches you how to build cloud applications on SAP Business Technology Platform using the Cloud Application Programming Model (CAP), along with SAP HANA Cloud, SAP Integration Suite, SAP Fiori, AI and machine learning services, security and monitoring."
+    },
+    {
+      "question": "Who can join SAP BTP CAP Online Training?",
+      "answer": "Developers, SAP consultants, graduates and working professionals who want to build and manage cloud applications on SAP BTP can join this training."
+    },
+    {
+      "question": "Does ICLP Technologies provide placement assistance?",
+      "answer": "Yes. ICLP Technologies provides placement assistance, resume guidance, interview preparation and career support."
+    },
+    {
+      "question": "Is SAP BTP CAP training available online?",
+      "answer": "Yes. The training is delivered online through instructor-led sessions, so you can learn from your preferred location. Contact our team for batch details."
+    },
+    {
+      "question": "Do I need prior SAP knowledge to learn SAP BTP CAP?",
+      "answer": "The training begins with an introduction to SAP BTP, so you can start with the fundamentals. Basic programming knowledge can help you learn faster."
+    },
+    {
+      "question": "Which topics are covered in the SAP BTP CAP course?",
+      "answer": "The training covers SAP BTP, SAP Cloud Platform essentials, the Cloud Application Programming Model, SAP HANA Cloud, SAP Integration Suite, AI and machine learning services, SAP Fiori and UX, security and compliance, and monitoring and operations."
+    },
+    {
+      "question": "What is the duration of the SAP BTP CAP Online Training program?",
+      "answer": "The duration and schedule depend on the selected batch and learning mode. Contact our team for the current batch details."
+    },
+    {
+      "question": "Will I work on hands-on projects during the training?",
+      "answer": "Yes. The training includes real-world case studies, hands-on exercises, practical applications and project work or labs to apply the concepts you learn."
+    },
+    {
+      "question": "What is the salary after completing a SAP BTP CAP course?",
+      "answer": "Salary depends on educational qualifications, technical skills, practical experience, job role and employer. Developing strong technical and project skills can help candidates prepare for relevant opportunities."
+    },
+    {
+      "question": "How can I join SAP BTP CAP Online Training?",
+      "answer": "You can contact ICLP Technologies at +91 8681026181 to enquire about online batches and upcoming schedules."
+    }
+  ],
+  "what_youll_learn": [
+    "SAP BTP Fundamentals",
+    "SAP Cloud Platform Essentials",
+    "Cloud Application Programming Model (CAP)",
+    "Data Modeling with CAP",
+    "SAP HANA Cloud",
+    "Data Management and Analytics",
+    "SAP Integration Suite",
+    "Integration Patterns and Best Practices",
+    "AI and Machine Learning Services",
+    "Predictive Analytics and Automation",
+    "SAP Fiori Application Development",
+    "UX Design Principles",
+    "Security and Compliance on SAP BTP",
+    "Application Monitoring and Operations",
+    "Support and Troubleshooting Techniques",
+    "Real-World Case Studies and Labs"
+  ],
+  "syllabus": [
+    {
+      "module": "Introduction to SAP BTP",
+      "subtopics": [
+        "Overview of SAP BTP",
+        "Key features and capabilities",
+        "Use cases and benefits"
+      ]
+    },
+    {
+      "module": "SAP Cloud Platform Essentials",
+      "subtopics": [
+        "Introduction to SAP Cloud Platform (SCP)",
+        "Overview of SCP services",
+        "SCP Architecture and deployment models"
+      ]
+    },
+    {
+      "module": "Cloud Application Programming Model (CAP)",
+      "subtopics": [
+        "Introduction to the CAP Model",
+        "Building scalable applications with CAP",
+        "Data modeling and instance"
+      ]
+    },
+    {
+      "module": "SAP HANA Cloud",
+      "subtopics": [
+        "Introduction to SAP HANA Cloud",
+        "Data management and analytics capabilities",
+        "Integration with SAP BTP services"
+      ]
+    },
+    {
+      "module": "SAP Integration Suite",
+      "subtopics": [
+        "Overview of SAP Integration Suite",
+        "Integration patterns and best practices",
+        "Building and managing integrations"
+      ]
+    },
+    {
+      "module": "SAP AI and Machine Learning Services",
+      "subtopics": [
+        "Introduction to AI and machine learning on SAP BTP",
+        "Implementing predictive analytics and machine learning models",
+        "Using AI services for automation and optimization"
+      ]
+    },
+    {
+      "module": "SAP Fiori and UX",
+      "subtopics": [
+        "Introduction to SAP Fiori",
+        "Design principles and UX guidelines",
+        "Developing Fiori applications on SAP BTP"
+      ]
+    },
+    {
+      "module": "Security and Compliance on SAP BTP",
+      "subtopics": [
+        "Security principles and best practices",
+        "Implementing security measures on SAP BTP",
+        "Compliance requirements and considerations"
+      ]
+    },
+    {
+      "module": "Monitoring, Operations, and Support",
+      "subtopics": [
+        "Monitoring and managing applications on SAP BTP",
+        "Operational best practices",
+        "Support and troubleshooting techniques"
+      ]
+    },
+    {
+      "module": "Case Studies and Practical Applications",
+      "subtopics": [
+        "Real-world case studies of SAP BTP implementations",
+        "Hands-on exercises and practical applications",
+        "Project work or labs to apply learned concepts"
+      ]
+    }
+  ],
+  "why_institute": {
+    "heading": "Why Choose ICLP Technologies for <strong>SAP BTP CAP Online Training</strong>?",
+    "intro": "Choosing the right training institute is an important step towards developing your technical skills. ICLP Technologies focuses on practical learning, industry-relevant course content and career preparation to help students build a foundation in SAP BTP and the Cloud Application Programming Model.",
+    "instructor_expertise": {
+      "heading": "Experienced SAP BTP Trainers",
+      "description": "Learn important SAP BTP and CAP concepts with trainer guidance, practical demonstrations and structured training sessions. Understand how the platform works through hands-on exercises, application development, integration activities and labs."
+    },
+    "training_modes": {
+      "heading": "Flexible Online Training",
+      "description": "Choose an available batch that suits your schedule and learning preferences:",
+      "options": [
+        "<strong>Online SAP BTP CAP Training:</strong> Attend instructor-led online sessions and learn SAP BTP concepts through practical demonstrations, assignments and trainer interaction",
+        "<strong>Weekday and Weekend Training:</strong> Explore available batch schedules to balance your learning with academic and professional commitments",
+        "<strong>Hands-On Lab Training:</strong> Apply what you learn through practical exercises, labs and project work on SAP BTP",
+        "<strong>Practical Case Study Training:</strong> Strengthen your understanding through real-world case studies of SAP BTP implementations"
+      ]
+    }
+  },
+  "duration": "Contact for Duration",
+  "skill_level": "Beginner to Advanced",
+  "image": "/CourseDetails/sap-btp-cap-online-training-in-chennai.png",
+  "placement_assurance": true,
+  "projects": [
+    "Hands-On Exercises and Practical Applications",
+    "Real-World SAP BTP Case Studies",
+    "Project Work and Labs",
+    "Fiori Application Development on SAP BTP"
+  ],
+  "career_benefits": {
+    "heading": "Career Benefits of <strong>SAP BTP CAP Online Training</strong>",
+    "description": "SAP BTP is a platform for building, integrating and extending business applications in the cloud. Organizations that use SAP solutions need professionals who can develop, integrate, secure and manage applications on it.",
+    "points": [
+      "<strong>Growing Demand for SAP BTP Professionals:</strong> Organizations using SAP solutions look for professionals who can build and extend cloud applications on SAP BTP",
+      "<strong>Multiple Career Opportunities:</strong> Develop the knowledge required to explore roles such as SAP BTP Developer, SAP CAP Developer, SAP Cloud Application Developer, SAP Integration Consultant and SAP Fiori Developer",
+      "<strong>Learn Industry-Relevant Technologies:</strong> Gain practical knowledge of CAP, SAP HANA Cloud, SAP Integration Suite and SAP Fiori for cloud application development",
+      "<strong>Develop Cloud Application Skills:</strong> Understand how to build scalable applications, model data, integrate services and apply security and monitoring practices on SAP BTP",
+      "<strong>Explore AI and Integration Capabilities:</strong> Learn how AI and machine learning services and integration patterns support automation and optimization",
+      "<strong>Build a Strong Professional Profile:</strong> Combine technical learning, hands-on labs and project experience to strengthen your profile for SAP cloud job opportunities"
+    ]
+  }
+},{
+  "course_name": "Data Analytics with AI",
+  "name":"Data Analytics with AI Online Training",
+  "path": "data-analytics-with-ai-online-training-in-chennai",
+  "description": "Looking for the best Data Analytics with AI Online Training? ICLP Technologies offers industry-oriented Data Analytics with AI training for freshers, graduates, working professionals and non-IT candidates who want to develop their careers in data analytics, business intelligence and artificial intelligence. Our Data Analytics with AI Online Training program provides practical knowledge of Advanced Excel, SQL, Power BI, Tableau, Python, Machine Learning and Generative AI. Learn how to work with business data, create interactive dashboards, use AI tools such as ChatGPT, Google Gemini and Microsoft Copilot to speed up analysis and reporting, and generate meaningful insights through hands-on exercises. With experienced trainers, structured learning, practical assignments and placement assistance, we help learners develop the technical skills required to explore opportunities in the AI-driven data analytics industry. Start your Data Analytics with AI learning journey with ICLP Technologies today!",
+  "meta_title": "Data Analytics with AI Online Training | ICLP Technologies",
+  "meta_description": "Join Data Analytics with AI Online Training at ICLP Technologies. Learn Excel, SQL, Power BI, Python and GenAI through projects and placement assistance.",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "EducationalOrganization",
+        "@id": "https://iclptech.in/#organization",
+        "name": "ICLP Technologies",
+        "url": "https://iclptech.in",
+        "logo": "https://iclptech.in/favicon.png",
+        "sameAs": [
+          "https://www.instagram.com/iclp_technologies",
+          "https://facebook.com/iclp-technologies",
+          "http://linkedin.com/company/iclp-technologies",
+          "https://twitter.com/iclp_tech",
+          "https://youtube.com/@iclp_technologies"
+        ],
+        "areaServed": {
+          "@type": "Place",
+          "name": "Chennai"
+        },
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "telephone": "+91-8681026181",
+          "contactType": "customer support",
+          "areaServed": "IN",
+          "availableLanguage": [
+            "English",
+            "Tamil"
+          ]
+        }
+      },
+      {
+        "@type": "Service",
+        "@id": "https://iclptech.in/courses/data-integration/data-analytics-with-ai-online-training-in-chennai/#service",
+        "name": "Data Analytics with AI Online Training",
+        "provider": {
+          "@id": "https://iclptech.in/#organization"
+        },
+        "areaServed": "India",
+        "serviceType": "Data Analytics with AI Course with Placement Support"
+      },
+      {
+        "@type": "Course",
+        "@id": "https://iclptech.in/courses/data-integration/data-analytics-with-ai-online-training-in-chennai/#course",
+        "name": "Data Analytics with AI Online Training",
+        "description": "Join Data Analytics with AI Online Training at ICLP Technologies. Learn Excel, SQL, Power BI, Python and GenAI through projects and placement assistance.",
+        "provider": {
+          "@id": "https://iclptech.in/#organization"
+        },
+        "courseMode": [
+          "Online"
+        ],
+        "inLanguage": "English",
+        "educationalLevel": "Beginner to Advanced",
+        "occupationalCredentialAwarded": "ICLP Data Analytics with AI Course Completion Certificate",
+        "keywords": "Data Analytics with AI Online Training, Data Analytics with AI Course, AI for Data Analytics Training, Generative AI Data Analytics Course, Data Analyst Training with AI, Power BI Training, SQL Training, Python for Data Analytics",
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Data Analytics"
+          },
+          {
+            "@type": "Thing",
+            "name": "Artificial Intelligence and Generative AI"
+          },
+          {
+            "@type": "Thing",
+            "name": "Power BI, Tableau, SQL and Python"
+          },
+          {
+            "@type": "Thing",
+            "name": "Machine Learning and Predictive Analytics"
+          }
+        ],
+        "audience": {
+          "@type": "EducationalAudience",
+          "educationalRole": "student"
+        },
+        "hasCourseInstance": {
+          "@type": "CourseInstance",
+          "courseMode": "Online",
+          "inLanguage": "English"
+        },
+        "offers": {
+          "@type": "Offer",
+          "url": "https://iclptech.in/courses/data-integration/data-analytics-with-ai-online-training-in-chennai/",
+          "price": "Contact for fees",
+          "priceCurrency": "INR",
+          "availability": "https://schema.org/InStock"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://iclptech.in/courses/data-integration/data-analytics-with-ai-online-training-in-chennai/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://iclptech.in/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Courses",
+            "item": "https://iclptech.in/courses/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Data Analytics with AI Online Training",
+            "item": "https://iclptech.in/courses/data-integration/data-analytics-with-ai-online-training-in-chennai/"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://iclptech.in/courses/data-integration/data-analytics-with-ai-online-training-in-chennai/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What is Data Analytics with AI Online Training?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Data Analytics with AI Online Training teaches you how to collect, clean, analyze and visualize data using tools such as Excel, SQL, Power BI, Tableau and Python, and how to use machine learning and generative AI to speed up analysis, reporting and decision-making."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Who can join Data Analytics with AI Online Training?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Freshers, graduates, working professionals, career switchers and non-IT candidates who want to build a career in data analytics and AI can join this training."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does ICLP Technologies provide placement assistance?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. ICLP Technologies provides placement assistance, resume guidance, interview preparation and career support."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is Data Analytics with AI training available online?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. The training is delivered online through instructor-led sessions, so you can learn from your preferred location. Contact our team for batch details."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do I need coding knowledge to learn Data Analytics with AI?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No advanced coding knowledge is required to get started. You can begin with Excel and SQL fundamentals before learning Python, machine learning and AI tools."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Which tools are covered in the Data Analytics with AI course?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The training covers Advanced Excel, SQL, Power BI, Tableau, Python, statistics, machine learning and generative AI tools such as ChatGPT, Google Gemini and Microsoft Copilot."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What AI topics are included in the course?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "You will learn AI and generative AI fundamentals, large language models, prompt engineering, AI-assisted SQL, Python and Excel work, AI-powered dashboards and reporting, retrieval-augmented generation, AI agents and workflow automation, and responsible AI and data privacy."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is the duration of the Data Analytics with AI Online Training program?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The duration and schedule depend on the selected batch and learning mode. Contact our team for the current batch details."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is the salary after completing a Data Analytics with AI course?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Salary depends on educational qualifications, technical skills, practical experience, job role and employer. Developing strong analytical, AI and project skills can help candidates prepare for relevant opportunities."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How can I join Data Analytics with AI Online Training?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "You can contact ICLP Technologies at +91 8681026181 to enquire about online batches and upcoming schedules."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "question": "What is Data Analytics with AI Online Training?",
+      "answer": "Data Analytics with AI Online Training teaches you how to collect, clean, analyze and visualize data using tools such as Excel, SQL, Power BI, Tableau and Python, and how to use machine learning and generative AI to speed up analysis, reporting and decision-making."
+    },
+    {
+      "question": "Who can join Data Analytics with AI Online Training?",
+      "answer": "Freshers, graduates, working professionals, career switchers and non-IT candidates who want to build a career in data analytics and AI can join this training."
+    },
+    {
+      "question": "Does ICLP Technologies provide placement assistance?",
+      "answer": "Yes. ICLP Technologies provides placement assistance, resume guidance, interview preparation and career support."
+    },
+    {
+      "question": "Is Data Analytics with AI training available online?",
+      "answer": "Yes. The training is delivered online through instructor-led sessions, so you can learn from your preferred location. Contact our team for batch details."
+    },
+    {
+      "question": "Do I need coding knowledge to learn Data Analytics with AI?",
+      "answer": "No advanced coding knowledge is required to get started. You can begin with Excel and SQL fundamentals before learning Python, machine learning and AI tools."
+    },
+    {
+      "question": "Which tools are covered in the Data Analytics with AI course?",
+      "answer": "The training covers Advanced Excel, SQL, Power BI, Tableau, Python, statistics, machine learning and generative AI tools such as ChatGPT, Google Gemini and Microsoft Copilot."
+    },
+    {
+      "question": "What AI topics are included in the course?",
+      "answer": "You will learn AI and generative AI fundamentals, large language models, prompt engineering, AI-assisted SQL, Python and Excel work, AI-powered dashboards and reporting, retrieval-augmented generation, AI agents and workflow automation, and responsible AI and data privacy."
+    },
+    {
+      "question": "What is the duration of the Data Analytics with AI Online Training program?",
+      "answer": "The duration and schedule depend on the selected batch and learning mode. Contact our team for the current batch details."
+    },
+    {
+      "question": "What is the salary after completing a Data Analytics with AI course?",
+      "answer": "Salary depends on educational qualifications, technical skills, practical experience, job role and employer. Developing strong analytical, AI and project skills can help candidates prepare for relevant opportunities."
+    },
+    {
+      "question": "How can I join Data Analytics with AI Online Training?",
+      "answer": "You can contact ICLP Technologies at +91 8681026181 to enquire about online batches and upcoming schedules."
+    }
+  ],
+  "what_youll_learn": [
+    "Introduction to Data Analytics and AI",
+    "Advanced Excel and Reporting",
+    "SQL Queries and Database Analysis",
+    "Power BI Dashboard Development",
+    "Tableau Visualization",
+    "Python Programming for Data Analytics",
+    "Data Cleaning and Exploratory Data Analysis",
+    "Business Intelligence and Reporting",
+    "Statistical Analysis and Predictive Analytics",
+    "Machine Learning Fundamentals",
+    "Generative AI and Prompt Engineering",
+    "AI-Assisted SQL, Python and Excel",
+    "AI-Powered Dashboards and Business Insights",
+    "AI Agents and Workflow Automation",
+    "Retrieval-Augmented Generation (RAG) Basics",
+    "Responsible AI and Data Privacy"
+  ],
+  "syllabus": [
+    {
+      "module": "Introduction to Data Analytics and Artificial Intelligence",
+      "subtopics": [
+        "Fundamentals and Types of Data Analytics",
+        "Descriptive, Diagnostic, Predictive and Prescriptive Analytics",
+        "Data Analytics Life Cycle",
+        "Data-Driven Decision Making",
+        "Business Intelligence Fundamentals",
+        "Applications of Data Analytics Across Industries",
+        "Introduction to Artificial Intelligence (AI)",
+        "Difference Between AI, Machine Learning and Deep Learning",
+        "Introduction to Generative AI",
+        "Role of AI in Modern Data Analytics",
+        "AI Applications in Business and Decision-Making"
+      ]
+    },
+    {
+      "module": "Advanced Excel for Data Analytics",
+      "subtopics": [
+        "Excel Fundamentals and Interface",
+        "Data Entry, Formatting and Data Management",
+        "Advanced Formulas and Functions",
+        "VLOOKUP, XLOOKUP and INDEX MATCH",
+        "IF, SUMIF, COUNTIF and Conditional Functions",
+        "Text, Date and Logical Functions",
+        "Pivot Tables and Pivot Charts",
+        "Conditional Formatting and Data Validation",
+        "Data Cleaning, Formatting and Reporting",
+        "Excel Dashboards and Visualization",
+        "Power Query for Data Transformation",
+        "AI-Assisted Excel Analysis and Formula Generation",
+        "Automated Reporting Using Excel"
+      ]
+    },
+    {
+      "module": "SQL for Data Analysis",
+      "subtopics": [
+        "Introduction to Database Management",
+        "Relational Database Concepts",
+        "SQL Commands and Queries",
+        "DDL, DML, DCL and TCL",
+        "SELECT, WHERE and ORDER BY",
+        "Aggregate Functions",
+        "GROUP BY and HAVING",
+        "Joins and Subqueries",
+        "Primary Keys and Foreign Keys",
+        "Views and Common Table Expressions (CTEs)",
+        "Window Functions",
+        "Data Filtering and Transformation",
+        "Database Analysis Using SQL",
+        "AI-Assisted SQL Query Generation and Optimization"
+      ]
+    },
+    {
+      "module": "Power BI Dashboard Development",
+      "subtopics": [
+        "Introduction to Power BI",
+        "Power BI Desktop Installation and Interface",
+        "Connecting Multiple Data Sources",
+        "Importing Excel, CSV and SQL Data",
+        "Power Query and Data Transformation",
+        "Data Cleaning and Preparation",
+        "Data Modeling and Relationships",
+        "DAX Fundamentals and Advanced Measures",
+        "Calculated Columns and Measures",
+        "Interactive Dashboard Creation",
+        "Reports, Data Visualization and KPI Monitoring",
+        "Power BI Service and Dashboard Publishing",
+        "Dashboard Performance Optimization",
+        "AI-Powered Visualizations and Insights",
+        "Natural Language Queries and Q&A",
+        "Automated Reporting and Business Insights"
+      ]
+    },
+    {
+      "module": "Tableau Data Visualization",
+      "subtopics": [
+        "Introduction to Tableau",
+        "Tableau Desktop and Tableau Public",
+        "Connecting Multiple Data Sources",
+        "Data Preparation and Data Blending",
+        "Charts, Graphs and Visual Analytics",
+        "Dimensions and Measures",
+        "Calculated Fields",
+        "Filters, Parameters and Groups",
+        "Interactive Dashboards",
+        "Advanced Data Visualization",
+        "Data Storytelling and Business Reporting",
+        "Tableau Dashboard Publishing",
+        "AI-Assisted Data Visualization and Insights"
+      ]
+    },
+    {
+      "module": "Python for Data Analytics",
+      "subtopics": [
+        "Introduction to Python Programming",
+        "Python Installation and Environment Setup",
+        "Variables and Data Types",
+        "Operators and Expressions",
+        "Conditional Statements and Loops",
+        "Lists, Tuples, Sets and Dictionaries",
+        "Functions and Modules",
+        "File Handling",
+        "Exception Handling",
+        "NumPy for Numerical Computing",
+        "Pandas for Data Manipulation",
+        "DataFrames and Series",
+        "Data Exploration and Analysis",
+        "Matplotlib and Seaborn for Visualization",
+        "Python Automation for Data Analytics",
+        "AI-Assisted Python Coding and Debugging"
+      ]
+    },
+    {
+      "module": "Data Cleaning, Preparation and Exploratory Data Analysis",
+      "subtopics": [
+        "Understanding Raw Data",
+        "Data Collection and Data Import",
+        "Handling Missing Values",
+        "Removing Duplicate Records",
+        "Identifying and Handling Outliers",
+        "Data Transformation and Standardization",
+        "Data Formatting and Validation",
+        "Exploratory Data Analysis (EDA)",
+        "Data Distribution and Correlation Analysis",
+        "Identifying Trends and Patterns",
+        "Feature Selection and Feature Engineering",
+        "Automated Data Cleaning Techniques",
+        "AI-Assisted Data Preparation and Quality Checks"
+      ]
+    },
+    {
+      "module": "Business Intelligence and Reporting",
+      "subtopics": [
+        "Business Intelligence Concepts",
+        "Key Performance Indicators (KPIs)",
+        "Business Performance Analysis",
+        "Reporting Techniques",
+        "Dashboard Development and Automation",
+        "Sales and Financial Reporting",
+        "Customer and Marketing Analytics",
+        "Operational and Performance Analytics",
+        "Data-Driven Business Decision Making",
+        "Automated Business Reporting",
+        "AI-Powered Business Intelligence",
+        "Generating Business Insights Using AI",
+        "Intelligent Reporting and Decision Support"
+      ]
+    },
+    {
+      "module": "Statistical Analysis, Machine Learning and Predictive Analytics",
+      "subtopics": [
+        "Statistical Fundamentals",
+        "Descriptive Statistics",
+        "Mean, Median, Mode and Standard Deviation",
+        "Probability Fundamentals",
+        "Understanding Data Distribution",
+        "Correlation and Regression Analysis",
+        "Hypothesis Testing Fundamentals",
+        "Identifying Trends and Patterns",
+        "Introduction to Machine Learning",
+        "Supervised and Unsupervised Learning",
+        "Linear and Logistic Regression",
+        "Decision Trees and Random Forest Fundamentals",
+        "Clustering Techniques and K-Means",
+        "Model Training and Testing",
+        "Model Evaluation Fundamentals",
+        "Predictive Analytics and Forecasting",
+        "Introduction to Time Series Analysis"
+      ]
+    },
+    {
+      "module": "Artificial Intelligence and Generative AI for Data Analytics",
+      "subtopics": [
+        "Introduction to Artificial Intelligence and Its Applications",
+        "Fundamentals of Generative AI",
+        "Understanding Large Language Models (LLMs)",
+        "Introduction to ChatGPT, Google Gemini and Microsoft Copilot",
+        "Prompt Engineering Fundamentals",
+        "AI-Assisted Data Analysis and Interpretation",
+        "Generating SQL Queries Using AI",
+        "Python Code Generation and Debugging Using AI",
+        "AI-Powered Excel Formula Generation",
+        "Data Summarization and Automated Reporting Using AI",
+        "AI-Based Data Visualization and Dashboard Insights",
+        "Introduction to Retrieval-Augmented Generation (RAG)",
+        "AI Agents and Workflow Automation Fundamentals",
+        "AI-Based Predictive Analysis",
+        "Responsible AI, Data Privacy and Ethical Considerations",
+        "Practical Business Use Cases of Generative AI"
+      ]
+    }
+  ],
+  "why_institute": {
+    "heading": "Why Choose ICLP Technologies for <strong>Data Analytics with AI Online Training</strong>?",
+    "intro": "Choosing the right training institute is an important step towards developing your technical skills. ICLP Technologies focuses on practical learning, industry-relevant course content and career preparation to help students build a foundation in Data Analytics and Artificial Intelligence.",
+    "instructor_expertise": {
+      "heading": "Experienced Data Analytics and AI Trainers",
+      "description": "Learn important analytics and AI concepts with trainer guidance, practical demonstrations and structured training sessions. Understand how analytics tools and AI assistants work through assignments, data analysis exercises, dashboard creation and reporting activities."
+    },
+    "training_modes": {
+      "heading": "Flexible Online Training",
+      "description": "Choose an available batch that suits your schedule and learning preferences:",
+      "options": [
+        "<strong>Online Data Analytics with AI Training:</strong> Attend instructor-led online sessions and learn analytics and AI concepts through practical demonstrations, assignments and trainer interaction",
+        "<strong>Weekday and Weekend Training:</strong> Explore available batch schedules to balance your learning with academic and professional commitments",
+        "<strong>Practical Project Training:</strong> Strengthen your understanding through data analysis exercises, dashboard development and business case studies",
+        "<strong>AI Tools Training:</strong> Practice using ChatGPT, Google Gemini and Microsoft Copilot for SQL, Python, Excel and reporting tasks"
+      ]
+    }
+  },
+  "duration": "Contact for Duration",
+  "skill_level": "Beginner to Advanced (No Advanced Coding Knowledge Required)",
+  "image": "/CourseDetails/data-analytics-with-ai-online-training-in-chennai.png",
+  "placement_assurance": true,
+  "projects": [
+    "Practical Data Analysis Assignments",
+    "SQL and Excel Projects",
+    "Power BI and Tableau Dashboard Projects",
+    "Practical Business Use Cases of Generative AI"
+  ],
+  "career_benefits": {
+    "heading": "Career Benefits of <strong>Data Analytics with AI Online Training</strong>",
+    "description": "Data Analytics and AI have become an important part of modern business operations. Companies use data and AI tools to identify trends, understand customer requirements, automate reporting and make better business decisions.",
+    "points": [
+      "<strong>Growing Demand for Data Analytics Professionals:</strong> Businesses across IT, banking, healthcare, finance, retail, e-commerce and logistics use data analytics to improve their operations",
+      "<strong>Multiple Career Opportunities:</strong> Develop the knowledge required to explore roles such as Data Analyst, Business Analyst, Business Intelligence Analyst, Reporting Analyst and Power BI Developer",
+      "<strong>Learn Industry-Relevant Tools:</strong> Gain practical knowledge of Excel, SQL, Python, Power BI and Tableau for data processing, reporting and visualization",
+      "<strong>Add AI Skills to Your Analytics Profile:</strong> Learn to use generative AI tools for SQL, Python, Excel formulas, summarization and automated reporting",
+      "<strong>Develop Predictive Analytics Skills:</strong> Understand statistics, machine learning fundamentals and forecasting to move from describing data to predicting outcomes",
+      "<strong>Build a Strong Professional Profile:</strong> Combine technical learning, practical assignments and project experience to strengthen your profile for analytics-related job opportunities"
+    ]
+  }
+},
         {
           "course_name": "SAP Business Technology Platform (BTP)",
                     "name": "SAP Business Technology Platform (BTP) Training in Chennai",
@@ -40310,6 +41140,483 @@
       "path": "data-analytics",
       "sub_categories": [
         {
+  "course_name": "Advanced Excel with AI",
+  "name":"Advanced Excel with AI Online Training",
+  "path": "advanced-excel-with-ai-online-training-in-chennai",
+  "description": "Looking for the best Advanced Excel with AI Online Training? ICLP Technologies offers industry-oriented Advanced Excel with AI training for freshers, graduates, working professionals and non-IT candidates who want to develop their careers in data analysis, MIS reporting and business analytics. Our Advanced Excel with AI Online Training program provides practical knowledge of Excel formulas and functions, data cleaning, Pivot Tables, dashboards, Power Query, Macros, VBA and AI-powered Excel analysis. Learn how to work with business data, create interactive dashboards, use AI tools such as Microsoft Copilot, ChatGPT and Google Gemini to speed up formula creation, analysis and reporting, and generate meaningful insights through hands-on exercises. With experienced trainers, structured learning, practical assignments and placement assistance, we help learners develop the technical skills required to explore opportunities in the AI-driven data analytics industry. Start your Advanced Excel with AI learning journey with ICLP Technologies today!",
+  "meta_title": "Advanced Excel with AI Online Training | ICLP Technologies",
+  "meta_description": "Join Advanced Excel with AI Online Training at ICLP Technologies. Learn formulas, Pivot Tables, dashboards, Power Query, VBA and Copilot with placement assistance.",
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "EducationalOrganization",
+        "@id": "https://iclptech.in/#organization",
+        "name": "ICLP Technologies",
+        "url": "https://iclptech.in",
+        "logo": "https://iclptech.in/favicon.png",
+        "sameAs": [
+          "https://www.instagram.com/iclp_technologies",
+          "https://facebook.com/iclp-technologies",
+          "http://linkedin.com/company/iclp-technologies",
+          "https://twitter.com/iclp_tech",
+          "https://youtube.com/@iclp_technologies"
+        ],
+        "areaServed": {
+          "@type": "Place",
+          "name": "Chennai"
+        },
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "telephone": "+91-8681026181",
+          "contactType": "customer support",
+          "areaServed": "IN",
+          "availableLanguage": [
+            "English",
+            "Tamil"
+          ]
+        }
+      },
+      {
+        "@type": "Service",
+        "@id": "https://iclptech.in/courses/data-integration/advanced-excel-with-ai-online-training-in-chennai/#service",
+        "name": "Advanced Excel with AI Online Training",
+        "provider": {
+          "@id": "https://iclptech.in/#organization"
+        },
+        "areaServed": "India",
+        "serviceType": "Advanced Excel with AI Course with Placement Support"
+      },
+      {
+        "@type": "Course",
+        "@id": "https://iclptech.in/courses/data-integration/advanced-excel-with-ai-online-training-in-chennai/#course",
+        "name": "Advanced Excel with AI Online Training",
+        "description": "Join Advanced Excel with AI Online Training at ICLP Technologies. Learn formulas, Pivot Tables, dashboards, Power Query, VBA and Copilot with placement assistance.",
+        "provider": {
+          "@id": "https://iclptech.in/#organization"
+        },
+        "courseMode": [
+          "Online"
+        ],
+        "inLanguage": "English",
+        "educationalLevel": "Beginner to Advanced",
+        "occupationalCredentialAwarded": "ICLP Advanced Excel with AI Course Completion Certificate",
+        "keywords": "Advanced Excel with AI Online Training, Advanced Excel with AI Course, AI for Excel Training, Microsoft Copilot for Excel Course, Excel Dashboard Training, Power Query Training, Excel VBA and Macros Training, MIS Reporting Course",
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Advanced Excel"
+          },
+          {
+            "@type": "Thing",
+            "name": "Artificial Intelligence and Microsoft Copilot for Excel"
+          },
+          {
+            "@type": "Thing",
+            "name": "Pivot Tables, Dashboards and Power Query"
+          },
+          {
+            "@type": "Thing",
+            "name": "Excel Automation, Macros and VBA"
+          }
+        ],
+        "audience": {
+          "@type": "EducationalAudience",
+          "educationalRole": "student"
+        },
+        "hasCourseInstance": {
+          "@type": "CourseInstance",
+          "courseMode": "Online",
+          "inLanguage": "English"
+        },
+        "offers": {
+          "@type": "Offer",
+          "url": "https://iclptech.in/courses/data-integration/advanced-excel-with-ai-online-training-in-chennai/",
+          "price": "Contact for fees",
+          "priceCurrency": "INR",
+          "availability": "https://schema.org/InStock"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://iclptech.in/courses/data-integration/advanced-excel-with-ai-online-training-in-chennai/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://iclptech.in/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Courses",
+            "item": "https://iclptech.in/courses/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Advanced Excel with AI Online Training",
+            "item": "https://iclptech.in/courses/data-integration/advanced-excel-with-ai-online-training-in-chennai/"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://iclptech.in/courses/data-integration/advanced-excel-with-ai-online-training-in-chennai/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What is Advanced Excel with AI Online Training?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Advanced Excel with AI Online Training teaches you how to manage, clean, analyze and visualize data using advanced Excel formulas, Pivot Tables, dashboards, Power Query, Macros and VBA, and how to use AI tools such as Microsoft Copilot to speed up formula creation, analysis and reporting."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Who can join Advanced Excel with AI Online Training?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Freshers, graduates, working professionals, career switchers and non-IT candidates who want to build a career in data analysis, MIS reporting and business analytics can join this training."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does ICLP Technologies provide placement assistance?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. ICLP Technologies provides placement assistance, resume guidance, interview preparation and career support."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is Advanced Excel with AI training available online?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. The training is delivered online through instructor-led sessions, so you can learn from your preferred location. Contact our team for batch details."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do I need coding knowledge to learn Advanced Excel with AI?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No coding knowledge is required to get started. You can begin with Excel fundamentals and formulas before learning Power Query, Macros, VBA and AI tools for Excel."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Which tools are covered in the Advanced Excel with AI course?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The training covers Microsoft Excel, advanced formulas and functions, Pivot Tables, Excel dashboards, Power Query, Macros, VBA, Office Scripts and AI tools such as Microsoft Copilot, ChatGPT and Google Gemini."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What AI topics are included in the course?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "You will learn generative AI and large language model fundamentals, Microsoft Copilot for Excel, AI-assisted formula generation, AI-based data cleaning, AI-powered insights and report summarization, prompt engineering for Excel tasks, AI-assisted predictive analysis and automating Excel workflows using AI."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is the duration of the Advanced Excel with AI Online Training program?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The duration and schedule depend on the selected batch and learning mode. Contact our team for the current batch details."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is the salary after completing an Advanced Excel with AI course?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Salary depends on educational qualifications, technical skills, practical experience, job role and employer. Developing strong Excel, AI and project skills can help candidates prepare for relevant opportunities."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How can I join Advanced Excel with AI Online Training?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "You can contact ICLP Technologies at +91 8681026181 to enquire about online batches and upcoming schedules."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "question": "What is Advanced Excel with AI Online Training?",
+      "answer": "Advanced Excel with AI Online Training teaches you how to manage, clean, analyze and visualize data using advanced Excel formulas, Pivot Tables, dashboards, Power Query, Macros and VBA, and how to use AI tools such as Microsoft Copilot to speed up formula creation, analysis and reporting."
+    },
+    {
+      "question": "Who can join Advanced Excel with AI Online Training?",
+      "answer": "Freshers, graduates, working professionals, career switchers and non-IT candidates who want to build a career in data analysis, MIS reporting and business analytics can join this training."
+    },
+    {
+      "question": "Does ICLP Technologies provide placement assistance?",
+      "answer": "Yes. ICLP Technologies provides placement assistance, resume guidance, interview preparation and career support."
+    },
+    {
+      "question": "Is Advanced Excel with AI training available online?",
+      "answer": "Yes. The training is delivered online through instructor-led sessions, so you can learn from your preferred location. Contact our team for batch details."
+    },
+    {
+      "question": "Do I need coding knowledge to learn Advanced Excel with AI?",
+      "answer": "No coding knowledge is required to get started. You can begin with Excel fundamentals and formulas before learning Power Query, Macros, VBA and AI tools for Excel."
+    },
+    {
+      "question": "Which tools are covered in the Advanced Excel with AI course?",
+      "answer": "The training covers Microsoft Excel, advanced formulas and functions, Pivot Tables, Excel dashboards, Power Query, Macros, VBA, Office Scripts and AI tools such as Microsoft Copilot, ChatGPT and Google Gemini."
+    },
+    {
+      "question": "What AI topics are included in the course?",
+      "answer": "You will learn generative AI and large language model fundamentals, Microsoft Copilot for Excel, AI-assisted formula generation, AI-based data cleaning, AI-powered insights and report summarization, prompt engineering for Excel tasks, AI-assisted predictive analysis and automating Excel workflows using AI."
+    },
+    {
+      "question": "What is the duration of the Advanced Excel with AI Online Training program?",
+      "answer": "The duration and schedule depend on the selected batch and learning mode. Contact our team for the current batch details."
+    },
+    {
+      "question": "What is the salary after completing an Advanced Excel with AI course?",
+      "answer": "Salary depends on educational qualifications, technical skills, practical experience, job role and employer. Developing strong Excel, AI and project skills can help candidates prepare for relevant opportunities."
+    },
+    {
+      "question": "How can I join Advanced Excel with AI Online Training?",
+      "answer": "You can contact ICLP Technologies at +91 8681026181 to enquire about online batches and upcoming schedules."
+    }
+  ],
+  "what_youll_learn": [
+    "Excel Fundamentals and Workbook Management",
+    "Advanced Excel Formulas and Functions",
+    "Lookup Functions, INDEX and MATCH",
+    "Dynamic Array Functions",
+    "Data Management and Data Cleaning",
+    "Pivot Tables and Advanced Data Analysis",
+    "Excel Dashboards and Reporting",
+    "Power Query and Data Transformation",
+    "Excel Automation, Macros and VBA",
+    "Introduction to Office Scripts",
+    "Microsoft Copilot for Excel",
+    "AI-Assisted Formula Generation and Data Analysis",
+    "Prompt Engineering for Excel Tasks",
+    "What-If Analysis, Goal Seek and Solver",
+    "AI-Powered Business Reporting and Insights",
+    "Real-Time Projects and Practical Implementation"
+  ],
+  "syllabus": [
+    {
+      "module": "Excel Fundamentals",
+      "subtopics": [
+        "Introduction to Microsoft Excel",
+        "Excel Interface and Workbook Management",
+        "Worksheets, Rows, Columns and Cells",
+        "Data Entry and Formatting",
+        "Cell References (Relative, Absolute and Mixed)",
+        "Data Types and Number Formatting",
+        "Sorting and Filtering Data",
+        "Find and Replace",
+        "Freeze Panes and Split Windows",
+        "Workbook Protection and Security"
+      ]
+    },
+    {
+      "module": "Advanced Excel Formulas and Functions",
+      "subtopics": [
+        "Logical Functions (IF, AND, OR, NOT, IFS)",
+        "Lookup Functions (VLOOKUP, HLOOKUP, XLOOKUP)",
+        "INDEX and MATCH Functions",
+        "SUMIF, SUMIFS, COUNTIF and COUNTIFS",
+        "AVERAGEIF and AVERAGEIFS",
+        "Text Functions (LEFT, RIGHT, MID, TRIM, CONCAT)",
+        "Date and Time Functions",
+        "Mathematical and Statistical Functions",
+        "Dynamic Array Functions (FILTER, SORT, UNIQUE, SEQUENCE)",
+        "Nested Formulas and Advanced Formula Combinations",
+        "Error Handling (IFERROR, IFNA)"
+      ]
+    },
+    {
+      "module": "Data Management and Data Cleaning",
+      "subtopics": [
+        "Data Validation and Drop-Down Lists",
+        "Conditional Formatting",
+        "Duplicate Data Identification and Removal",
+        "Text to Columns",
+        "Flash Fill",
+        "Data Consolidation",
+        "Removing Blank Rows and Columns",
+        "Data Cleaning and Standardization",
+        "Handling Missing and Inconsistent Data",
+        "Importing and Exporting Data",
+        "Working with Large Datasets"
+      ]
+    },
+    {
+      "module": "Pivot Tables and Advanced Data Analysis",
+      "subtopics": [
+        "Introduction to Pivot Tables",
+        "Creating and Formatting Pivot Tables",
+        "Grouping and Filtering Data",
+        "Calculated Fields and Items",
+        "Pivot Charts",
+        "Slicers and Timelines",
+        "Multiple Pivot Table Analysis",
+        "Advanced Data Summarization",
+        "Interactive Reports",
+        "Business Data Analysis Using Pivot Tables"
+      ]
+    },
+    {
+      "module": "Advanced Excel Dashboards and Reporting",
+      "subtopics": [
+        "Introduction to Excel Dashboards",
+        "Dashboard Design and Layout",
+        "KPI Tracking and Performance Monitoring",
+        "Dynamic Charts and Graphs",
+        "Interactive Dashboard Creation",
+        "Pivot Charts and Slicers Integration",
+        "Data Visualization Techniques",
+        "Dynamic Reporting",
+        "Automated Report Generation",
+        "Sales, Finance and Business Performance Dashboards"
+      ]
+    },
+    {
+      "module": "Power Query and Data Transformation",
+      "subtopics": [
+        "Introduction to Power Query",
+        "Connecting Excel, CSV and External Data Sources",
+        "Importing and Transforming Data",
+        "Data Cleaning Using Power Query",
+        "Removing Duplicates and Errors",
+        "Merge and Append Queries",
+        "Splitting and Combining Columns",
+        "Data Type Conversion",
+        "Data Transformation and Automation",
+        "Refreshing and Managing Queries",
+        "Introduction to ETL Concepts"
+      ]
+    },
+    {
+      "module": "Excel Automation and Macros",
+      "subtopics": [
+        "Introduction to Excel Automation",
+        "Recording and Running Macros",
+        "Macro Security and Management",
+        "Introduction to VBA",
+        "VBA Editor and Programming Fundamentals",
+        "Variables and Data Types",
+        "Loops and Conditional Statements",
+        "Automating Excel Tasks Using VBA",
+        "Automated Report Generation",
+        "Workbook and Worksheet Automation",
+        "Introduction to Office Scripts"
+      ]
+    },
+    {
+      "module": "Artificial Intelligence (AI) for Excel",
+      "subtopics": [
+        "Introduction to Artificial Intelligence in Excel",
+        "Understanding Generative AI and Large Language Models (LLMs)",
+        "Introduction to Microsoft Copilot for Excel",
+        "AI-Assisted Formula Generation",
+        "Creating Complex Formulas Using AI",
+        "AI-Based Data Cleaning and Formatting",
+        "Generating Insights from Excel Datasets Using AI",
+        "AI-Assisted Data Analysis and Interpretation",
+        "Identifying Trends and Patterns Using AI",
+        "Creating Charts and Visualizations with AI Assistance",
+        "AI-Powered Report Summarization",
+        "Generating Pivot Table Suggestions Using AI",
+        "Prompt Engineering for Excel Tasks",
+        "Automating Excel Workflows Using AI",
+        "Introduction to ChatGPT and Google Gemini for Excel",
+        "AI-Based Business Reporting and Decision Support"
+      ]
+    },
+    {
+      "module": "Advanced Business Analytics and AI-Powered Reporting",
+      "subtopics": [
+        "Advanced Business Data Analysis",
+        "Sales and Revenue Analysis",
+        "Financial Data Analysis",
+        "Customer and Marketing Analytics",
+        "HR and Employee Data Analytics",
+        "Inventory and Operational Analysis",
+        "Forecasting and Trend Analysis",
+        "What-If Analysis",
+        "Scenario Manager and Goal Seek",
+        "Data Tables and Solver",
+        "AI-Assisted Predictive Analysis",
+        "Automated Business Reporting",
+        "AI-Based Decision-Making and Business Insights"
+      ]
+    },
+    {
+      "module": "Real-Time Projects and Practical Implementation",
+      "subtopics": [
+        "Sales Performance Analysis Using Excel",
+        "Employee Attendance and Payroll Management",
+        "Financial Reporting and Budget Analysis",
+        "Customer Data Cleaning and Analysis",
+        "Inventory Management Dashboard",
+        "Automated MIS Reporting",
+        "Interactive Business Dashboard Development",
+        "AI-Based Excel Data Analysis Project",
+        "AI-Assisted Automated Reporting Project",
+        "End-to-End Business Analytics Project",
+        "Practical Assignments and Case Studies"
+      ]
+    }
+  ],
+  "why_institute": {
+    "heading": "Why Choose ICLP Technologies for <strong>Advanced Excel with AI Online Training</strong>?",
+    "intro": "Choosing the right training institute is an important step towards developing your technical skills. ICLP Technologies focuses on practical learning, industry-relevant course content and career preparation to help students build a foundation in Advanced Excel and Artificial Intelligence.",
+    "instructor_expertise": {
+      "heading": "Experienced Excel and AI Trainers",
+      "description": "Learn important Excel and AI concepts with trainer guidance, practical demonstrations and structured training sessions. Understand how Excel features and AI assistants work through assignments, data cleaning exercises, dashboard creation and reporting activities."
+    },
+    "training_modes": {
+      "heading": "Flexible Online Training",
+      "description": "Choose an available batch that suits your schedule and learning preferences:",
+      "options": [
+        "<strong>Online Advanced Excel with AI Training:</strong> Attend instructor-led online sessions and learn Excel and AI concepts through practical demonstrations, assignments and trainer interaction",
+        "<strong>Weekday and Weekend Training:</strong> Explore available batch schedules to balance your learning with academic and professional commitments",
+        "<strong>Practical Project Training:</strong> Strengthen your understanding through data analysis exercises, dashboard development, MIS reporting and business case studies",
+        "<strong>AI Tools Training:</strong> Practice using Microsoft Copilot, ChatGPT and Google Gemini for formulas, data cleaning, analysis and reporting tasks"
+      ]
+    }
+  },
+  "duration": "Contact for Duration",
+  "skill_level": "Beginner to Advanced (No Coding Knowledge Required)",
+  "image": "/CourseDetails/advanced-excel-with-ai-online-training-in-chennai.png",
+  "placement_assurance": true,
+  "projects": [
+    "Sales Performance Analysis and Financial Reporting Projects",
+    "Inventory Management and Interactive Business Dashboard Projects",
+    "Automated MIS Reporting Project",
+    "AI-Based Excel Data Analysis and Automated Reporting Projects"
+  ],
+  "career_benefits": {
+    "heading": "Career Benefits of <strong>Advanced Excel with AI Online Training</strong>",
+    "description": "Excel and AI have become an important part of modern business operations. Companies use Excel and AI tools to organize data, track performance, automate reporting and make better business decisions.",
+    "points": [
+      "<strong>Growing Demand for Excel and Reporting Professionals:</strong> Businesses across IT, banking, healthcare, finance, retail, e-commerce and logistics use Excel for data analysis and reporting",
+      "<strong>Multiple Career Opportunities:</strong> Develop the knowledge required to explore roles such as MIS Executive, Data Analyst, Business Analyst, Reporting Analyst and Excel Specialist",
+      "<strong>Learn Industry-Relevant Excel Skills:</strong> Gain practical knowledge of advanced formulas, Pivot Tables, dashboards and Power Query for data processing, reporting and visualization",
+      "<strong>Add AI Skills to Your Excel Profile:</strong> Learn to use Microsoft Copilot and generative AI tools for formulas, data cleaning, insights, summarization and automated reporting",
+      "<strong>Automate Repetitive Work:</strong> Understand Macros, VBA and Office Scripts to automate Excel tasks and save time on routine reporting",
+      "<strong>Build a Strong Professional Profile:</strong> Combine technical learning, practical assignments and project experience to strengthen your profile for Excel and analytics-related job opportunities"
+    ]
+  }
+},
+        {
           "course_name": "SAS Course",
           "name":"SAS Training in Chennai",
           "path": "sas-training-in-chennai",
@@ -41398,7 +42705,7 @@
       },
       {
         "@type": "Service",
-        "@id": "https://iclptech.in/course/data-analytics-training-in-chennai/#service",
+        "@id": "https://iclptech.in/courses/data-integration/data-analytics-training-in-chennai/#service",
         "name": "Data Analytics Training in Chennai",
         "provider": {
           "@id": "https://iclptech.in/#organization"
@@ -41408,7 +42715,7 @@
       },
       {
         "@type": "Course",
-        "@id": "https://iclptech.in/course/data-analytics-training-in-chennai/#course",
+        "@id": "https://iclptech.in/courses/data-integration/data-analytics-training-in-chennai/#course",
         "name": "Data Analytics Training in Chennai",
         "description": "Join Data Analytics Training in Chennai at ICLP Technologies. Learn Excel, SQL, Python, Power BI and Tableau through practical projects and placement assistance.",
         "provider": {
@@ -41452,7 +42759,7 @@
         },
         "offers": {
           "@type": "Offer",
-          "url": "https://iclptech.in/course/data-analytics-training-in-chennai/",
+          "url": "https://iclptech.in/courses/data-integration/data-analytics-training-in-chennai/",
           "price": "Contact for fees",
           "priceCurrency": "INR",
           "availability": "https://schema.org/InStock"
@@ -41465,7 +42772,7 @@
       },
       {
         "@type": "BreadcrumbList",
-        "@id": "https://iclptech.in/course/data-analytics-training-in-chennai/#breadcrumb",
+        "@id": "https://iclptech.in/courses/data-integration/data-analytics-training-in-chennai/#breadcrumb",
         "itemListElement": [
           {
             "@type": "ListItem",
@@ -41477,19 +42784,19 @@
             "@type": "ListItem",
             "position": 2,
             "name": "Courses",
-            "item": "https://iclptech.in/course/"
+            "item": "https://iclptech.in/courses/"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "Data Analytics Training",
-            "item": "https://iclptech.in/course/data-analytics-training-in-chennai/"
+            "item": "https://iclptech.in/courses/data-integration/data-analytics-training-in-chennai/"
           }
         ]
       },
       {
         "@type": "FAQPage",
-        "@id": "https://iclptech.in/course/data-analytics-training-in-chennai/#faq",
+        "@id": "https://iclptech.in/courses/data-integration/data-analytics-training-in-chennai/#faq",
         "mainEntity": [
           {
             "@type": "Question",
