@@ -1,0 +1,123 @@
+.santa-call {
+  position: fixed;
+  left: max(12px, env(safe-area-inset-left));
+  bottom: max(12px, env(safe-area-inset-bottom));
+  /* below the booking dialog (z-index 1000) */
+  z-index: 900;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+}
+
+.santa-call__bubble {
+  position: relative;
+  padding: 8px 14px;
+  border-radius: 999px;
+  background: #dc2626;
+  color: #fff;
+  border: 2px solid #fff;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.2;
+  white-space: nowrap;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.25);
+  animation: santa-float 2s ease-in-out infinite;
+}
+
+/* bubble tail pointing down at Santa */
+.santa-call__bubble::after {
+  content: "";
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  border: 7px solid transparent;
+  border-bottom: 0;
+  border-top-color: #dc2626;
+}
+
+.santa-call__figure {
+  width: 112px;
+  height: auto;
+  filter: drop-shadow(0 6px 8px rgba(0, 0, 0, 0.3));
+  transition: transform 0.2s;
+}
+
+.santa-call:hover .santa-call__figure {
+  transform: scale(1.07);
+}
+
+.santa-call:focus-visible {
+  outline: 3px solid #01377d;
+  outline-offset: 4px;
+  border-radius: 12px;
+}
+
+.santa-call__arm {
+  /* shoulder, in viewBox units */
+  transform-origin: 105px 104px;
+  animation: santa-wave 1.2s ease-in-out infinite;
+}
+
+.santa-call__eyes {
+  transform-origin: 78px 65px;
+  animation: santa-blink 4s infinite;
+}
+
+@keyframes santa-blink {
+  0%, 93%, 100% { transform: scaleY(1); }
+  96% { transform: scaleY(0.1); }
+}
+
+@keyframes santa-wave {
+  0%, 100% { transform: rotate(-8deg); }
+  50% { transform: rotate(16deg); }
+}
+
+@keyframes santa-float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-4px); }
+}
+
+@media (max-width: 640px) {
+  .santa-call {
+    left: max(8px, env(safe-area-inset-left));
+    bottom: max(8px, env(safe-area-inset-bottom));
+    gap: 6px;
+  }
+
+  .santa-call__bubble {
+    padding: 5px 10px;
+    font-size: 11px;
+  }
+
+  .santa-call__figure {
+    width: 76px;
+  }
+}
+
+/* short landscape phones */
+@media (max-height: 480px) {
+  .santa-call__figure {
+    width: 62px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .santa-call__bubble,
+  .santa-call__eyes,
+  .santa-call__arm {
+    animation: none;
+  }
+}
+
+@media print {
+  .santa-call {
+    display: none;
+  }
+}

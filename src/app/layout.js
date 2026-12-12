@@ -5,6 +5,8 @@ import Script from "next/script";
 import SmallBar from "./components/SmallBar/smallbar";
 import Footer from "./components/Footer/footer";
 import AppBar from "./components/AppBar/appbar";
+import SnowfallEffect from "./SnowFall";
+import SantaCall from "./components/SantaCall/SantaCall";
 
 export const metadata = {
   metadataBase: new URL("https://iclptech.in"),
@@ -90,6 +92,8 @@ export default function RootLayout({ children }) {
         <SmallBar />
         <main className="page-container">{children}</main>
         <Footer />
+        <SnowfallEffect />
+        <SantaCall />
         <Script
           id="tawk-script"
           strategy="afterInteractive"
