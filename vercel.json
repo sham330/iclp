@@ -2491,13 +2491,13 @@
       "statusCode": 301
     },
     {
-      "source": "/courses/sap-sales-cloud-\\(c4c\\)-training",
-      "destination": "/courses/sap-courses/sap-sales-cloud-\\(c4c\\)-training-in-chennai/",
+      "source": "/courses/sap-sales-cloud-:code(\\(c4c\\))-training",
+      "destination": "/courses/sap-courses/sap-sales-cloud-:code-training-in-chennai/",
       "statusCode": 301
     },
     {
-      "source": "/courses/sap-sales-cloud-\\(c4c\\)-training/",
-      "destination": "/courses/sap-courses/sap-sales-cloud-\\(c4c\\)-training-in-chennai/",
+      "source": "/courses/sap-sales-cloud-:code(\\(c4c\\))-training/",
+      "destination": "/courses/sap-courses/sap-sales-cloud-:code-training-in-chennai/",
       "statusCode": 301
     },
     {
@@ -2571,13 +2571,13 @@
       "statusCode": 301
     },
     {
-      "source": "/courses/sap/sap-sales-cloud-\\(c4c\\)-training",
-      "destination": "/courses/sap-courses/sap-sales-cloud-\\(c4c\\)-training-in-chennai/",
+      "source": "/courses/sap/sap-sales-cloud-:code(\\(c4c\\))-training",
+      "destination": "/courses/sap-courses/sap-sales-cloud-:code-training-in-chennai/",
       "statusCode": 301
     },
     {
-      "source": "/courses/sap/sap-sales-cloud-\\(c4c\\)-training/",
-      "destination": "/courses/sap-courses/sap-sales-cloud-\\(c4c\\)-training-in-chennai/",
+      "source": "/courses/sap/sap-sales-cloud-:code(\\(c4c\\))-training/",
+      "destination": "/courses/sap-courses/sap-sales-cloud-:code-training-in-chennai/",
       "statusCode": 301
     },
     {
