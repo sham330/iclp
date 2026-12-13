@@ -1,5 +1,6 @@
 "use client";
-import React, { useEffect, useState } from "react";
+import React, { useState } from "react";
+import data from "../../../public/data/interviewQuestions.json";
 import Dialog from "@mui/material/Dialog";
 import DialogTitle from "@mui/material/DialogTitle";
 import DialogContent from "@mui/material/DialogContent";
@@ -9,18 +10,9 @@ import Head from "./Head";
 import { FaSearch, FaBook, FaTimes, FaLightbulb } from "react-icons/fa";
 
 const InterviewQuestions = () => {
-  const [courses, setCourses] = useState([]);
+  const courses = data.interview_questions;
   const [searchTerm, setSearchTerm] = useState("");
   const [selectedCourse, setSelectedCourse] = useState(null);
-
-  useEffect(() => {
-    fetch("/data/interviewQuestions.json")
-      .then((response) => response.json())
-      .then((data) => setCourses(data.interview_questions))
-      .catch((error) =>
-        console.error("Error fetching interview questions:", error)
-      );
-  }, []);
 
   // Filter courses based on search input
   const filteredCourses = courses.filter((course) =>

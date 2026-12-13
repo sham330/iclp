@@ -12437,7 +12437,7 @@ export  const blogs = [
   "id": 69,
   "title": "Data Analyst Skills Required for Freshers in 2026",
   "slug": "data-analyst-skills-required-for-freshers",
-  "image": "/blog-69.png",
+  "image": "/blog-69.jpg",
   "schema": {
     "@context": "https://schema.org",
     "@type": "FAQPage",

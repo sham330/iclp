@@ -1,6 +1,6 @@
 "use client";
 import React, { useState, useEffect, useMemo } from "react";
-import { useParams, useRouter } from "next/navigation";
+import { useParams } from "next/navigation";
 import jsPDF from "jspdf";
 import autoTable from "jspdf-autotable";
 import {
@@ -32,17 +32,9 @@ const CourseFAQs = dynamic(() => import("../../components/faq/faq"));
 const CourseAdvantagesTools = dynamic(() => import("../../components/CourseAdvantagesTools/CourseAdvantagesTools"));
 
 
-const CourseDetails = () => {
+const CourseDetails = ({ course, additionalContent }) => {
   const params = useParams();
-  const path = params?.coursePath || params?.path;
-  const courseName = params?.courseName;
-
-
-  const router = useRouter();
-  const [course, setCourse] = useState(null);
-  const [additionalContent, setAdditionalContent] = useState(null);
   const [openModule, setOpenModule] = useState(null);
-  const [loading, setLoading] = useState(true);
   const [showBookingModal, setShowBookingModal] = useState(true);
 
   useEffect(() => {
@@ -51,13 +43,9 @@ const CourseDetails = () => {
     }
   }, [course]);
 
-  useEffect(() => {
-    if (!loading && !course) {
-      router.replace(`/not-found?q=${path}`);
-    }
-  }, [loading, course, router, path]);
-  // Memoize static data to prevent recalculation
-  const learnerCount = useMemo(() => Math.floor(Math.random() * 4000) + 1000, []);
+  // random figure is chosen after load so the server and browser HTML match
+  const [learnerCount, setLearnerCount] = useState(1500);
+  useEffect(() => { setLearnerCount(Math.floor(Math.random() * 4000) + 1000); }, []);
   
   const hiringPartners = useMemo(() => [
     "/companies/Accenture.png",
@@ -76,60 +64,6 @@ const CourseDetails = () => {
     "/companies/wipro.jpg",
     "/companies/zoho.png",
   ], []);
-
-
-  const profilePictures = useMemo(() => [
-    "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=200",
-    "https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=200",
-    "https://images.unsplash.com/photo-1554151228-14d9def656e4?w=200",
-    "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=200",
-    "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=200",
-    "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=200",
-    "https://images.unsplash.com/photo-1531123897727-8f129e1688ce?w=200",
-    "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=200",
-    "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?w=200",
-    "https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?w=200",
-  ], []);
-
-
-  const profilePics = useMemo(() => {
-    const shuffled = [...profilePictures].sort(() => 0.5 - Math.random());
-    return shuffled.slice(0, 3);
-  }, [profilePictures]);
-
-
-  useEffect(() => {
-    setLoading(true);
-
-
-    Promise.all([
-      fetch("/data/courses.json").then((res) => res.json()),
-      fetch("/data/additionalContent.json").then((res) => res.json()),
-    ])
-      .then(([coursesData, additionalData]) => {
-        let foundCourse = null;
-
-
-        coursesData.categories.forEach((category) => {
-          category.sub_categories.forEach((sub) => {
-            if (sub.path === path) {
-              foundCourse = sub;
-            }
-          });
-        });
-
-
-        if (foundCourse) {
-          setCourse(foundCourse);
-          const additionalContentKey = Object.keys(additionalData).find(
-            (key) => key === foundCourse.course_name
-          );
-          setAdditionalContent(additionalData[additionalContentKey] || {});
-        }
-      })
-      .catch((error) => console.error("Error fetching data:", error))
-      .finally(() => setLoading(false));
-  }, [path, courseName]);
 
 
   const toggleModule = (index) => {
@@ -247,17 +181,6 @@ const CourseDetails = () => {
     doc.save(`${course.course_name}_Syllabus.pdf`);
   };
 
-
-  if (loading) {
-    return (
-      <div className="min-h-screen bg-white flex items-center justify-center">
-        <div className="text-center">
-          <div className="animate-spin rounded-full h-16 w-16 border-4 border-[#01377d] border-t-blue-500 mx-auto mb-4"></div>
-          <p className="text-slate-600 text-lg">Loading course details...</p>
-        </div>
-      </div>
-    );
-  }
 
   if (!course) return null;
 
@@ -648,8 +571,7 @@ const CourseDetails = () => {
                   </button>
 
 
-                  {openModule === index && (
-                    <div className="px-5 pb-5">
+                    <div className={openModule === index ? "px-5 pb-5" : "hidden"}>
                       <ul className="space-y-2">
                         {module.subtopics.map((topic, subIndex) => (
                           <li
@@ -662,7 +584,6 @@ const CourseDetails = () => {
                         ))}
                       </ul>
                     </div>
-                  )}
                 </div>
               ))}
             </div>

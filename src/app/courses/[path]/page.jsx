@@ -32,7 +32,11 @@ export default async function CourseDetailsPage({ params }) {
     return (
       <>
         <CategoryHead category={foundCategory} categoryPath={coursePath} />
-        <CategoryCoursesClient categoryPath={coursePath} />
+        <CategoryCoursesClient
+          categoryPath={coursePath}
+          categoryName={foundCategory.category_name}
+          courses={foundCategory.sub_categories || []}
+        />
       </>
     );
   }

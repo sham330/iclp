@@ -124,9 +124,9 @@ const CourseFAQs = ({ faqs, courseName }) => {
       {/* Header section */}
       <div className="faq-header">
         <div className="faq-header-content">
-          <h1 className="faq-main-title">
+          <h2 className="faq-main-title">
             <span className="faq-title-highlight">{courseName || "Course"}</span> FAQs
-          </h1>
+          </h2>
           <p className="faq-subtitle">
             Find answers to common questions about this course
           </p>

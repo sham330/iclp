@@ -60,10 +60,11 @@ export default async function NestedCourseDetailsPage({ params }) {
   const city = onlineMatch ? "online" : cityMatch?.[1];
 
   // City page (non-chennai)
-  if (city && CITY_FILES[city]) {
-    const cityData = loadCityData(city);
-    const foundCourse = cityData?.find((c) => c.path === coursePath);
-    if (!foundCourse) redirect("/courses/");
+  const cityCourse = city && CITY_FILES[city]
+    ? loadCityData(city)?.find((c) => c.path === coursePath)
+    : null;
+  if (cityCourse) {
+    const foundCourse = cityCourse;
     const canonical = `https://iclptech.in/courses/${categoryPath}/${coursePath}/`;
     const CityComponent =
       city === "online" ? OnlineMainComponent :
@@ -89,11 +90,16 @@ export default async function NestedCourseDetailsPage({ params }) {
   }
   if (!foundCourse) redirect("/courses/");
 
+  const allContent = JSON.parse(
+    fs.readFileSync(path.join(process.cwd(), "public/data/additionalContent.json"), "utf-8")
+  );
+  const additionalContent = allContent[foundCourse.course_name] || {};
+
   const canonical = `https://iclptech.in/courses/${categoryPath}/${coursePath}/`;
   return (
     <>
       <Head course={foundCourse} canonicalUrl={canonical} />
-      <CourseDetails course={foundCourse} />
+      <CourseDetails course={foundCourse} additionalContent={additionalContent} />
     </>
   );
 }

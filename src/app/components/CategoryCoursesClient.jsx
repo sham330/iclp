@@ -1,24 +1,6 @@
-"use client";
-
-import { useEffect, useState } from "react";
 import "@/app/category/[path]/categoryCourses.css";
 
-export default function CategoryCoursesClient({ categoryPath }) {
-  const [courses, setCourses] = useState([]);
-  const [categoryName, setCategoryName] = useState("");
-
-  useEffect(() => {
-    if (!categoryPath) return;
-    fetch("/data/courses.json")
-      .then((res) => res.json())
-      .then((data) => {
-        const cat = data.categories.find((c) => c.path === decodeURIComponent(categoryPath));
-        setCourses(cat?.sub_categories || []);
-        setCategoryName(cat?.category_name || categoryPath);
-      })
-      .catch(console.error);
-  }, [categoryPath]);
-
+export default function CategoryCoursesClient({ categoryPath, categoryName, courses = [] }) {
   const renderCourseImage = (image) => {
     if (!image) return "/placeholder.png";
     if (image.startsWith("data:image") || /^https?:\/\//i.test(image) || image.startsWith("/")) return image;

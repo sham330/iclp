@@ -1,19 +1,10 @@
 "use client";
-import React, { useState, useEffect } from "react";
+import React from "react";
+import reviews from "../../../public/data/reviews.json";
 import { FaQuoteLeft, FaStar } from "react-icons/fa";
 import Head from "./Head";
 
 const Reviews = () => {
-  const [reviews, setReviews] = useState([]);
-
-  useEffect(() => {
-    // Fetching reviews from JSON file
-    fetch("/data/reviews.json")
-      .then((response) => response.json())
-      .then((data) => setReviews(data))
-      .catch((error) => console.error("Error loading reviews:", error));
-  }, []);
-
   return (
     <div className="min-h-screen bg-white">
       <Head />
@@ -21,10 +12,10 @@ const Reviews = () => {
       {/* Hero Section */}
       <section className="bg-gradient-to-r from-[#01377d] to-[#014a9f] py-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <h2 className="text-5xl md:text-6xl font-bold text-white mb-6">
+          <h1 className="text-5xl md:text-6xl font-bold text-white mb-6">
             We've heard{" "}
             <span className="text-[#39FF14]">things like</span>
-          </h2>
+          </h1>
           <p className="text-xl text-[#97e7f5] max-w-4xl mx-auto leading-relaxed">
             ICLP Technologies Reviews from students who have completed their
             training. Share your experiences, feedback, and testimonials with us.
