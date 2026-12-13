@@ -108,7 +108,7 @@ export default function TrainingBanner() {
             {/* Chat button */}
             <div className="mt-4 flex items-center gap-3">
               <a
-                href="https://wa.me/1234567890"
+                href="https://wa.me/918681026181"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex h-11 flex-1 items-center justify-center rounded-xl bg-[#ff9718] text-sm font-bold shadow-[0_6px_16px_rgba(255,151,24,0.25)] transition hover:bg-[#ffa32f] hover:scale-[1.02]"
