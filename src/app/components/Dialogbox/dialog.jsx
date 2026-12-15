@@ -96,13 +96,14 @@ const HomeAboutDialog = ({ onClose } = {}) => {
   const validate = () => {
     const errs = {};
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(formData.email)) errs.email = 'Invalid email address';
-    if (!/^[+]?[\d\s\-()]{7,15}$/.test(formData.phone)) errs.phone = 'Invalid phone number';
+    if (!/^\d{10}$/.test(formData.phone)) errs.phone = 'Enter a valid 10-digit phone number';
     return errs;
   };
 
   const handleChange = (e) => {
     const { name, value } = e.target;
-    setFormData((prev) => ({ ...prev, [name]: value }));
+    if (name === 'phone' && !/^\d*$/.test(value)) return;
+    setFormData((prev) => ({ ...prev, [name]: name === 'phone' ? value.slice(0, 10) : value }));
     setErrors((prev) => ({ ...prev, [name]: '' }));
   };
 
@@ -174,6 +175,7 @@ const HomeAboutDialog = ({ onClose } = {}) => {
                     <input
                       type="tel" name="phone" placeholder="Mobile Number"
                       value={formData.phone} onChange={handleChange} required
+                      maxLength={10} inputMode="numeric" pattern="\d{10}"
                       className={inputCls('phone')}
                     />
                     {errors.phone && <p className="text-red-500 text-xs mt-1">{errors.phone}</p>}

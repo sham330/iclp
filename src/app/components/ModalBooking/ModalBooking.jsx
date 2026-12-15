@@ -94,7 +94,8 @@ const ModalBooking = ({ onClose }) => {
 
   const handleChange = (e) => {
     const { name, value } = e.target;
-    setFormData((prev) => ({ ...prev, [name]: value }));
+    if (name === 'phone' && !/^\d*$/.test(value)) return;
+    setFormData((prev) => ({ ...prev, [name]: name === 'phone' ? value.slice(0, 10) : value }));
     setErrors((prev) => ({ ...prev, [name]: "" }));
   };
 
@@ -190,6 +191,7 @@ const ModalBooking = ({ onClose }) => {
                   <input
                     type="tel" name="phone" placeholder="Mobile Number"
                     value={formData.phone} onChange={handleChange} required
+                    maxLength={10} inputMode="numeric" pattern="\d{10}"
                     className={inputCls("phone")}
                   />
                   {errors.phone && <p className="text-red-500 text-xs mt-1">{errors.phone}</p>}
