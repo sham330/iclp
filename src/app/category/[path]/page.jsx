@@ -41,15 +41,15 @@ export default function CategoryCoursesPage() {
   }, [path]);
 
   const handleCardClick = (course) => {
-    if (course?.path) router.push(`/courses/${course.path}`);
+    if (course?.path) router.push(`/courses/${course.path}/`);
   };
 
   const renderCourseImage = (image) => {
-    if (!image) return "/placeholder.png";
+    if (!image) return "/Logo.png";
     if (image.startsWith("data:image")) return image;
     if (/^https?:\/\//i.test(image)) return image;
     if (image.startsWith("/")) return image;
-    return "/placeholder.png";
+    return "/Logo.png";
   };
 
   return (
@@ -65,7 +65,7 @@ export default function CategoryCoursesPage() {
           property="og:description"
           content={`Explore top ${path} courses online including Java, Python, SAP, AI, and more. Enroll now and advance your career!`}
         />
-        <meta property="og:url" content={`https://iclptech.in/courses/${path}`} />
+        <meta property="og:url" content={`https://iclptech.in/courses/${path}/`} />
         <meta
           property="og:image"
           content="https://iclptech.in/og-image.jpg"

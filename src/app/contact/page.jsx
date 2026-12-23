@@ -220,21 +220,21 @@
 //               <h3 className="contact-social-heading">Connect With Us</h3>
 //               <div className="contact-social-icons">
 //                 <a
-//                   href="https://linkedin.com/company/iclptech"
+//                   href="https://www.linkedin.com/company/iclptech"
 //                   target="_blank"
 //                   rel="noopener noreferrer"
 //                 >
 //                   <FaLinkedin className="contact-social-icon" />
 //                 </a>
 //                 <a
-//                   href="https://instagram.com/iclp_technologies"
+//                   href="https://www.instagram.com/iclp_technologies"
 //                   target="_blank"
 //                   rel="noopener noreferrer"
 //                 >
 //                   <FaInstagram className="contact-social-icon" />
 //                 </a>
 //                 <a
-//                   href="https://youtube.com/iclptech"
+//                   href="https://www.youtube.com/iclptech"
 //                   target="_blank"
 //                   rel="noopener noreferrer"
 //                 >
@@ -314,7 +314,7 @@ const Contact = () => {
 
       if (res.ok) {
         setFormData({ name: "", email: "", phone: "", course: "", state: "", city: "", contact: "" });
-        window.location.href = "/thank-you";
+        window.location.href = "/thank-you/";
       } else {
         alert(`❌ Failed: ${data.message || "Please try again."}`);
       }
@@ -556,7 +556,7 @@ const Contact = () => {
                 </h3>
                 <div className="flex gap-4">
                   <a
-                    href="https://linkedin.com/company/iclptech"
+                    href="https://www.linkedin.com/company/iclptech"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="bg-white/10 hover:bg-[#39FF14] p-3 rounded-lg transition-all hover:scale-110 group"
@@ -564,7 +564,7 @@ const Contact = () => {
                     <FaLinkedin className="text-white group-hover:text-[#01377d] text-2xl" />
                   </a>
                   <a
-                    href="https://instagram.com/iclp_technologies"
+                    href="https://www.instagram.com/iclp_technologies"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="bg-white/10 hover:bg-[#39FF14] p-3 rounded-lg transition-all hover:scale-110 group"
@@ -572,7 +572,7 @@ const Contact = () => {
                     <FaInstagram className="text-white group-hover:text-[#01377d] text-2xl" />
                   </a>
                   <a
-                    href="https://youtube.com/iclptech"
+                    href="https://www.youtube.com/iclptech"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="bg-white/10 hover:bg-[#39FF14] p-3 rounded-lg transition-all hover:scale-110 group"

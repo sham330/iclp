@@ -2,9 +2,9 @@ import "@/app/category/[path]/categoryCourses.css";
 
 export default function CategoryCoursesClient({ categoryPath, categoryName, courses = [] }) {
   const renderCourseImage = (image) => {
-    if (!image) return "/placeholder.png";
+    if (!image) return "/Logo.png";
     if (image.startsWith("data:image") || /^https?:\/\//i.test(image) || image.startsWith("/")) return image;
-    return "/placeholder.png";
+    return "/Logo.png";
   };
 
   return (
@@ -15,7 +15,7 @@ export default function CategoryCoursesClient({ categoryPath, categoryName, cour
           courses.map((course, index) => (
             <a
               key={index}
-              href={course?.path ? `/courses/${categoryPath}/${course.path}` : "#"}
+              href={course?.path ? `/courses/${categoryPath}/${course.path}/` : "#"}
               target="_blank"
               rel="noopener noreferrer"
               className="course-card"

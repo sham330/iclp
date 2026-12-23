@@ -121,7 +121,7 @@ const HomeAboutDialog = ({ onClose } = {}) => {
       });
 
       if (res.ok) {
-        window.location.href = '/thank-you';
+        window.location.href = '/thank-you/';
       } else {
         const data = await res.json();
         alert(`❌ ${data.message || 'Failed to send booking details.'}`);

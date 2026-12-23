@@ -31,16 +31,16 @@ const whyUs = [
 ];
 
 const courses = [
-  { name: "Python Training in Chennai", desc: "Learn Python programming fundamentals, application development concepts and practical programming through structured training and projects.", path: "/courses/programming-courses/python-development-online-training", cta: "View Python Course", img: "/CourseDetails/Python.jpg" },
-  { name: "Java Training in Chennai", desc: "Build Java programming skills and understand concepts used in modern software and application development.", path: "/courses/programming-courses/java-training-in-chennai", cta: "View Java Course", img: "/Java CLH.png" },
-  { name: "Full Stack Development Training in Chennai", desc: "Learn frontend and backend technologies required to develop complete web applications.", path: "/courses/programming-courses/full-stack-developer-training-in-chennai", cta: "View Full Stack Course", img: "/course.jpg" },
-  { name: "AWS Training in Chennai", desc: "Build cloud computing knowledge with practical AWS concepts, services and hands-on learning.", path: "/courses/cloud-devops-courses/aws-training-in-chennai", cta: "View AWS Course", img: "https://images.unsplash.com/photo-1667372393119-3d4c48d07fc9?w=600&q=80" },
-  { name: "DevOps Training in Chennai", desc: "Learn DevOps practices, tools and workflows used for modern software development and deployment.", path: "/courses/cloud-devops-courses/devops-training-in-chennai", cta: "View DevOps Course", img: "https://images.unsplash.com/photo-1618401471353-b98afee0b2eb?w=600&q=80" },
-  { name: "Software Testing Training in Chennai", desc: "Develop manual and automation testing skills with practical testing exercises and project exposure.", path: "/courses/testing-courses/software-testing-training-in-chennai", cta: "View Testing Courses", img: "/blog-java.png" },
-  { name: "Data Science Training in Chennai", desc: "Learn Python, data analysis, machine learning and practical data science concepts.", path: "/courses/data-science-courses/data-science-training-in-chennai", cta: "View Data Science Course", img: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&q=80" },
-  { name: "Artificial Intelligence Training in Chennai", desc: "Develop foundational AI knowledge and understand how artificial intelligence is applied to modern business and technology.", path: "/courses/data-science-courses/artificialintelligence-course-online-training-in-chennai", cta: "View AI Course", img: "https://images.unsplash.com/photo-1677442135703-1787eea5ce01?w=600&q=80" },
-  { name: "SAP Training in Chennai", desc: "Explore SAP training programs including SAP FICO, SAP MM, SAP SD and SAP ABAP.", path: "/courses/sap-courses", cta: "View SAP Courses", img: "/sap-courses.jpg" },
-  { name: "Oracle Training in Chennai", desc: "Develop Oracle technology skills through structured instructor-led training.", path: "/courses/oracle-courses", cta: "View Oracle Courses", img: "/oracle-integration.png" },
+  { name: "Python Training in Chennai", desc: "Learn Python programming fundamentals, application development concepts and practical programming through structured training and projects.", path: "/courses/programming-courses/python-development-online-training/", cta: "View Python Course", img: "/CourseDetails/Python.jpg" },
+  { name: "Java Training in Chennai", desc: "Build Java programming skills and understand concepts used in modern software and application development.", path: "/courses/programming-courses/java-training-in-chennai/", cta: "View Java Course", img: "/Java CLH.png" },
+  { name: "Full Stack Development Training in Chennai", desc: "Learn frontend and backend technologies required to develop complete web applications.", path: "/courses/programming-courses/full-stack-developer-training-in-chennai/", cta: "View Full Stack Course", img: "/course.jpg" },
+  { name: "AWS Training in Chennai", desc: "Build cloud computing knowledge with practical AWS concepts, services and hands-on learning.", path: "/courses/cloud-devops-courses/aws-training-in-chennai/", cta: "View AWS Course", img: "https://images.unsplash.com/photo-1667372393119-3d4c48d07fc9?w=600&q=80" },
+  { name: "DevOps Training in Chennai", desc: "Learn DevOps practices, tools and workflows used for modern software development and deployment.", path: "/courses/cloud-devops-courses/devops-training-in-chennai/", cta: "View DevOps Course", img: "https://images.unsplash.com/photo-1618401471353-b98afee0b2eb?w=600&q=80" },
+  { name: "Software Testing Training in Chennai", desc: "Develop manual and automation testing skills with practical testing exercises and project exposure.", path: "/courses/testing-courses/software-testing-training-in-chennai/", cta: "View Testing Courses", img: "/blog-java.png" },
+  { name: "Data Science Training in Chennai", desc: "Learn Python, data analysis, machine learning and practical data science concepts.", path: "/courses/data-science-courses/data-science-training-in-chennai/", cta: "View Data Science Course", img: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&q=80" },
+  { name: "Artificial Intelligence Training in Chennai", desc: "Develop foundational AI knowledge and understand how artificial intelligence is applied to modern business and technology.", path: "/courses/data-science-courses/artificial-intelligence-course-online-training-in-chennai/", cta: "View AI Course", img: "https://images.unsplash.com/photo-1677442135703-1787eea5ce01?w=600&q=80" },
+  { name: "SAP Training in Chennai", desc: "Explore SAP training programs including SAP FICO, SAP MM, SAP SD and SAP ABAP.", path: "/courses/sap-courses/", cta: "View SAP Courses", img: "/sap-courses.jpg" },
+  { name: "Oracle Training in Chennai", desc: "Develop Oracle technology skills through structured instructor-led training.", path: "/courses/oracle-courses/", cta: "View Oracle Courses", img: "/oracle-integration.png" },
 ];
 
 const audiences = [
@@ -106,7 +106,7 @@ export default function ChennaiPage() {
                 Learn through expert-led training, hands-on practice, real-time projects and structured career support designed to help you build skills for today&apos;s technology-driven workplace.
               </p>
               <div className="mt-8 flex flex-wrap gap-4">
-                <Link href="/courses" target="_blank" rel="noopener noreferrer"
+                <Link href="/courses/" target="_blank" rel="noopener noreferrer"
                   className="inline-flex items-center gap-2 rounded-xl bg-[#00a878] px-7 py-3.5 text-sm font-bold text-white shadow-lg transition-all hover:-translate-y-0.5 hover:bg-[#087f5b] hover:shadow-xl">
                   Explore Courses <ArrowRight className="h-4 w-4" />
                 </Link>
@@ -330,7 +330,7 @@ export default function ChennaiPage() {
               <p className="mt-4 text-base leading-relaxed text-slate-600">
                 Whether you&apos;re beginning your IT journey or looking to upgrade your existing skills, choose a learning path aligned with your career goals.
               </p>
-              <Link href="/courses" target="_blank" rel="noopener noreferrer"
+              <Link href="/courses/" target="_blank" rel="noopener noreferrer"
                 className="mt-8 inline-flex items-center gap-2 rounded-xl bg-[#01377d] px-7 py-3.5 text-sm font-bold text-white shadow-lg transition-all hover:-translate-y-0.5 hover:bg-[#014a9f] hover:shadow-xl">
                 Explore IT Courses in Chennai <ArrowRight className="h-4 w-4" />
               </Link>

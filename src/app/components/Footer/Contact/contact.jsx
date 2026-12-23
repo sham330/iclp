@@ -220,21 +220,21 @@
 //               <h3 className="contact-social-heading">Connect With Us</h3>
 //               <div className="contact-social-icons">
 //                 <a
-//                   href="https://linkedin.com/company/iclptech"
+//                   href="https://www.linkedin.com/company/iclptech"
 //                   target="_blank"
 //                   rel="noopener noreferrer"
 //                 >
 //                   <FaLinkedin className="contact-social-icon" />
 //                 </a>
 //                 <a
-//                   href="https://instagram.com/iclp_technologies"
+//                   href="https://www.instagram.com/iclp_technologies"
 //                   target="_blank"
 //                   rel="noopener noreferrer"
 //                 >
 //                   <FaInstagram className="contact-social-icon" />
 //                 </a>
 //                 <a
-//                   href="https://youtube.com/iclptech"
+//                   href="https://www.youtube.com/iclptech"
 //                   target="_blank"
 //                   rel="noopener noreferrer"
 //                 >
@@ -486,21 +486,21 @@ const Contact = () => {
               <h3 className="contact-social-heading">Connect With Us</h3>
               <div className="contact-social-icons">
                 <a
-                  href="https://linkedin.com/company/iclptech"
+                  href="https://www.linkedin.com/company/iclptech"
                   target="_blank"
                   rel="noopener noreferrer"
                 >
                   <FaLinkedin className="contact-social-icon" />
                 </a>
                 <a
-                  href="https://instagram.com/iclp_technologies"
+                  href="https://www.instagram.com/iclp_technologies"
                   target="_blank"
                   rel="noopener noreferrer"
                 >
                   <FaInstagram className="contact-social-icon" />
                 </a>
                 <a
-                  href="https://youtube.com/iclptech"
+                  href="https://www.youtube.com/iclptech"
                   target="_blank"
                   rel="noopener noreferrer"
                 >

@@ -17,7 +17,7 @@ const careerPaths = [
     icon: AiOutlineCode,
     accent: "from-[#01377d] to-[#00a878]",
     courses: ["Python", "Java", "Full Stack Development", "ReactJS", "Node.js", "JavaScript"],
-    href: "/courses/programming",
+    href: "/courses/programming/",
     cta: "Explore Development Courses",
   },
   {
@@ -25,7 +25,7 @@ const careerPaths = [
     icon: AiOutlineRobot,
     accent: "from-[#00a878] to-[#0e7490]",
     courses: ["Data Science", "Machine Learning", "Artificial Intelligence", "Data Analytics"],
-    href: "/courses/data-science-artificial-intelligence",
+    href: "/courses/data-science-artificial-intelligence/",
     cta: "Explore Data & AI Courses",
   },
   {
@@ -33,7 +33,7 @@ const careerPaths = [
     icon: AiOutlineCloud,
     accent: "from-[#0369a1] to-[#00a878]",
     courses: ["AWS", "Microsoft Azure", "DevOps", "Azure DevOps"],
-    href: "/courses/cloud-computing-devops",
+    href: "/courses/cloud-computing-devops/",
     cta: "Explore Cloud & DevOps Courses",
   },
   {
@@ -41,7 +41,7 @@ const careerPaths = [
     icon: BiTestTube,
     accent: "from-[#014a9f] to-[#16a34a]",
     courses: ["Selenium", "Manual Testing", "JMeter", "ETL Testing", "LoadRunner", "API Testing"],
-    href: "/courses/software-testing-quality-assurance",
+    href: "/courses/software-testing-quality-assurance/",
     cta: "Explore Testing Courses",
   },
   {
@@ -49,7 +49,7 @@ const careerPaths = [
     icon: MdStorage,
     accent: "from-[#01377d] to-[#16a34a]",
     courses: ["SAP FICO", "SAP MM", "SAP SD", "SAP ABAP", "Oracle Financials", "Oracle SCM", "Oracle HCM"],
-    href: "/courses/sap-courses",
+    href: "/courses/sap-courses/",
     cta: "Explore Enterprise Courses",
   },
   {
@@ -57,7 +57,7 @@ const careerPaths = [
     icon: MdSecurity,
     accent: "from-[#0e7490] to-[#15803d]",
     courses: ["Cybersecurity", "Ethical Hacking", "Network Security"],
-    href: "/courses/cybersecurity-ethical-hacking",
+    href: "/courses/cybersecurity-ethical-hacking/",
     cta: "Explore Cybersecurity Courses",
   },
 ];

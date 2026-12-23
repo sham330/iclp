@@ -171,7 +171,7 @@ const HomeAbout = () => {
     window.scrollTo({ top: 0, behavior: 'smooth' });
     
     setTimeout(() => {
-      router.push('/about');
+      router.push('/about/');
     }, 300);
   };
 

@@ -7,50 +7,50 @@ import "./footCourseDet.css";
 import ModalBooking from "../ModalBooking/ModalBooking"; // Adjust the import path as needed
 
 const allCourses = [
-  { name: "python", url: "/coursedetails/python" },
-  { name: "java", url: "/coursedetails/java" },
+  { name: "python", url: "/coursedetails/python/" },
+  { name: "java", url: "/coursedetails/java/" },
   { name: "R Programming", url: "/coursedetails/R%20Programming" },
-  { name: "JavaScript", url: "/coursedetails/JavaScript" },
-  { name: "PHP", url: "/coursedetails/PHP" },
+  { name: "JavaScript", url: "/coursedetails/JavaScript/" },
+  { name: "PHP", url: "/coursedetails/PHP/" },
   { name: "Full Stack Developer", url: "/coursedetails/Full%20Stack%20Developer" },
   { name: "Node.js", url: "/coursedetails/Node.js" },
-  { name: "ReactJS", url: "/coursedetails/ReactJS" },
+  { name: "ReactJS", url: "/coursedetails/ReactJS/" },
   { name: "Microsoft Azure", url: "/coursedetails/Microsoft%20Azure" },
-  { name: "AWS", url: "/coursedetails/AWS" },
-  { name: "DevOps", url: "/coursedetails/DevOps" },
+  { name: "AWS", url: "/coursedetails/AWS/" },
+  { name: "DevOps", url: "/coursedetails/DevOps/" },
   { name: "Cyber Security", url: "/coursedetails/Cyber%20Security" },
   { name: "Ethical Hacking", url: "/coursedetails/Ethical%20Hacking" },
-  { name: "Selenium", url: "/coursedetails/Selenium" },
+  { name: "Selenium", url: "/coursedetails/Selenium/" },
   { name: "Manual Testing Course", url: "/coursedetails/Manual%20Testing%20Course" },
   { name: "JMeter Course", url: "/coursedetails/JMeter%20Course" },
   { name: "ETL Testing", url: "/coursedetails/ETL%20Testing" },
-  { name: "LoadRunner", url: "/coursedetails/LoadRunner" },
-  { name: "SoapUI", url: "/coursedetails/SoapUI" },
+  { name: "LoadRunner", url: "/coursedetails/LoadRunner/" },
+  { name: "SoapUI", url: "/coursedetails/SoapUI/" },
   { name: "Data Science Course", url: "/coursedetails/Data%20Science%20Course" },
   { name: "Artificial Intelligence", url: "/coursedetails/Artificial%20Intelligence" },
   { name: "Digital Marketing", url: "/coursedetails/Digital%20Marketing" },
-  { name: "Excel", url: "/coursedetails/Excel" },
-  { name: "HTML", url: "/coursedetails/HTML" },
+  { name: "Excel", url: "/coursedetails/Excel/" },
+  { name: "HTML", url: "/coursedetails/HTML/" },
   { name: "UI and UX", url: "/coursedetails/UI%20and%20UX" },
-  { name: "Salesforce", url: "/coursedetails/Salesforce" },
+  { name: "Salesforce", url: "/coursedetails/Salesforce/" },
   { name: "C Sharp", url: "/coursedetails/C%20Sharp" },
   { name: "UNIX SHELL Scripting", url: "/coursedetails/UNIX%20SHELL%20Scripting" },
   { name: "Workday HCM", url: "/coursedetails/Workday%20HCM" },
   { name: "Salesforce Online Training", url: "/coursedetails/Salesforce%20Online%20Training" },
   { name: "Salesforce Developer", url: "/coursedetails/Salesforce%20Developer" },
   { name: "Azure DevOps", url: "/coursedetails/Azure%20DevOps" },
-  { name: "Angular", url: "/coursedetails/Angular" },
-  { name: "WordPress", url: "/coursedetails/WordPress" },
+  { name: "Angular", url: "/coursedetails/Angular/" },
+  { name: "WordPress", url: "/coursedetails/WordPress/" },
   { name: "CSS Online", url: "/coursedetails/CSS%20Online" },
   { name: "Machine Learning", url: "/coursedetails/Machine%20Learning" },
   { name: "Data Science With Python", url: "/coursedetails/Data%20Science%20With%20Python" },
   { name: "Machine Learning with Python", url: "/coursedetails/Machine%20Learning%20with%20Python" },
   { name: "Machine Learning using R", url: "/coursedetails/Machine%20Learning%20using%20R" },
-  { name: "MySQL", url: "/coursedetails/MySQL" },
+  { name: "MySQL", url: "/coursedetails/MySQL/" },
   { name: "SQL with PHP", url: "/coursedetails/SQL%20with%20PHP" },
   { name: "Microsoft Dynamics 365", url: "/coursedetails/Microsoft%20Dynamics%20365" },
   { name: "Excel Macros and VBA", url: "/coursedetails/Excel%20Macros%20and%20VBA" },
-  { name: "jQuery", url: "/coursedetails/jQuery" },
+  { name: "jQuery", url: "/coursedetails/jQuery/" },
   { name: "SAP FICO", url: "/coursedetails/SAP%20FICO" },
   { name: "SAP MM", url: "/coursedetails/SAP%20MM" },
   { name: "SAP SD", url: "/coursedetails/SAP%20SD" },
@@ -63,7 +63,7 @@ const allCourses = [
 
 const getCourseUrl = (courseKey, allCourses) => {
   const course = allCourses.find(c => c.name === courseKey);
-  return course ? course.url : '/courses';
+  return course ? course.url : '/courses/';
 };
 
 const FootCourseDet = () => {
@@ -129,7 +129,7 @@ const FootCourseDet = () => {
     <div className="fcd-super-container">
       {/* Back button */}
       <div className="fcd-back-container">
-        <Link href="/courses" className="fcd-back-link">
+        <Link href="/courses/" className="fcd-back-link">
           <svg viewBox="0 0 24 24" className="fcd-back-icon">
             <path d="M20 11H7.83l5.59-5.59L12 4l-8 8 8 8 1.41-1.41L7.83 13H20v-2z" />
           </svg>

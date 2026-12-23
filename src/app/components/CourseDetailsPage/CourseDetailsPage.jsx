@@ -235,7 +235,7 @@ const CourseDetailsPage = () => {
         title={`${course.course_name} Course - ICLP Tech`}
         description={additionalContent?.courseDescription || course.description}
         image={additionalContent?.courseImage || "/Logo.png"}
-        url={`https://iclptech.in/courses/${path}`}
+        url={`https://iclptech.in/courses/${path}/`}
       />
 
       {/* Hero Section */}

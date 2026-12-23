@@ -69,10 +69,10 @@
         "logo": "https://iclptech.in/assets/logo/logo2.png",
         "sameAs": [
           "https://www.instagram.com/iclp_technologies",
-          "https://facebook.com/iclp-technologies",
-          "http://linkedin.com/company/iclp-technologies",
-          "https://twitter.com/iclp_tech",
-          "https://youtube.com/@iclp_technologies"
+          "https://www.facebook.com/iclp-technologies",
+          "https://www.linkedin.com/company/iclp-technologies",
+          "https://x.com/iclp_tech",
+          "https://www.youtube.com/@iclp_technologies"
         ],
         "areaServed": {
           "@type": "Place",
@@ -356,7 +356,7 @@
   ],
   "duration": "Flexible Batches",
   "skill_level": "Beginner to Advanced (No Coding Required)",
-  "image": "/CourseDetails/oracle-scm-training-in-chennai.png",
+  "image": "/Logo.png",
   "placement_assurance": true,
   "projects": [
     "Oracle Procurement Cloud Scenario",
@@ -425,10 +425,10 @@
         "logo": "https://iclptech.in/assets/logo/logo2.png",
         "sameAs": [
           "https://www.instagram.com/iclp_technologies",
-          "https://facebook.com/iclp-technologies",
-          "http://linkedin.com/company/iclp-technologies",
-          "https://twitter.com/iclp_tech",
-          "https://youtube.com/@iclp_technologies"
+          "https://www.facebook.com/iclp-technologies",
+          "https://www.linkedin.com/company/iclp-technologies",
+          "https://x.com/iclp_tech",
+          "https://www.youtube.com/@iclp_technologies"
         ],
         "areaServed": {
           "@type": "Place",
@@ -501,7 +501,7 @@
         },
         "offers": {
           "@type": "Offer",
-          "url": "https://iclptech.in/courses/oracle/oracle-scm/",
+          "url": "https://iclptech.in/courses/oracle/oracle-scm-training-in-chennai/",
           "price": "Contact for fees",
           "priceCurrency": "INR",
           "availability": "https://schema.org/InStock"
@@ -712,7 +712,7 @@
   ],
   "duration": "Flexible Batches",
   "skill_level": "Beginner to Advanced (No Coding Required)",
-  "image": "/CourseDetails/oracle-scm-training-in-chennai.png",
+  "image": "/Logo.png",
   "placement_assurance": true,
   "projects": [
     "Oracle Procurement Cloud Scenario",
@@ -1329,10 +1329,10 @@
         "logo": "https://iclptech.in/assets/logo/logo2.png",
         "sameAs": [
           "https://www.instagram.com/iclp_technologies",
-          "https://facebook.com/iclp-technologies",
-          "http://linkedin.com/company/iclp-technologies",
-          "https://twitter.com/iclp_tech",
-          "https://youtube.com/@iclp_technologies"
+          "https://www.facebook.com/iclp-technologies",
+          "https://www.linkedin.com/company/iclp-technologies",
+          "https://x.com/iclp_tech",
+          "https://www.youtube.com/@iclp_technologies"
         ],
         "areaServed": {
           "@type": "Place",
@@ -1622,7 +1622,7 @@
   ],
   "duration": "Flexible Batches",
   "skill_level": "Beginner to Advanced (No Coding Required)",
-  "image": "/CourseDetails/oracle-hcm-training-in-chennai.png",
+  "image": "/Logo.png",
   "placement_assurance": true,
   "projects": [
     "Core HR and Workforce Structure Configuration",

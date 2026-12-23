@@ -30,16 +30,16 @@ const whyUs = [
 ];
 
 const courses = [
-  { name: "Python Training in Bangalore", desc: "Learn Python programming through structured concepts, exercises and practical projects.", path: "/courses/programming-courses/python-development-online-training", img: "https://images.unsplash.com/photo-1526379095098-d400fd0bf935?w=600&q=80" },
-  { name: "Java Training in Bangalore", desc: "Build Java programming skills for software development and application development roles.", path: "/courses/programming-courses/java-training-in-chennai", img: "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=600&q=80" },
-  { name: "Full Stack Development in Bangalore", desc: "Learn frontend and backend technologies to develop complete web applications.", path: "/courses/programming-courses/full-stack-developer-training-in-chennai", img: "https://images.unsplash.com/photo-1593720213428-28a5b9e94613?w=600&q=80" },
-  { name: "AWS Training in Bangalore", desc: "Develop practical cloud computing skills with AWS services and concepts.", path: "/courses/cloud-devops-courses/aws-training-in-chennai", img: "https://images.unsplash.com/photo-1667372393119-3d4c48d07fc9?w=600&q=80" },
-  { name: "DevOps Training in Bangalore", desc: "Learn DevOps tools, practices, automation and software delivery workflows.", path: "/courses/cloud-devops-courses/devops-training-in-chennai", img: "https://images.unsplash.com/photo-1618401471353-b98afee0b2eb?w=600&q=80" },
-  { name: "Software Testing Training in Bangalore", desc: "Develop skills in manual and automation testing with practical exercises.", path: "/courses/testing-courses/software-testing-training-in-chennai", img: "https://images.unsplash.com/photo-1516116216624-53e697fedbea?w=600&q=80" },
-  { name: "Data Science Training in Bangalore", desc: "Learn Python, data analysis, statistics and machine learning concepts.", path: "/courses/data-science-courses/data-science-training-in-chennai", img: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&q=80" },
-  { name: "Artificial Intelligence Training in Bangalore", desc: "Understand AI concepts and practical applications used across modern technology.", path: "/courses/data-science-courses/artificialintelligence-course-online-training-in-chennai", img: "https://images.unsplash.com/photo-1677442135703-1787eea5ce01?w=600&q=80" },
-  { name: "SAP Training in Bangalore", desc: "Explore SAP FICO, SAP MM, SAP SD and SAP ABAP training.", path: "/courses/sap-courses", img: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&q=80" },
-  { name: "Oracle Training in Bangalore", desc: "Develop Oracle technology skills through structured training.", path: "/courses/oracle-courses", img: "https://images.unsplash.com/photo-1544197150-b99a580bb7a8?w=600&q=80" },
+  { name: "Python Training in Bangalore", desc: "Learn Python programming through structured concepts, exercises and practical projects.", path: "/courses/programming-courses/python-development-online-training/", img: "https://images.unsplash.com/photo-1526379095098-d400fd0bf935?w=600&q=80" },
+  { name: "Java Training in Bangalore", desc: "Build Java programming skills for software development and application development roles.", path: "/courses/programming-courses/java-training-in-chennai/", img: "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=600&q=80" },
+  { name: "Full Stack Development in Bangalore", desc: "Learn frontend and backend technologies to develop complete web applications.", path: "/courses/programming-courses/full-stack-developer-training-in-chennai/", img: "https://images.unsplash.com/photo-1593720213428-28a5b9e94613?w=600&q=80" },
+  { name: "AWS Training in Bangalore", desc: "Develop practical cloud computing skills with AWS services and concepts.", path: "/courses/cloud-devops-courses/aws-training-in-chennai/", img: "https://images.unsplash.com/photo-1667372393119-3d4c48d07fc9?w=600&q=80" },
+  { name: "DevOps Training in Bangalore", desc: "Learn DevOps tools, practices, automation and software delivery workflows.", path: "/courses/cloud-devops-courses/devops-training-in-chennai/", img: "https://images.unsplash.com/photo-1618401471353-b98afee0b2eb?w=600&q=80" },
+  { name: "Software Testing Training in Bangalore", desc: "Develop skills in manual and automation testing with practical exercises.", path: "/courses/testing-courses/software-testing-training-in-chennai/", img: "https://images.unsplash.com/photo-1516116216624-53e697fedbea?w=600&q=80" },
+  { name: "Data Science Training in Bangalore", desc: "Learn Python, data analysis, statistics and machine learning concepts.", path: "/courses/data-science-courses/data-science-training-in-chennai/", img: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&q=80" },
+  { name: "Artificial Intelligence Training in Bangalore", desc: "Understand AI concepts and practical applications used across modern technology.", path: "/courses/data-science-courses/artificial-intelligence-course-online-training-in-chennai/", img: "https://images.unsplash.com/photo-1677442135703-1787eea5ce01?w=600&q=80" },
+  { name: "SAP Training in Bangalore", desc: "Explore SAP FICO, SAP MM, SAP SD and SAP ABAP training.", path: "/courses/sap-courses/", img: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&q=80" },
+  { name: "Oracle Training in Bangalore", desc: "Develop Oracle technology skills through structured training.", path: "/courses/oracle-courses/", img: "https://images.unsplash.com/photo-1544197150-b99a580bb7a8?w=600&q=80" },
 ];
 
 const audiences = [
@@ -127,7 +127,7 @@ export default function BangalorePage() {
               Learn through expert-led sessions, hands-on practice, project-based learning and career guidance.
             </p>
             <div className="mt-8 flex flex-wrap gap-4">
-              <Link href="/courses" className="inline-flex items-center gap-2 rounded-xl bg-[#00a878] px-7 py-3.5 text-sm font-bold text-white shadow-lg transition-all hover:-translate-y-0.5 hover:bg-[#087f5b] hover:shadow-xl">
+              <Link href="/courses/" className="inline-flex items-center gap-2 rounded-xl bg-[#00a878] px-7 py-3.5 text-sm font-bold text-white shadow-lg transition-all hover:-translate-y-0.5 hover:bg-[#087f5b] hover:shadow-xl">
                 Explore Courses <ArrowRight className="h-4 w-4" />
               </Link>
               <button
@@ -264,7 +264,7 @@ export default function BangalorePage() {
                   <span key={t} className="rounded-full border border-[#00a878]/30 bg-[#effcf6] px-3 py-1 text-xs font-semibold text-[#087f5b]">{t}</span>
                 ))}
               </div>
-              <Link href="/courses"
+              <Link href="/courses/"
                 className="mt-8 inline-flex items-center gap-2 rounded-xl bg-[#01377d] px-7 py-3.5 text-sm font-bold text-white shadow-lg transition-all hover:-translate-y-0.5 hover:bg-[#014a9f] hover:shadow-xl">
                 Explore Bangalore IT Courses <ArrowRight className="h-4 w-4" />
               </Link>
@@ -448,7 +448,7 @@ export default function BangalorePage() {
                 className="inline-flex items-center gap-2 rounded-xl bg-white px-7 py-3.5 text-sm font-bold text-[#01377d] shadow-lg transition-all hover:-translate-y-0.5 hover:shadow-xl">
                 <Phone className="h-4 w-4" /> Book Free Demo
               </button>
-              <Link href="/courses"
+              <Link href="/courses/"
                 className="inline-flex items-center gap-2 rounded-xl border-2 border-white/50 bg-white/10 px-7 py-3.5 text-sm font-bold text-white backdrop-blur-sm transition-all hover:-translate-y-0.5 hover:bg-white/20">
                 View All Courses <ArrowRight className="h-4 w-4" />
               </Link>

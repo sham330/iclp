@@ -95,7 +95,7 @@ const SmallBar = () => {
               onMouseLeave={() => { closeTimerRef.current = setTimeout(() => setIsDropdownOpen(false), 300); }}
             >
               <a
-                href="/courses"
+                href="/courses/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-1.5 px-3 py-2.5 text-[13px] font-semibold text-[#014a9f] hover:bg-[#014a9f] hover:text-white rounded-md transition-all hover:-translate-y-0.5 active:scale-95"
@@ -121,7 +121,7 @@ const SmallBar = () => {
                         {navData.categories.map((category, i) => (
                           <Link
                             key={i}
-                            href={category.cat_path ? `/courses/${category.cat_path}` : "#"}
+                            href={category.cat_path ? `/courses/${category.cat_path}/` : "#"}
                             target="_blank"
                             rel="noopener noreferrer"
                             onClick={() => setIsDropdownOpen(false)}
@@ -168,7 +168,7 @@ const SmallBar = () => {
 
             {/* Static links */}
             <li>
-              <Link href="/about" target="_blank" rel="noopener noreferrer" className="px-3 py-2.5 text-[13px] font-semibold text-[#014a9f] hover:bg-[#014a9f] hover:text-white rounded-md transition-all hover:-translate-y-0.5 active:scale-95 block">
+              <Link href="/about/" target="_blank" rel="noopener noreferrer" className="px-3 py-2.5 text-[13px] font-semibold text-[#014a9f] hover:bg-[#014a9f] hover:text-white rounded-md transition-all hover:-translate-y-0.5 active:scale-95 block">
                 About Us
               </Link>
             </li>
@@ -215,12 +215,12 @@ const SmallBar = () => {
               )}
             </li>
             <li>
-              <Link href="/corporate-training" target="_blank" rel="noopener noreferrer" className="px-3 py-2.5 text-[13px] font-semibold text-[#014a9f] hover:bg-[#014a9f] hover:text-white rounded-md transition-all hover:-translate-y-0.5 active:scale-95 block">
+              <Link href="/corporate-training/" target="_blank" rel="noopener noreferrer" className="px-3 py-2.5 text-[13px] font-semibold text-[#014a9f] hover:bg-[#014a9f] hover:text-white rounded-md transition-all hover:-translate-y-0.5 active:scale-95 block">
                 Corporate Training
               </Link>
             </li>
             <li>
-              <Link href="/contact" target="_blank" rel="noopener noreferrer" className="px-3 py-2.5 text-[13px] font-semibold text-[#014a9f] hover:bg-[#014a9f] hover:text-white rounded-md transition-all hover:-translate-y-0.5 active:scale-95 block">
+              <Link href="/contact/" target="_blank" rel="noopener noreferrer" className="px-3 py-2.5 text-[13px] font-semibold text-[#014a9f] hover:bg-[#014a9f] hover:text-white rounded-md transition-all hover:-translate-y-0.5 active:scale-95 block">
                 Contact Us
               </Link>
             </li>
@@ -238,12 +238,12 @@ const SmallBar = () => {
               {isMoreDropdownOpen && (
                 <div className="absolute right-0 mt-2 w-56 bg-white rounded-lg shadow-2xl border-2 border-[#014a9f]/20 z-50">
                   {[
-                    { href: "/freelance-trainee", label: "Freelancers" },
-                    { href: "/interview-questions", label: "Interview Questions" },
-                    { href: "/blog", label: "Blog" },
-                    { href: "/reviews", label: "Reviews" },
-                    { href: "/testimonials", label: "Testimonials" },
-                    { href: "/tutorial", label: "Tutorial" },
+                    { href: "/freelance-trainee/", label: "Freelancers" },
+                    { href: "/interview-questions/", label: "Interview Questions" },
+                    { href: "/blog/", label: "Blog" },
+                    { href: "/reviews/", label: "Reviews" },
+                    { href: "/testimonials/", label: "Testimonials" },
+                    { href: "/tutorial/", label: "Tutorial" },
                   ].map(({ href, label }) => (
                     <Link
                       key={href}
@@ -301,12 +301,12 @@ const SmallBar = () => {
               </li>
 
               {[
-                { href: "/about", label: "About Us" },
+                { href: "/about/", label: "About Us" },
                 { href: "/best-software-training-institute-in-chennai/", label: "Location – Chennai" },
                 { href: "/best-software-training-institute-in-hyderabad/", label: "Location – Hyderabad" },
                 { href: "/best-software-training-institute-in-bangalore/", label: "Location – Bangalore" },
-                { href: "/corporate-training", label: "Corporate Training" },
-                { href: "/contact", label: "Contact Us" },
+                { href: "/corporate-training/", label: "Corporate Training" },
+                { href: "/contact/", label: "Contact Us" },
               ].map(({ href, label }) => (
                 <li key={href}>
                   <div className="px-4 py-2">
@@ -335,12 +335,12 @@ const SmallBar = () => {
                 {isMoreDropdownOpen && (
                   <div className="pl-4 space-y-2 mt-2 py-2" style={{ touchAction: "pan-y" }}>
                     {[
-                      { href: "/freelance-trainee", label: "Freelancers" },
-                      { href: "/interview-questions", label: "Interview Questions" },
-                      { href: "/blog", label: "Blog" },
-                      { href: "/reviews", label: "Reviews" },
-                      { href: "/testimonials", label: "Testimonials" },
-                      { href: "/tutorial", label: "Tutorial" },
+                      { href: "/freelance-trainee/", label: "Freelancers" },
+                      { href: "/interview-questions/", label: "Interview Questions" },
+                      { href: "/blog/", label: "Blog" },
+                      { href: "/reviews/", label: "Reviews" },
+                      { href: "/testimonials/", label: "Testimonials" },
+                      { href: "/tutorial/", label: "Tutorial" },
                     ].map(({ href, label }) => (
                       <div key={href} className="px-2">
                         <span

@@ -34,7 +34,7 @@ export default function CorporateTraining() {
               <button onClick={() => setShowDialog(true)} className="bg-[#39FF14] hover:bg-[#2ecc10] text-[#01377d] px-8 py-4 rounded-lg font-semibold transition-all shadow-lg hover:shadow-xl">
                 Enquire Now
               </button>
-              <button onClick={() => router.push("/courses")} className="border-2 border-[#97e7f5] hover:bg-[#97e7f5] hover:text-[#01377d] text-white px-8 py-4 rounded-lg font-semibold transition-all">
+              <button onClick={() => router.push("/courses/")} className="border-2 border-[#97e7f5] hover:bg-[#97e7f5] hover:text-[#01377d] text-white px-8 py-4 rounded-lg font-semibold transition-all">
                 View Programs
               </button>
             </div>

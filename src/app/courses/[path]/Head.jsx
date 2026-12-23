@@ -17,10 +17,10 @@ function buildSchema(course, canonical) {
       logo: "https://iclptech.in/favicon.png",
       sameAs: [
         "https://www.instagram.com/iclp_technologies",
-        "https://facebook.com/iclp-technologies",
-        "http://linkedin.com/company/iclp-technologies",
-        "https://twitter.com/iclp_tech",
-        "https://youtube.com/@iclp_technologies",
+        "https://www.facebook.com/iclp-technologies",
+        "https://www.linkedin.com/company/iclp-technologies",
+        "https://x.com/iclp_tech",
+        "https://www.youtube.com/@iclp_technologies",
       ],
       areaServed: { "@type": "Place", name: "Chennai" },
       contactPoint: {

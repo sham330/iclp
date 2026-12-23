@@ -19,10 +19,10 @@
         "logo": "https://iclptech.in/favicon.png",
         "sameAs": [
           "https://www.instagram.com/iclp_technologies",
-          "https://facebook.com/iclp-technologies",
-          "http://linkedin.com/company/iclp-technologies",
-          "https://twitter.com/iclp_tech",
-          "https://youtube.com/@iclp_technologies"
+          "https://www.facebook.com/iclp-technologies",
+          "https://www.linkedin.com/company/iclp-technologies",
+          "https://x.com/iclp_tech",
+          "https://www.youtube.com/@iclp_technologies"
         ],
         "areaServed": {
           "@type": "Place",
@@ -90,7 +90,7 @@
         },
         "offers": {
           "@type": "Offer",
-          "url": "https://iclptech.in/courses/sap/sap-fico-training-in-chennai",
+          "url": "https://iclptech.in/courses/sap/sap-fico-training-in-chennai/",
           "availability": "https://schema.org/InStock"
         },
         "aggregateRating": {
@@ -1816,7 +1816,7 @@
 ],
           "duration": "40 hours",
           "skill_level": "Intermediate to Advanced",
-          "image": "https://example.com/sap-successfactors.jpg",
+          "image": "/Logo.png",
           "placement_assurance": true,
           "projects": [
             "Implementing Employee Central for a multinational company",
@@ -2931,10 +2931,10 @@
       "logo": "https://iclptech.in/favicon.png",
       "sameAs": [
         "https://www.instagram.com/iclp_technologies",
-        "https://facebook.com/iclp-technologies",
-        "http://linkedin.com/company/iclp-technologies",
-        "https://twitter.com/iclp_tech",
-        "https://youtube.com/@iclp_technologies"
+        "https://www.facebook.com/iclp-technologies",
+        "https://www.linkedin.com/company/iclp-technologies",
+        "https://x.com/iclp_tech",
+        "https://www.youtube.com/@iclp_technologies"
       ],
       "areaServed": {
         "@type": "Place",
@@ -2998,12 +2998,12 @@
         "inLanguage": "English",
         "location": {
           "@type": "VirtualLocation",
-          "url": "https://iclptech.in/sap-abap-training-in-chennai/"
+          "url": "https://iclptech.in/courses/sap-courses/sap-abap-training-in-chennai/"
         }
       },
       "offers": {
         "@type": "Offer",
-        "url": "https://iclptech.in/sap-abap-training-in-chennai/",
+        "url": "https://iclptech.in/courses/sap-courses/sap-abap-training-in-chennai/",
         "availability": "https://schema.org/InStock"
       },
       "aggregateRating": {
@@ -3396,10 +3396,10 @@
         "logo": "https://iclptech.in/assets/logo/logo2.png",
         "sameAs": [
           "https://www.instagram.com/iclp_technologies",
-          "https://facebook.com/iclp-technologies",
-          "http://linkedin.com/company/iclp-technologies",
-          "https://twitter.com/iclp_tech",
-          "https://youtube.com/@iclp_technologies"
+          "https://www.facebook.com/iclp-technologies",
+          "https://www.linkedin.com/company/iclp-technologies",
+          "https://x.com/iclp_tech",
+          "https://www.youtube.com/@iclp_technologies"
         ],
         "areaServed": {
           "@type": "Place",
@@ -3454,7 +3454,7 @@
         },
         "offers": {
           "@type": "Offer",
-          "url": "https://iclptech.in/courses/sap-fica-training-in-chennai/",
+          "url": "https://iclptech.in/courses/sap-courses/sap-fica-training-in-chennai/",
           "price": "Contact for fees",
           "priceCurrency": "INR",
           "availability": "https://schema.org/InStock"
@@ -3716,7 +3716,7 @@
   ],
   "duration": "Flexible Batches",
   "skill_level": "Beginner to Advanced",
-  "image": "/CourseDetails/sap-fica-online-training.png",
+  "image": "/Logo.png",
   "placement_assurance": true,
   "projects": [
     "FI-CA Contract Account Setup and Configuration Project",
@@ -3783,10 +3783,10 @@
         "logo": "https://iclptech.in/favicon.png",
         "sameAs": [
           "https://www.instagram.com/iclp_technologies",
-          "https://facebook.com/iclp-technologies",
-          "http://linkedin.com/company/iclp-technologies",
-          "https://twitter.com/iclp_tech",
-          "https://youtube.com/@iclp_technologies"
+          "https://www.facebook.com/iclp-technologies",
+          "https://www.linkedin.com/company/iclp-technologies",
+          "https://x.com/iclp_tech",
+          "https://www.youtube.com/@iclp_technologies"
         ],
         "areaServed": {
           "@type": "Place",
@@ -3848,12 +3848,12 @@
           "inLanguage": "English",
           "location": {
             "@type": "VirtualLocation",
-            "url": "https://iclptech.in/sap-integration-suite-cpi-training-in-chennai/"
+            "url": "https://iclptech.in/courses/sap-courses/sap-integration-suite-cpi-training-in-chennai/"
           }
         },
         "offers": {
           "@type": "Offer",
-          "url": "https://iclptech.in/sap-integration-suite-cpi-training-in-chennai/",
+          "url": "https://iclptech.in/courses/sap-courses/sap-integration-suite-cpi-training-in-chennai/",
           "availability": "https://schema.org/InStock"
         },
         "aggregateRating": {
@@ -4568,10 +4568,10 @@
         "logo": "https://iclptech.in/favicon.png",
         "sameAs": [
           "https://www.instagram.com/iclp_technologies",
-          "https://facebook.com/iclp-technologies",
-          "http://linkedin.com/company/iclp-technologies",
-          "https://twitter.com/iclp_tech",
-          "https://youtube.com/@iclp_technologies"
+          "https://www.facebook.com/iclp-technologies",
+          "https://www.linkedin.com/company/iclp-technologies",
+          "https://x.com/iclp_tech",
+          "https://www.youtube.com/@iclp_technologies"
         ],
         "areaServed": {
           "@type": "Place",
@@ -4639,7 +4639,7 @@
         },
         "offers": {
           "@type": "Offer",
-          "url": "https://iclptech.in/courses/sap/sap-scm-training-in-chennai",
+          "url": "https://iclptech.in/courses/sap/sap-scm-training-in-chennai/",
           "availability": "https://schema.org/InStock"
         }
       },
@@ -6628,7 +6628,7 @@
           ],
           "duration": "45 hours",
           "skill_level": "Intermediate",
-          "image": "https://example.com/sap-qm.jpg",
+          "image": "/sap-qm.jpg",
           "placement_assurance": true,
           "projects": [
             "Implementing QM for manufacturing process",
@@ -6870,7 +6870,7 @@
           ],
           "duration": "50 hours",
           "skill_level": "Intermediate to Advanced",
-          "image": "https://example.com/sap-ariba.jpg",
+          "image": "/sap-ariba.jpg",
           "placement_assurance": true,
           "projects": [
             "Implementing Ariba Procurement for an enterprise",
@@ -7079,7 +7079,7 @@
           ],
           "duration": "55 hours",
           "skill_level": "Advanced",
-          "image": "https://example.com/sap-mdg.jpg",
+          "image": "/sap-mdg.jpg",
           "placement_assurance": true,
           "projects": [
             "Implementing Material Master governance",
@@ -7207,7 +7207,7 @@
           ],
           "duration": "40 hours",
           "skill_level": "Beginner to Advanced",
-          "image": "https://example.com/photoshop-certification-training-in-chennai.jpg",
+          "image": "/Logo.png",
           "placement_assurance": true,
           "projects": [
             "Professional photo retouching portfolio",
@@ -7439,7 +7439,7 @@
           ],
           "duration": "60 hours",
           "skill_level": "Intermediate to Advanced",
-          "image": "https://example.com/sap-basis.jpg",
+          "image": "/Logo.png",
           "placement_assurance": true,
           "projects": [
             "SAP system installation and configuration",
@@ -7661,7 +7661,7 @@
           ],
           "duration": "50 hours",
           "skill_level": "Beginner to Advanced",
-          "image": "https://example.com/sap-sales-cloud.jpg",
+          "image": "/Logo.png",
           "placement_assurance": true,
           "projects": [
             "End-to-end lead-to-order implementation",

@@ -3,7 +3,7 @@
       {
         "id": 1,
         "name": "Java",
-        "url": "/coursedetails/Java",
+        "url": "/courses/programming/java-training-in-chennai/",
         "description": "Master Java programming with our comprehensive course.",
         "duration": "80+ Hrs",
         "mentor": "1:1 & Group Sessions",
@@ -19,7 +19,7 @@
       {
         "id": 2,
         "name": "Python",
-        "url": "/coursedetails/Python",
+        "url": "/courses/programming/python-training-in-chennai/",
         "description": "Learn Python for data science, web development, and automation with hands-on projects.",
         "duration": "60+ Hrs",
         "mentor": "1:1 Mentorship",
@@ -51,7 +51,7 @@
       {
         "id": 4,
         "name": "JavaScript",
-        "url": "/coursedetails/JavaScript",
+        "url": "/courses/full-stack-development/java-script-training-in-chennai/",
         "description": "Master JavaScript for frontend development and build interactive web applications.",
         "duration": "70+ Hrs",
         "mentor": "1:1 & Job Support",
@@ -115,7 +115,7 @@
       {
         "id": 8,
         "name": "ReactJS",
-        "url": "/coursedetails/ReactJS",
+        "url": "/courses/full-stack-development/react-js-training-in-chennai/",
         "description": "Master ReactJS for building modern, interactive user interfaces.",
         "duration": "70+ Hrs",
         "mentor": "1:1 & Job Support",
@@ -147,7 +147,7 @@
       {
         "id": 10,
         "name": "AWS",
-        "url": "/coursedetails/AWS",
+        "url": "/courses/cloud-computing-devops/aws-training-in-chennai/",
         "description": "Build your flourishing career in the field of cloud computing with AWS certification.",
         "duration": "50 Hrs",
         "mentor": "1:1-Many & Job Support",
@@ -211,7 +211,7 @@
       {
         "id": 14,
         "name": "Selenium",
-        "url": "/coursedetails/Selenium",
+        "url": "/courses/software-testing-quality-assurance/selenium-training-in-chennai/",
         "description": "Master Selenium for automated testing of web applications.",
         "duration": "60+ Hrs",
         "mentor": "1:1-Many Sessions",
@@ -291,7 +291,7 @@
       {
         "id": 19,
         "name": "SoapUI",
-        "url": "/coursedetails/SoapUI",
+        "url": "/courses/software-testing-quality-assurance/soap-ui-training-in-chennai/",
         "description": "Master SoapUI for testing SOAP and REST web services.",
         "duration": "40+ Hrs",
         "mentor": "1:1 Sessions",
@@ -371,7 +371,7 @@
       {
         "id": 24,
         "name": "HTML",
-        "url": "/coursedetails/HTML",
+        "url": "/courses/full-stack-development/html-developer-training-in-chennai/",
         "description": "Learn HTML5 for structuring and presenting content on the World Wide Web.",
         "duration": "30+ Hrs",
         "mentor": "1:1-Many Sessions",
@@ -403,7 +403,7 @@
       {
         "id": 26,
         "name": "Salesforce",
-        "url": "/coursedetails/Salesforce",
+        "url": "/courses/crm-enterprise-solutions/salesforce-training-in-chennai/",
         "description": "Become a Salesforce administrator and developer with comprehensive training.",
         "duration": "90+ Hrs",
         "mentor": "1:1 & Job Support",
@@ -515,7 +515,7 @@
       {
         "id": 33,
         "name": "Angular",
-        "url": "/coursedetails/Angular",
+        "url": "/courses/full-stack-development/angular-developer-training-in-chennai/",
         "description": "Master Angular framework for building dynamic single-page applications.",
         "duration": "75+ Hrs",
         "mentor": "1:1-Many & Job Support",
@@ -531,7 +531,7 @@
       {
         "id": 34,
         "name": "WordPress",
-        "url": "/coursedetails/WordPress",
+        "url": "/courses/full-stack-development/wordpress-training-in-chennai/",
         "description": "Learn WordPress for building professional websites and blogs.",
         "duration": "50+ Hrs",
         "mentor": "1:1-Many Sessions",
@@ -627,7 +627,7 @@
       {
         "id": 40,
         "name": "MySQL",
-        "url": "/coursedetails/MySQL",
+        "url": "/courses/database-management-system/msql-training-in-chennai/",
         "description": "Master MySQL for database management and administration.",
         "duration": "60+ Hrs",
         "mentor": "1:1-Many Sessions",

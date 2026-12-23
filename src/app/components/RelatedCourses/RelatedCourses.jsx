@@ -19,7 +19,7 @@ const RelatedCoursesSlider = ({ currentCourseName = "", currentCategory = "" }) 
               name: sub.course_name,
               category: cat.category_name,
               categoryPath: cat.path,
-              route: `/courses/${cat.path}/${sub.path}`,
+              route: `/courses/${cat.path}/${sub.path}/`,
               description: sub.description || "",
             });
           });
@@ -166,7 +166,7 @@ const RelatedCoursesSlider = ({ currentCourseName = "", currentCategory = "" }) 
 
         <div className="text-center mt-10 sm:mt-12">
           <a
-            href="/courses"
+            href="/courses/"
             className="inline-block bg-blue-600 text-white font-semibold py-3 px-8 rounded-lg hover:bg-blue-700 transition-all duration-300 shadow-md hover:shadow-lg"
           >
             Browse All Courses

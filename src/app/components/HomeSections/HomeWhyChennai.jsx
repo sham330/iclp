@@ -50,7 +50,7 @@ export default function HomeWhyChennai() {
             </p>
           </div>
           <Link
-            href="/courses"
+            href="/courses/"
             className="group mt-8 inline-flex min-h-12 items-center gap-3 rounded-md bg-[#01377d] px-5 py-3 text-sm font-bold text-white shadow-lg shadow-[#01377d]/20 transition-colors duration-200 hover:bg-[#00a878] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#00a878] focus-visible:ring-offset-4 motion-reduce:transition-none"
           >
             Explore Chennai IT Courses

@@ -120,7 +120,7 @@ const ModalBooking = ({ onClose }) => {
           setIsSubmitting(false);
           setSubmitSuccess(false);
           onClose();
-          window.location.href = "/thank-you";
+          window.location.href = "/thank-you/";
         }, 500);
       } else {
         const data = await res.json();

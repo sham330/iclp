@@ -800,7 +800,7 @@ const CourseDetails = ({ course, additionalContent }) => {
       <div className="relative flex justify-center lg:justify-end">
         <div className="rounded-3xl overflow-hidden shadow-xl bg-white p-3">
           <img
-            src="/section.jfif"
+            src="/section.jpg"
             alt="Expert Mentor"
             className="w-full  max-w-md object-cover"
           />

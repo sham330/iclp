@@ -52,7 +52,7 @@ const CategoryCourses = ({ params }) => {
             >
               <div className="course-image-container">
                 <Image
-                  src={course.image || "/placeholder.png"} // fallback image if missing
+                  src={course.image || "/Logo.png"} // fallback image if missing
                   alt={course.course_name}
                   className="course-image"
                   width={300} // adjust as needed

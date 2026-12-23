@@ -3,7 +3,7 @@ import { NextResponse } from 'next/server';
 const redirects = {
   '/courses/collibra-online-training-course': '/courses/data-integration/collibra-training-in-chennai',
   '/course/workday-financial-training': '/courses/digital-marketing-business-tools/workday-finance-training-in-chennai',
-  '/courses/data-science-artificial-intelligence/artificialintelligence-training-in-chennai': '/courses/data-science-artificial-intelligence/artificialintelligence-course-online-training-in-chennai',
+  '/courses/data-science-artificial-intelligence/artificialintelligence-training-in-chennai': '/courses/data-science-artificial-intelligence/artificial-intelligence-course-online-training-in-chennai',
   '/courses/full-stack-development/python-full-stackdeveloper-training-in-chennai': '/courses/full-stack-development/python-full-stackdeveloper-online-training-in-chennai',
   '/courses/digital-marketing-business-tools/workdayfinancial-training-in-chennai': '/courses/cloud-computing-devops/workday-finance-training-in-chennai',
   '/course/machine-learning-using-python': '/courses/data-science-artificial-intelligence/machine-learning-using-python-training-in-chennai',
@@ -397,6 +397,8 @@ const redirects = {
   '/course/workday-finance-training-in-chennai': '/courses/cloud-computing-devops/workday-finance-training-in-chennai',
   '/course/sap-fico-training': '/courses/sap-courses/sap-fico-training-in-chennai',
   '/course': '/courses',
+  // Misspelled slug used in old links; the real page is artificial-intelligence-...
+  '/courses/data-science-artificial-intelligence/artificialintelligence-course-online-training-in-chennai': '/courses/data-science-artificial-intelligence/artificial-intelligence-course-online-training-in-chennai',
 };
 
 export function proxy(request) {

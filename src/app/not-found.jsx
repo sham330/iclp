@@ -5,14 +5,14 @@ import { useRouter, usePathname, useSearchParams } from "next/navigation";
 import { FaHome, FaArrowRight, FaBookOpen, FaFire } from "react-icons/fa";
 
 const POPULAR = [
-  { name: "SAP FICO", route: "/courses/sap-courses/sap-fico-training-in-chennai" },
-  { name: "SAP MM", route: "/courses/sap-courses/sap-mm-training-in-chennai" },
-  { name: "SAP SD", route: "/courses/sap-courses/sap-sd-training-in-chennai" },
-  { name: "SAP ABAP", route: "/courses/sap-courses/sap-abap-training-in-chennai" },
-  { name: "Oracle Financials", route: "/courses/oracle/oracle-financials-training-in-chennai" },
-  { name: "Full Stack Java", route: "/courses/full-stack-development/full-stack-java-training-in-chennai" },
-  { name: "Python", route: "/courses/programming/python-training-in-chennai" },
-  { name: "Data Science", route: "/courses/data-science-artificial-intelligence/data-science-training-in-chennai" },
+  { name: "SAP FICO", route: "/courses/sap-courses/sap-fico-training-in-chennai/" },
+  { name: "SAP MM", route: "/courses/sap-courses/sap-mm-training-in-chennai/" },
+  { name: "SAP SD", route: "/courses/sap-courses/sap-sd-training-in-chennai/" },
+  { name: "SAP ABAP", route: "/courses/sap-courses/sap-abap-training-in-chennai/" },
+  { name: "Oracle Financials", route: "/courses/oracle/oracle-financials-training-in-chennai/" },
+  { name: "Full Stack Java", route: "/courses/full-stack-development/full-stack-java-training-in-chennai/" },
+  { name: "Python", route: "/courses/programming/python-training-in-chennai/" },
+  { name: "Data Science", route: "/courses/data-science-artificial-intelligence/data-science-training-in-chennai/" },
 ];
 
 const STOP_WORDS = new Set(["training", "in", "course", "online", "certification", "the", "and", "for", "with", "a", "an"]);
@@ -47,7 +47,7 @@ function NotFoundContent() {
         const all = [];
         data.categories.forEach((cat) =>
           cat.sub_categories.forEach((sub) => {
-            const route = `/courses/${cat.path}/${sub.path}`;
+            const route = `/courses/${cat.path}/${sub.path}/`;
             const nameScore = similarity(queryTokens, sub.course_name || "");
             const pathScore = similarity(queryTokens, sub.path || "");
             const catScore = similarity(queryTokens, cat.category_name || "") * 0.6;
@@ -133,7 +133,7 @@ function NotFoundContent() {
             <FaHome /> Go Home
           </button>
           <button
-            onClick={() => router.push("/courses")}
+            onClick={() => router.push("/courses/")}
             className="flex items-center justify-center gap-2 border-2 border-[#01377d] text-[#01377d] hover:bg-[#01377d] hover:text-white px-8 py-3 rounded-xl font-semibold transition-all"
           >
             Browse All Courses

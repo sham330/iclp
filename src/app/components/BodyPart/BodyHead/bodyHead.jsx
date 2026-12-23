@@ -20,7 +20,7 @@ const TechHero = () => {
       {/* BACKGROUND IMAGE */}
       <div
         className="absolute inset-0 bg-cover bg-center"
-        style={{ backgroundImage: "url('/hero.jfif')" }}
+        style={{ backgroundImage: "url('/hero.jpg')" }}
       />
       
       {/* Gradient overlay keeps copy readable over the existing hero asset. */}
@@ -45,7 +45,7 @@ const TechHero = () => {
             {/* BUTTONS */}
             <div className="flex flex-col justify-center gap-3 sm:flex-row sm:gap-4 lg:justify-start">
               <Link
-                href="/courses"
+                href="/courses/"
                 className="group inline-flex min-h-12 items-center justify-center gap-3 rounded-lg bg-cyan-400 px-6 py-3 text-sm font-bold text-[#06285b] shadow-lg shadow-cyan-950/25 transition-colors duration-200 hover:bg-cyan-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan-200 focus-visible:ring-offset-2 focus-visible:ring-offset-[#020c2b] sm:px-7 sm:text-base"
               >
                 Explore Courses
@@ -84,7 +84,7 @@ const TechHero = () => {
               <div className="absolute inset-0 bg-gradient-to-r from-cyan-500 via-blue-500 to-purple-500 rounded-2xl sm:rounded-3xl blur-xl opacity-75 group-hover:opacity-100 transition-opacity duration-300" />
               <div className="relative backdrop-blur-xl bg-white/10 border border-white/20 rounded-2xl sm:rounded-3xl overflow-hidden shadow-2xl p-1.5 sm:p-2">
                 <img
-                  src="/hero-new.jfif"
+                  src="/hero-new.jpg"
                   alt="ICLP Technologies Team"
                   className="w-full h-auto object-cover rounded-xl sm:rounded-2xl"
                 />

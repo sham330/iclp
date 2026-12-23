@@ -25,8 +25,8 @@ const AppBar = () => {
   const socialLinks = {
     instagram:
       "https://www.instagram.com/iclp_technologies?igsh=MWx5ZGZqbnJoOGUwcA%3D%3D&utm_source=qr",
-    linkedin: "http://linkedin.com/in/iclp-technologies-b40044354",
-    youTybe: "https://youtube.com/@iclp_technologies?si=zLBwqpP0k5LAdgNg",
+    linkedin: "https://www.linkedin.com/in/iclp-technologies-b40044354",
+    youTybe: "https://www.youtube.com/@iclp_technologies",
   };
 
   const phoneNumber = "86810 26181";
@@ -50,21 +50,7 @@ const AppBar = () => {
       })
       .catch(() => {});
 
-    fetch("/data/courses.json")
-      .then((r) => r.json())
-      .then((data) => {
-        const built = [];
-        const catMap = {};
-        for (const cat of data.categories ?? []) {
-          if (!cat.path) continue;
-          for (const sub of cat.sub_categories ?? []) {
-            if (sub.path) catMap[sub.path] = cat.path;
-            if (sub.course_name && sub.path)
-              built.push({ name: sub.course_name, path: sub.path, categoryPath: cat.path });
-          }
-        }
-        // merge with static list so nothing is lost
-        const staticCourses = [
+    const staticCourses = [
       { name: "Java", path: "java-training-in-chennai" },
       { name: "C Sharp", path: "c-sharp-training-in-chennai" },
       { name: "Control-M", path: "control-m-training-in-chennai" },
@@ -187,7 +173,6 @@ const AppBar = () => {
       { name: "Data Science with Python", path: "data-science-training-in-chennai" },
       { name: "ML using R", path: "machine-learning-using-r-training-in-chennai" },
       { name: "AI & ML", path: "ai-ml-training-in-chennai" },
-      { name: "Data Science", path: "data-science-course-online" },
       { name: "Tally Accounting", path: "tally-accounting-training-in-chennai" },
       { name: "Tally GST Training", path: "tally-gst-training-in-chennai" },
       { name: "Internet and Network Basics", path: "internet-and-network-basics-training-in-chennai" },
@@ -196,7 +181,7 @@ const AppBar = () => {
       { name: "Programming Basics", path: "programming-basics-training-in-chennai" },
       { name: "Basic Graphic Designing", path: "basic-graphic-designing-training-in-chennai" },
       { name: "Digital Literacy", path: "digital-literacy-training-in-chennai" },
-      { name: "AI", path: "artificialintelligence-course-online-training-in-chennai" },
+      { name: "AI", path: "artificial-intelligence-course-online-training-in-chennai" },
       { name: "ChatGPT", path: "chatgpt-online-course" },
       { name: "MSQL", path: "msql-training-in-chennai" },
       { name: "Soft Tech Skills", path: "soft-tech-skills-training-in-chennai", },
@@ -306,10 +291,27 @@ const AppBar = () => {
       { name: "R12.2 Oracle E-Business Tax", type: "oracle", path: "oracle-tax-reporting-training-in-chennai" },
       { name: "R12.x Oracle Order Management", type: "oracle", path: "oracle-order-management-training-in-chennai" }
     ];
-        // merge: prefer JSON-sourced entries, fall back to static for any not in JSON
+
+    fetch("/data/courses.json")
+      .then((r) => r.json())
+      .then((data) => {
+        const built = [];
+        const catMap = {};
+        for (const cat of data.categories ?? []) {
+          if (!cat.path) continue;
+          for (const sub of cat.sub_categories ?? []) {
+            if (sub.path) catMap[sub.path] = cat.path;
+            if (sub.course_name && sub.path)
+              built.push({ name: sub.course_name, path: sub.path, categoryPath: cat.path });
+          }
+        }
+        // merge with static list so nothing is lost.
+        // A static entry sharing a path with a JSON entry but having a different
+        // name is kept as an extra searchable alias (e.g. "Data Science with Python").
+        const sameName = (a, b) => a.trim().toLowerCase() === b.trim().toLowerCase();
         const merged = [...built];
         for (const sc of staticCourses) {
-          if (sc.path && !merged.find((c) => c.path === sc.path)) {
+          if (sc.path && !merged.find((c) => c.path === sc.path && sameName(c.name, sc.name))) {
             merged.push({ ...sc, categoryPath: catMap[sc.path] || navbarCatMap[sc.path] || null });
           }
         }
@@ -332,7 +334,7 @@ const AppBar = () => {
   };
 
   const handleAboutClick = () => {
-    router.push("/freelance-trainee");
+    router.push("/freelance-trainee/");
   };
 
   const handleCall = () => {
@@ -384,7 +386,7 @@ const AppBar = () => {
       alert("Course page not found. Please try another search term.");
       return;
     }
-    const url = `/courses/${categoryPath}/${slug}`;
+    const url = `/courses/${categoryPath}/${slug}/`;
     setSearchTerm("");
     setShowSuggestions(false);
     setActiveSuggestion(-1);

@@ -22,12 +22,12 @@
     },
     {
       "source": "/courses/data-science-artificial-intelligence/artificialintelligence-training-in-chennai",
-      "destination": "/courses/data-science-artificial-intelligence/artificialintelligence-course-online-training-in-chennai/",
+      "destination": "/courses/data-science-artificial-intelligence/artificial-intelligence-course-online-training-in-chennai/",
       "statusCode": 301
     },
     {
       "source": "/courses/data-science-artificial-intelligence/artificialintelligence-training-in-chennai/",
-      "destination": "/courses/data-science-artificial-intelligence/artificialintelligence-course-online-training-in-chennai/",
+      "destination": "/courses/data-science-artificial-intelligence/artificial-intelligence-course-online-training-in-chennai/",
       "statusCode": 301
     },
     {
@@ -4168,6 +4168,16 @@
     {
       "source": "/course/",
       "destination": "/courses/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/data-science-artificial-intelligence/artificialintelligence-course-online-training-in-chennai",
+      "destination": "/courses/data-science-artificial-intelligence/artificial-intelligence-course-online-training-in-chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/data-science-artificial-intelligence/artificialintelligence-course-online-training-in-chennai/",
+      "destination": "/courses/data-science-artificial-intelligence/artificial-intelligence-course-online-training-in-chennai/",
       "statusCode": 301
     }
   ]

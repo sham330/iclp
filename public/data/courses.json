@@ -21,10 +21,10 @@
 "logo": "https://iclptech.in/favicon.png",
 "sameAs": [
 "https://www.instagram.com/iclp_technologies",
-"https://facebook.com/iclp-technologies",
-"http://linkedin.com/company/iclp-technologies",
-"https://twitter.com/iclp_tech",
-"https://youtube.com/@iclp_technologies"
+"https://www.facebook.com/iclp-technologies",
+"https://www.linkedin.com/company/iclp-technologies",
+"https://x.com/iclp_tech",
+"https://www.youtube.com/@iclp_technologies"
 ],
 "areaServed": {
 "@type": "Place",
@@ -91,7 +91,7 @@
 },
 "offers": {
 "@type": "Offer",
-"url": "https://iclptech.in/course/informatica-data-governance-training-in-chennai",
+"url": "https://iclptech.in/courses/data-catalogue/informatica-data-governance-training-in-chennai/",
 "availability": "https://schema.org/InStock"
 },
 "aggregateRating": {
@@ -376,7 +376,7 @@
 ],
 "duration": "40 hours",
 "skill_level": "Intermediate to Advanced",
-"image": "/CourseDetails/informatica-data-governance.png",
+"image": "/Logo.png",
 "placement_assurance": true,
 "projects": [
 "Enterprise Business Glossary Implementation",
@@ -402,10 +402,10 @@
         "logo": "https://iclptech.in/favicon.png",
         "sameAs": [
           "https://www.instagram.com/iclp_technologies",
-          "https://facebook.com/iclp-technologies",
-          "http://linkedin.com/company/iclp-technologies",
-          "https://twitter.com/iclp_tech",
-          "https://youtube.com/@iclp_technologies"
+          "https://www.facebook.com/iclp-technologies",
+          "https://www.linkedin.com/company/iclp-technologies",
+          "https://x.com/iclp_tech",
+          "https://www.youtube.com/@iclp_technologies"
         ],
         "areaServed": {
           "@type": "Place",
@@ -477,7 +477,7 @@
         },
         "offers": {
           "@type": "Offer",
-          "url": "https://iclptech.in/course/atlan-online-training-in-chennai/",
+          "url": "https://iclptech.in/courses/data-catalogue/atlan-online-training-in-chennai/",
           "price": "Contact for fees",
           "priceCurrency": "INR",
           "availability": "https://schema.org/InStock"
@@ -845,7 +845,7 @@
   },
   "duration": "Comprehensive 14-Module Training Program",
   "skill_level": "Beginner to Advanced (No Advanced Coding Knowledge Required)",
-  "image": "/CourseDetails/atlan-online-training-in-chennai.png",
+  "image": "/Logo.png",
   "placement_assurance": true,
   "projects": [
     "Enterprise Data Catalog Implementation"
@@ -888,10 +888,10 @@
         "logo": "https://iclptech.in/favicon.png",
         "sameAs": [
           "https://www.instagram.com/iclp_technologies",
-          "https://facebook.com/iclp-technologies",
-          "http://linkedin.com/company/iclp-technologies",
-          "https://twitter.com/iclp_tech",
-          "https://youtube.com/@iclp_technologies"
+          "https://www.facebook.com/iclp-technologies",
+          "https://www.linkedin.com/company/iclp-technologies",
+          "https://x.com/iclp_tech",
+          "https://www.youtube.com/@iclp_technologies"
         ],
         "areaServed": {
           "@type": "Place",
@@ -963,7 +963,7 @@
         },
         "offers": {
           "@type": "Offer",
-          "url": "https://iclptech.in/course/oracle-fusion-cx-online-training-in-chennai/",
+          "url": "https://iclptech.in/courses/oracle/oracle-fusion-cx-online-training-in-chennai/",
           "price": "Contact for fees",
           "priceCurrency": "INR",
           "availability": "https://schema.org/InStock"
@@ -1250,7 +1250,7 @@
   },
   "duration": "30–45 Hours",
   "skill_level": "Beginner to Advanced (No Advanced Coding Knowledge Required)",
-  "image": "/CourseDetails/oracle-fusion-cx-online-training-in-chennai.png",
+  "image": "/Logo.png",
   "placement_assurance": true,
   "projects": [
     "Sales Lead-to-Opportunity Implementation",
@@ -1341,10 +1341,10 @@
         "logo": "https://iclptech.in/assets/logo/logo2.png",
         "sameAs": [
           "https://www.instagram.com/iclp_technologies",
-          "https://facebook.com/iclp-technologies",
-          "http://linkedin.com/company/iclp-technologies",
-          "https://twitter.com/iclp_tech",
-          "https://youtube.com/@iclp_technologies"
+          "https://www.facebook.com/iclp-technologies",
+          "https://www.linkedin.com/company/iclp-technologies",
+          "https://x.com/iclp_tech",
+          "https://www.youtube.com/@iclp_technologies"
         ],
         "areaServed": {
           "@type": "Place",
@@ -1628,7 +1628,7 @@
   ],
   "duration": "Flexible Batches",
   "skill_level": "Beginner to Advanced (No Coding Required)",
-  "image": "/CourseDetails/oracle-scm-training-in-chennai.png",
+  "image": "/Logo.png",
   "placement_assurance": true,
   "projects": [
     "Oracle Procurement Cloud Scenario",
@@ -2063,10 +2063,10 @@
         "logo": "https://iclptech.in/assets/logo/logo2.png",
         "sameAs": [
           "https://www.instagram.com/iclp_technologies",
-          "https://facebook.com/iclp-technologies",
-          "http://linkedin.com/company/iclp-technologies",
-          "https://twitter.com/iclp_tech",
-          "https://youtube.com/@iclp_technologies"
+          "https://www.facebook.com/iclp-technologies",
+          "https://www.linkedin.com/company/iclp-technologies",
+          "https://x.com/iclp_tech",
+          "https://www.youtube.com/@iclp_technologies"
         ],
         "areaServed": {
           "@type": "Place",
@@ -2356,7 +2356,7 @@
   ],
   "duration": "Flexible Batches",
   "skill_level": "Beginner to Advanced (No Coding Required)",
-  "image": "/CourseDetails/oracle-hcm-training-in-chennai.png",
+  "image": "/Logo.png",
   "placement_assurance": true,
   "projects": [
     "Core HR and Workforce Structure Configuration",
@@ -2799,7 +2799,7 @@
           "course_name": "Oracle Fusion Financials Training",
           "name": "Oracle Fusion Financials Training in Chennai",
           "path": "oracle-fusion-financials-training-in-chennai",
-          "image": "/oracle-fusion-courses.jpg",
+          "image": "/Logo.png",
           "meta_title": "Oracle Fusion Financials Training in Chennai | Oracle Fusion Certification Course in Chennai",
           "meta_description": "Master Oracle Fusion Financials with comprehensive online training. Learn GL, AP, AR, Assets, Tax, SLA, and more with real-time implementation guidance.",
           "description": "In-depth training on Oracle Fusion Financials covering General Ledger, Payables, Receivables, Assets, Tax, SLA, Payments, and enterprise structures with practical configuration scenarios.",
@@ -3950,10 +3950,10 @@
         "logo": "https://iclptech.in/assets/logo/logo2.png",
         "sameAs": [
           "https://www.instagram.com/iclp_technologies",
-          "https://facebook.com/iclp-technologies",
-          "http://linkedin.com/company/iclp-technologies",
-          "https://twitter.com/iclp_tech",
-          "https://youtube.com/@iclp_technologies"
+          "https://www.facebook.com/iclp-technologies",
+          "https://www.linkedin.com/company/iclp-technologies",
+          "https://x.com/iclp_tech",
+          "https://www.youtube.com/@iclp_technologies"
         ],
         "areaServed": {
           "@type": "Place",
@@ -4505,10 +4505,10 @@
         "logo": "https://iclptech.in/favicon.png",
         "sameAs": [
           "https://www.instagram.com/iclp_technologies",
-          "https://facebook.com/iclp-technologies",
-          "http://linkedin.com/company/iclp-technologies",
-          "https://twitter.com/iclp_tech",
-          "https://youtube.com/@iclp_technologies"
+          "https://www.facebook.com/iclp-technologies",
+          "https://www.linkedin.com/company/iclp-technologies",
+          "https://x.com/iclp_tech",
+          "https://www.youtube.com/@iclp_technologies"
         ],
         "areaServed": {
           "@type": "Place",
@@ -4576,7 +4576,7 @@
         },
         "offers": {
           "@type": "Offer",
-          "url": "https://iclptech.in/courses/sap/sap-fico-training-in-chennai",
+          "url": "https://iclptech.in/courses/sap/sap-fico-training-in-chennai/",
           "availability": "https://schema.org/InStock"
         },
         "aggregateRating": {
@@ -4908,7 +4908,7 @@
     "type": "chennai",
     "category": "sap-courses",
     "course_name": "SAP SuccessFactors",
-    "image": "/sap-successfactors.jfif",
+    "image": "/Logo.png",
     "path": "sap-successfactors-training-in-chennai",
     "name": "SAP SuccessFactors Training in Chennai",
     "canonical_url": "https://iclptech.in/courses/sap/sap-successfactors-training-in-chennai",
@@ -5115,10 +5115,10 @@
         "logo": "https://iclptech.in/favicon.png",
         "sameAs": [
           "https://www.instagram.com/iclp_technologies",
-          "https://facebook.com/iclp-technologies",
-          "http://linkedin.com/company/iclp-technologies",
-          "https://twitter.com/iclp_tech",
-          "https://youtube.com/@iclp_technologies"
+          "https://www.facebook.com/iclp-technologies",
+          "https://www.linkedin.com/company/iclp-technologies",
+          "https://x.com/iclp_tech",
+          "https://www.youtube.com/@iclp_technologies"
         ],
         "areaServed": {
           "@type": "Place",
@@ -5174,7 +5174,7 @@
         },
         "offers": {
           "@type": "Offer",
-          "url": "https://iclptech.in/course/sap-hcm-training-in-chennai",
+          "url": "https://iclptech.in/courses/sap-courses/sap-hcm-training-in-chennai/",
           "availability": "https://schema.org/InStock"
         }
       },
@@ -5463,10 +5463,10 @@
         "logo": "https://iclptech.in/favicon.png",
         "sameAs": [
           "https://www.instagram.com/iclp_technologies",
-          "https://facebook.com/iclp-technologies",
-          "http://linkedin.com/company/iclp-technologies",
-          "https://twitter.com/iclp_tech",
-          "https://youtube.com/@iclp_technologies"
+          "https://www.facebook.com/iclp-technologies",
+          "https://www.linkedin.com/company/iclp-technologies",
+          "https://x.com/iclp_tech",
+          "https://www.youtube.com/@iclp_technologies"
         ],
         "areaServed": {
           "@type": "Place",
@@ -5806,7 +5806,7 @@
   },
   "duration": "Contact for Duration",
   "skill_level": "Beginner to Advanced (No Coding Knowledge Required)",
-  "image": "/CourseDetails/sap-security-grc-online-training-in-chennai.png",
+  "image": "/Logo.png",
   "placement_assurance": true,
   "projects": [
     "RAR Risks and Rules Workshop and Rule Building Exercise",
@@ -5842,10 +5842,10 @@
         "logo": "https://iclptech.in/favicon.png",
         "sameAs": [
           "https://www.instagram.com/iclp_technologies",
-          "https://facebook.com/iclp-technologies",
-          "http://linkedin.com/company/iclp-technologies",
-          "https://twitter.com/iclp_tech",
-          "https://youtube.com/@iclp_technologies"
+          "https://www.facebook.com/iclp-technologies",
+          "https://www.linkedin.com/company/iclp-technologies",
+          "https://x.com/iclp_tech",
+          "https://www.youtube.com/@iclp_technologies"
         ],
         "areaServed": {
           "@type": "Place",
@@ -5913,7 +5913,7 @@
         },
         "offers": {
           "@type": "Offer",
-          "url": "https://iclptech.in/course/medical-coding-training-in-chennai",
+          "url": "https://iclptech.in/courses/sap-courses/medical-coding-training-in-chennai/",
           "availability": "https://schema.org/InStock"
         },
         "aggregateRating": {
@@ -6158,7 +6158,7 @@
           "course_name": "SAP EWM",
                     "name": "SAP EWM Training in Chennai",
 
-                      "image": "/sap-ewm.jfif",
+                      "image": "/sap-ewm.jpg",
           "path": "sap-ewm-training-in-chennai",
           "canonical_url": "https://iclptech.in/courses/sap/sap-ewm-training-in-chennai",
           "meta_title": "SAP EWM Training in Chennai | SAP Extended Warehouse Management Certification in Chennai",
@@ -7112,162 +7112,216 @@
     "Project 5 – SAP SCM Integration: how SCM interacts with procurement, sales, production, inventory, warehouse, and logistics"
   ]
 },
-         {
+       {
   "course_name": "SAP MM",
-    "name": "SAP MM Training in Chennai",
+  "name": "SAP MM Training in Chennai",
   "path": "sap-mm-training-in-chennai",
-    "image": "/sap-mm.jfif",
+  "image": "/sap-mm.jpg",
   "canonical_url": "https://iclptech.in/courses/sap/sap-mm-training-in-chennai",
-  "meta_title": "SAP MM Training in Chennai",
-  "meta_description": "Build your SAP career with SAP MM Training in Chennai covering purchasing, procurement, inventory, material valuation and supply chain operations.",
-  "description": "Master SAP Materials Management (MM) module with hands-on training from industry experts.",
+  "meta_title": "SAP MM Training in Chennai | Course & Placement Assistance",
+  "meta_description": "Join SAP MM Training in Chennai at ICLP Technologies. Learn procurement, inventory management, material valuation and SAP S/4HANA with practical projects and placement assistance.",
+  "description": "Start your professional journey with SAP MM Training in Chennai at ICLP Technologies. Our industry-oriented SAP MM course is designed to help fresh graduates, working professionals, procurement executives, inventory specialists and aspiring SAP consultants understand how businesses manage purchasing, materials and inventory using SAP. Learn the essential concepts of SAP Materials Management (MM), including procurement processes, material master data, purchasing activities, inventory management, invoice verification and material valuation. Develop practical knowledge through system demonstrations, real-time business scenarios and hands-on assignments. Whether you are looking for SAP MM classes in Chennai or flexible SAP MM online training, our structured learning approach helps you develop the functional skills required to work with SAP-based enterprise systems.",
   "career_benefits": {
-    "heading": "Why SAP MM Training is Essential for Your Career",
-    "description": "<strong>SAP MM (Materials Management)</strong> is a critical module in SAP, managing all core procurement and inventory processes of an enterprise. Mastering this module is crucial for high-paying roles in supply chain, logistics, and IT consulting.",
+    "heading": "What Is SAP MM and Why Is It Important?",
+    "description": "<strong>SAP Materials Management (SAP MM)</strong> is an important functional module within the SAP ERP ecosystem. It helps organizations manage purchasing, material requirements, inventory movements and supplier-related activities through an integrated business platform. Companies involved in manufacturing, retail, distribution, pharmaceuticals, automotive and logistics depend on efficient material management to maintain smooth business operations. With SAP MM knowledge, professionals can understand how materials move through an organization, from identifying purchasing requirements to receiving goods and processing supplier invoices.",
     "points": [
-      "<strong>Global Demand:</strong> Expertise in SAP MM is universally required by manufacturing, retail, FMCG, and logistics enterprises.",
-      "<strong>Career Growth:</strong> Positions like MM Consultant, Procurement Specialist, and SAP Support Specialist offer exceptional stability and salary potential.",
-      "<strong>Skill Mastery:</strong> Our MM training goes beyond theory, focusing on configuration, integration, and real-time troubleshooting scenarios."
+      "Managing procurement and purchasing activities.",
+      "Maintaining material and supplier information.",
+      "Monitoring stock availability and inventory movements.",
+      "Understanding purchase orders and goods receipts.",
+      "Handling invoice verification processes.",
+      "Coordinating material management with finance and other SAP modules."
     ]
   },
   "curriculum_overview": {
     "heading": "Comprehensive <strong>SAP MM Course Curriculum</strong>",
-    "intro": "Our <strong>SAP MM course</strong> structure is divided into comprehensive components, ensuring you gain deep, functional expertise in both procurement processes and inventory management."
+    "intro": "Our <strong>SAP MM course syllabus</strong> is structured to introduce the fundamentals of Materials Management and gradually progress towards advanced procurement and inventory processes."
   },
   "track_overview_primary": {
     "heading": "Materials Management (<strong>MM</strong>) Core Modules Covered",
     "description": "We cover core aspects of procurement and inventory management, including:",
     "topics": [
-      "<strong>Organizational Structure:</strong> Company Codes, Plants, Storage Locations, and Purchasing Organizations",
-      "<strong>Master Data:</strong> Material Master, Vendor Master, and Purchasing Info Records",
-      "<strong>Procurement Process:</strong> Purchase Requisition, RFQ, Purchase Orders, and Outline Agreements",
-      "<strong>Inventory Management:</strong> Goods Receipt, Goods Issue, Stock Transfers, and Physical Inventory"
+      "<strong>Organizational Structure:</strong> Company Code, Plant, Storage Location, Purchasing Organization and Purchasing Group",
+      "<strong>Master Data:</strong> Material Master, Vendor and Business Partner Master Data, Purchasing Info Records, Source Lists and Quota Arrangements",
+      "<strong>Procurement Process:</strong> Purchase Requisition, RFQ, Vendor Quotation, Purchase Orders, Contracts and Scheduling Agreements",
+      "<strong>Inventory Management:</strong> Goods Receipt, Goods Issue, Stock Transfers, Transfer Postings, Physical Inventory and Movement Types"
     ]
   },
   "track_overview_secondary": {
     "heading": "Advanced <strong>MM</strong> Modules Covered",
     "description": "This section focuses on advanced procurement scenarios and integration:",
     "topics": [
-      "<strong>Special Procurement:</strong> Subcontracting, Consignment, and Stock Transport Orders",
+      "<strong>Special Procurement:</strong> Subcontracting, Consignment and Stock Transport Orders",
       "<strong>Invoice Verification</strong> and <strong>Material Valuation</strong>",
-      "<strong>Release Strategies</strong> and <strong>Pricing Procedures</strong>",
-      "<strong>Integration:</strong> Understanding the seamless integration between MM, FI, CO, SD, and PP modules."
+      "<strong>Release Strategies</strong> and <strong>Purchasing Pricing Conditions</strong>",
+      "<strong>Integration:</strong> Understanding the integration between MM and the FI, CO, SD and PP modules."
     ]
   },
   "certification_info": {
-    "heading": "Earn Your Professional <strong>SAP MM Certificate</strong>",
-    "intro": "Achieving your <strong>SAP MM certificate</strong> validates your expertise and significantly enhances your profile. Our <strong>SAP MM training</strong> is structured to align perfectly with the official SAP certification syllabus.",
+    "heading": "<strong>SAP MM Certification</strong> and Career Preparation",
+    "intro": "Professional learning and certification preparation can help demonstrate your understanding of SAP Materials Management. At ICLP Technologies, our <strong>SAP MM course</strong> includes structured learning, practical exercises and interview preparation to strengthen your understanding of the module.",
     "highlights": [
-      "<strong>Certification Preparation:</strong> Dedicated modules and mock tests to prepare you for the certification exam.",
-      "<strong>Project-Based Learning:</strong> Complete real-time implementation projects to demonstrate your practical mastery.",
-      "<strong>Globally Recognized:</strong> Your MM certificate from ICLP Tech is a testament to high-quality, professional training."
+      "<strong>ICLP Course Completion Certificate:</strong> Learners can receive an ICLP course completion certificate after fulfilling the applicable course requirements.",
+      "<strong>Official SAP Certification:</strong> For learners interested in an official SAP certification, additional preparation based on the relevant SAP certification examination requirements may be necessary.",
+      "<strong>Please Note:</strong> ICLP's course completion certificate is separate from an official SAP-issued certification."
     ]
   },
   "why_institute": {
-    "heading": "Why <strong>ICLP Tech</strong> is the Top Choice for <strong>SAP MM</strong> in India",
-    "intro": "We are recognized as the premier <strong>SAP MM training</strong> provider, dedicated to turning students into industry-ready professionals right here in India.",
+    "heading": "Why Choose <strong>ICLP Technologies</strong> for <strong>SAP MM Training in Chennai</strong>?",
+    "intro": "Choosing the right SAP MM training institute is an important step towards developing your functional consulting skills. At ICLP Technologies, our learning approach combines SAP concepts, practical exercises and industry-oriented guidance.",
     "instructor_expertise": {
-      "heading": "Instructor <strong>Expertise</strong> and Industry Experience",
-      "description": "Our success is built on the expertise of our faculty. All instructors are <strong>15+ year veteran SAP MM Consultants</strong> who have worked on large-scale, international implementation projects. You learn configuration and best practices directly from those who have successfully delivered them."
+      "heading": "Experienced <strong>SAP Trainers</strong>",
+      "description": "Learn from experienced SAP professionals with practical exposure to enterprise implementation and business processes. Get guidance on configuration concepts, functional requirements and real-world challenges."
     },
     "training_modes": {
       "heading": "Flexible <strong>SAP MM Training</strong> Options (Online & Classroom)",
-      "description": "We cater to your busy schedule:",
+      "description": "Choose a learning schedule that fits your professional or academic commitments:",
       "options": [
-        "<strong>Classroom Training:</strong> Immersive, face-to-face learning at our state-of-the-art center in India",
-        "<strong>SAP MM Course Online:</strong> Live, interactive sessions with access to cloud-based SAP servers, allowing you to learn from anywhere."
+        "<strong>SAP MM Classroom Training:</strong> Attend instructor-led SAP MM classes with structured sessions, practical demonstrations and direct interaction with trainers.",
+        "<strong>SAP MM Online Training:</strong> Learn SAP Materials Management from your preferred location through interactive online sessions, practical activities and guidance from experienced trainers."
       ]
     },
     "placement_support": {
-      "heading": "<strong>100% Placement Support</strong>",
-      "description": "We provide dedicated placement assistance, including resume enhancement, mock interviews, and job opportunities from 3000+ hiring partners across India."
+      "heading": "<strong>Career and Interview Assistance</strong>",
+      "description": "Develop your professional profile with guidance on resume preparation, SAP MM interview questions and career opportunities. Our placement assistance helps eligible learners prepare for relevant industry openings."
     }
   },
   "what_youll_learn": [
-    "SAP MM configuration and implementation",
-    "Procurement process from purchase requisition to payment",
-    "Inventory management techniques",
-    "Material Master and Vendor Master data",
-    "Invoice verification and material valuation",
-    "Integration with FI, SD, and PP modules",
-    "Reporting and analytics in MM",
-    "Real-time project scenarios"
+    "SAP Materials Management fundamentals",
+    "Procurement and purchasing workflows",
+    "Material and vendor master data management",
+    "Purchase requisition and purchase order processing",
+    "Inventory and stock management",
+    "Goods receipt and goods issue",
+    "Invoice verification",
+    "Material valuation and account determination",
+    "SAP MM integration with other modules",
+    "Functional documentation and business scenarios"
   ],
   "syllabus": [
     {
-      "module": "Introduction to SAP MM",
+      "module": "Introduction to SAP Materials Management",
       "subtopics": [
-        "Overview of SAP ERP",
-        "SAP MM Architecture",
-        "Organizational Structure in MM",
-        "Plants, Storage Locations, Purchasing Organizations",
-        "Material Types and Material Master Data",
-        "Vendor Master Data"
+        "Introduction to SAP ERP and SAP S/4HANA",
+        "Understanding the SAP MM module",
+        "Role of Materials Management in business operations",
+        "Overview of procurement and inventory workflows",
+        "Understanding the SAP MM organizational structure"
       ]
     },
     {
-      "module": "Procurement Process",
+      "module": "Organizational Structure in SAP MM",
+      "subtopics": [
+        "Company Code",
+        "Plant Configuration",
+        "Storage Location",
+        "Purchasing Organization",
+        "Purchasing Group",
+        "Assignment of organizational units",
+        "Integration of organizational structures"
+      ]
+    },
+    {
+      "module": "SAP MM Master Data",
+      "subtopics": [
+        "Material Master Data",
+        "Vendor and Business Partner Master Data",
+        "Purchasing Information Records",
+        "Source Lists",
+        "Quota Arrangements",
+        "Material types and material groups",
+        "Maintaining purchasing-related master records"
+      ]
+    },
+    {
+      "module": "Procurement Process in SAP MM",
       "subtopics": [
         "Purchase Requisition",
-        "Request for Quotation",
+        "Request for Quotation (RFQ)",
+        "Vendor Quotation",
+        "Purchase Order Creation",
         "Purchase Order Processing",
-        "Outline Agreements (Contracts & Scheduling Agreements)",
+        "Contract and Scheduling Agreements",
         "Source Determination",
-        "Release Strategy Configuration",
-        "Pricing Procedures and Schema"
+        "Complete Procure-to-Pay Process"
       ]
     },
     {
       "module": "Inventory Management",
       "subtopics": [
-        "Goods Receipt Processing",
-        "Goods Issue Processing",
-        "Stock Transfers and Transfer Posting",
+        "Goods Receipt",
+        "Goods Issue",
+        "Stock Transfers",
+        "Transfer Postings",
         "Physical Inventory",
-        "Reservations",
-        "Special Stocks (Consignment, Subcontracting)",
-        "Stock Transport Orders"
+        "Stock Overview",
+        "Movement Types",
+        "Inventory Management Reports"
       ]
     },
     {
       "module": "Invoice Verification",
       "subtopics": [
+        "Introduction to Logistics Invoice Verification",
         "Invoice Processing",
-        "Credit Memo Processing",
-        "Evaluated Receipt Settlement (ERS)",
-        "Parking and Blocking Invoices",
-        "Integration with FI",
-        "Account Determination and Material Valuation"
+        "Purchase Order-Based Invoice Verification",
+        "Goods Receipt-Based Invoice Verification",
+        "Invoice Block and Release",
+        "Understanding Invoice Differences"
       ]
     },
     {
-      "module": "Material Valuation & Account Determination",
+      "module": "Material Valuation and Account Determination",
       "subtopics": [
-        "Valuation Methods (Standard, Moving Average)",
-        "Price Control and Price Determination",
-        "Account Assignment Categories",
+        "Material Valuation Concepts",
+        "Valuation Classes",
+        "Price Control",
+        "Standard Price and Moving Average Price",
         "Automatic Account Determination",
-        "Integration with FICO for financial postings"
+        "Integration with Financial Accounting"
       ]
     },
     {
-      "module": "Reporting and Analytics",
+      "module": "Advanced SAP MM Concepts",
       "subtopics": [
-        "Standard Reports in MM",
-        "Inventory Reports",
-        "Purchase Information System",
-        "Logistics Information System",
-        "Custom Reports",
-        "Real-time reporting scenarios"
+        "Subcontracting Procurement",
+        "Consignment Procurement",
+        "Stock Transport Orders",
+        "Release Strategies",
+        "Purchasing Pricing Conditions",
+        "Special Procurement Processes",
+        "SAP MM Configuration Concepts"
+      ]
+    },
+    {
+      "module": "SAP MM Integration",
+      "subtopics": [
+        "SAP MM and FI Integration",
+        "SAP MM and CO Integration",
+        "SAP MM and SD Integration",
+        "SAP MM and PP Integration",
+        "Understanding cross-functional business processes"
+      ]
+    },
+    {
+      "module": "Practical Projects and Interview Preparation",
+      "subtopics": [
+        "Practical procurement scenarios",
+        "Inventory management exercises",
+        "Purchase order processing activities",
+        "Material master creation exercises",
+        "Real-time business case studies",
+        "SAP MM interview preparation",
+        "Resume and career guidance"
       ]
     }
   ]
-      },
+},
         {
           "course_name": "SAP SD",
                     "name": "SAP SD Training in Chennai",
           "path": "sap-sd-training-in-chennai",
-            "image": "/sap-sd.jfif",
+            "image": "/sap-sd.jpg",
           "meta_title": "SAP SD Training in Chennai",
           "meta_description": "Explore SAP SD Training in Chennai to understand sales orders, pricing, delivery, shipping, billing and complete order-to-cash processes.",
           "description": "Comprehensive training on SAP Sales and Distribution module covering order-to-cash processes.",
@@ -7763,7 +7817,7 @@
               ]
             }
           ],
-          "image":"/sap-pp.jfif"
+          "image":"/sap-pp.jpg"
         },
         {
           "course_name": "SAP ABAP",
@@ -7781,10 +7835,10 @@
       "logo": "https://iclptech.in/favicon.png",
       "sameAs": [
         "https://www.instagram.com/iclp_technologies",
-        "https://facebook.com/iclp-technologies",
-        "http://linkedin.com/company/iclp-technologies",
-        "https://twitter.com/iclp_tech",
-        "https://youtube.com/@iclp_technologies"
+        "https://www.facebook.com/iclp-technologies",
+        "https://www.linkedin.com/company/iclp-technologies",
+        "https://x.com/iclp_tech",
+        "https://www.youtube.com/@iclp_technologies"
       ],
       "areaServed": {
         "@type": "Place",
@@ -7848,12 +7902,12 @@
         "inLanguage": "English",
         "location": {
           "@type": "VirtualLocation",
-          "url": "https://iclptech.in/sap-abap-training-in-chennai/"
+          "url": "https://iclptech.in/courses/sap-courses/sap-abap-training-in-chennai/"
         }
       },
       "offers": {
         "@type": "Offer",
-        "url": "https://iclptech.in/sap-abap-training-in-chennai/",
+        "url": "https://iclptech.in/courses/sap-courses/sap-abap-training-in-chennai/",
         "availability": "https://schema.org/InStock"
       },
       "aggregateRating": {
@@ -8227,7 +8281,7 @@
     "answer": "You can enroll by contacting the training team, booking a free consultation, or registering online before the next batch begins."
   }
 ],
-"image":"/sap-abap.jfif"
+"image":"/sap-abap.jpg"
         },
         {
   "course_name": "SAP FICA",
@@ -8247,10 +8301,10 @@
         "logo": "https://iclptech.in/assets/logo/logo2.png",
         "sameAs": [
           "https://www.instagram.com/iclp_technologies",
-          "https://facebook.com/iclp-technologies",
-          "http://linkedin.com/company/iclp-technologies",
-          "https://twitter.com/iclp_tech",
-          "https://youtube.com/@iclp_technologies"
+          "https://www.facebook.com/iclp-technologies",
+          "https://www.linkedin.com/company/iclp-technologies",
+          "https://x.com/iclp_tech",
+          "https://www.youtube.com/@iclp_technologies"
         ],
         "areaServed": {
           "@type": "Place",
@@ -8305,7 +8359,7 @@
         },
         "offers": {
           "@type": "Offer",
-          "url": "https://iclptech.in/courses/sap-fica-training-in-chennai/",
+          "url": "https://iclptech.in/courses/sap-courses/sap-fica-training-in-chennai/",
           "price": "Contact for fees",
           "priceCurrency": "INR",
           "availability": "https://schema.org/InStock"
@@ -8567,7 +8621,7 @@
   ],
   "duration": "Flexible Batches",
   "skill_level": "Beginner to Advanced",
-  "image": "/CourseDetails/sap-fica-online-training.png",
+  "image": "/Logo.png",
   "placement_assurance": true,
   "projects": [
     "FI-CA Contract Account Setup and Configuration Project",
@@ -8635,10 +8689,10 @@
         "logo": "https://iclptech.in/favicon.png",
         "sameAs": [
           "https://www.instagram.com/iclp_technologies",
-          "https://facebook.com/iclp-technologies",
-          "http://linkedin.com/company/iclp-technologies",
-          "https://twitter.com/iclp_tech",
-          "https://youtube.com/@iclp_technologies"
+          "https://www.facebook.com/iclp-technologies",
+          "https://www.linkedin.com/company/iclp-technologies",
+          "https://x.com/iclp_tech",
+          "https://www.youtube.com/@iclp_technologies"
         ],
         "areaServed": {
           "@type": "Place",
@@ -8700,12 +8754,12 @@
           "inLanguage": "English",
           "location": {
             "@type": "VirtualLocation",
-            "url": "https://iclptech.in/sap-integration-suite-cpi-training-in-chennai/"
+            "url": "https://iclptech.in/courses/sap-courses/sap-integration-suite-cpi-training-in-chennai/"
           }
         },
         "offers": {
           "@type": "Offer",
-          "url": "https://iclptech.in/sap-integration-suite-cpi-training-in-chennai/",
+          "url": "https://iclptech.in/courses/sap-courses/sap-integration-suite-cpi-training-in-chennai/",
           "availability": "https://schema.org/InStock"
         },
         "aggregateRating": {
@@ -9054,10 +9108,10 @@
         "logo": "https://iclptech.in/favicon.png",
         "sameAs": [
           "https://www.instagram.com/iclp_technologies",
-          "https://facebook.com/iclp-technologies",
-          "http://linkedin.com/company/iclp-technologies",
-          "https://twitter.com/iclp_tech",
-          "https://youtube.com/@iclp_technologies"
+          "https://www.facebook.com/iclp-technologies",
+          "https://www.linkedin.com/company/iclp-technologies",
+          "https://x.com/iclp_tech",
+          "https://www.youtube.com/@iclp_technologies"
         ],
         "areaServed": {
           "@type": "Place",
@@ -9408,7 +9462,7 @@
   },
   "duration": "Contact for Duration",
   "skill_level": "Beginner to Advanced",
-  "image": "/CourseDetails/sap-btp-cap-online-training-in-chennai.png",
+  "image": "/Logo.png",
   "placement_assurance": true,
   "projects": [
     "Hands-On Exercises and Practical Applications",
@@ -9446,10 +9500,10 @@
         "logo": "https://iclptech.in/favicon.png",
         "sameAs": [
           "https://www.instagram.com/iclp_technologies",
-          "https://facebook.com/iclp-technologies",
-          "http://linkedin.com/company/iclp-technologies",
-          "https://twitter.com/iclp_tech",
-          "https://youtube.com/@iclp_technologies"
+          "https://www.facebook.com/iclp-technologies",
+          "https://www.linkedin.com/company/iclp-technologies",
+          "https://x.com/iclp_tech",
+          "https://www.youtube.com/@iclp_technologies"
         ],
         "areaServed": {
           "@type": "Place",
@@ -9912,7 +9966,7 @@
   },
   "duration": "Contact for Duration",
   "skill_level": "Beginner to Advanced (No Advanced Coding Knowledge Required)",
-  "image": "/CourseDetails/data-analytics-with-ai-online-training-in-chennai.png",
+  "image": "/Logo.png",
   "placement_assurance": true,
   "projects": [
     "Practical Data Analysis Assignments",
@@ -10305,7 +10359,7 @@
 {
   "course_name": "SAP SCM",
   "path": "sap-scm-training-in-chennai",
-                 "image": "/sap-scm-training-in-chennai.jfif",
+                 "image": "/sap-scm.jpg",
   "name": "SAP SCM Training in Chennai with Live Online Training & Career Support",
   "canonical_url": "https://iclptech.in/courses/sap/sap-scm-training-in-chennai",
   "schema": {
@@ -10319,10 +10373,10 @@
         "logo": "https://iclptech.in/favicon.png",
         "sameAs": [
           "https://www.instagram.com/iclp_technologies",
-          "https://facebook.com/iclp-technologies",
-          "http://linkedin.com/company/iclp-technologies",
-          "https://twitter.com/iclp_tech",
-          "https://youtube.com/@iclp_technologies"
+          "https://www.facebook.com/iclp-technologies",
+          "https://www.linkedin.com/company/iclp-technologies",
+          "https://x.com/iclp_tech",
+          "https://www.youtube.com/@iclp_technologies"
         ],
         "areaServed": {
           "@type": "Place",
@@ -10390,7 +10444,7 @@
         },
         "offers": {
           "@type": "Offer",
-          "url": "https://iclptech.in/courses/sap/sap-scm-training-in-chennai",
+          "url": "https://iclptech.in/courses/sap/sap-scm-training-in-chennai/",
           "availability": "https://schema.org/InStock"
         }
       },
@@ -11730,7 +11784,7 @@
           ],
           "duration": "45-55 hours",
           "skill_level": "Intermediate to Advanced",
-          "image": "/sap-ibp-training-in-chennai.jfif",
+          "image": "/sap-ibp.jpg",
           "placement_assurance": true,
           "projects": [
             "End-to-End S&OP Process Configuration",
@@ -12069,7 +12123,7 @@
           ],
           "duration": "45-55 hours",
           "skill_level": "Intermediate",
-          "image": "/sap-fscm.jfif",
+          "image": "/sap-fscm.jpg",
           "placement_assurance": true,
           "projects": [
             "End-to-End Retail Merchandising Scenario",
@@ -12403,7 +12457,7 @@
           ],
           "duration": "45 hours",
           "skill_level": "Intermediate",
-          "image": "/sap-qm.jfif",
+          "image": "/sap-qm.jpg",
           "placement_assurance": true,
           "projects": [
             "Implementing QM for manufacturing process",
@@ -12646,7 +12700,7 @@
           ],
           "duration": "50 hours",
           "skill_level": "Intermediate to Advanced",
-          "image": "/sap-ariba.jfif",
+          "image": "/sap-ariba.jpg",
           "placement_assurance": true,
           "projects": [
             "Implementing Ariba Procurement for an enterprise",
@@ -12856,7 +12910,7 @@
           ],
           "duration": "55 hours",
           "skill_level": "Advanced",
-          "image": "/sap-mdg.jfif",
+          "image": "/sap-mdg.jpg",
           "placement_assurance": true,
           "projects": [
             "Implementing Material Master governance",
@@ -12987,7 +13041,7 @@
           ],
           "duration": "40 hours",
           "skill_level": "Beginner to Advanced",
-          "image": "https://example.com/photoshop-certification-training-in-chennai.jpg",
+          "image": "/Logo.png",
           "placement_assurance": true,
           "projects": [
             "Professional photo retouching portfolio",
@@ -13220,7 +13274,7 @@
           ],
           "duration": "60 hours",
           "skill_level": "Intermediate to Advanced",
-          "image": "https://example.com/sap-basis.jpg",
+          "image": "/Logo.png",
           "placement_assurance": true,
           "projects": [
             "SAP system installation and configuration",
@@ -13443,7 +13497,7 @@
           ],
           "duration": "50 hours",
           "skill_level": "Beginner to Advanced",
-          "image": "https://example.com/sap-sales-cloud.jpg",
+          "image": "/Logo.png",
           "placement_assurance": true,
           "projects": [
             "End-to-end lead-to-order implementation",
@@ -13773,7 +13827,7 @@
           ],
           "duration": "45-55 hours",
           "skill_level": "Intermediate",
-          "image": "/sap-health.jfif",
+          "image": "/sap-health.jpg",
           "placement_assurance": true,
           "projects": [
             "Patient Management System Setup",
@@ -14714,7 +14768,7 @@
       "sub_categories": [
         {
   "course_name": "Python Training",
-  "image": "/python-training.jpeg",
+  "image": "/CourseDetails/Python.jpg",
   "path": "python-training-in-chennai",
   "name": "Python Training in Chennai",
   "canonical_url": "https://iclptech.in/courses/python/python-training-in-chennai",
@@ -14729,10 +14783,10 @@
         "logo": "https://iclptech.in/favicon.png",
         "sameAs": [
           "https://www.instagram.com/iclp_technologies",
-          "https://facebook.com/iclp-technologies",
-          "http://linkedin.com/company/iclp-technologies",
-          "https://twitter.com/iclp_tech",
-          "https://youtube.com/@iclp_technologies"
+          "https://www.facebook.com/iclp-technologies",
+          "https://www.linkedin.com/company/iclp-technologies",
+          "https://x.com/iclp_tech",
+          "https://www.youtube.com/@iclp_technologies"
         ],
         "areaServed": {
           "@type": "Place",
@@ -14800,7 +14854,7 @@
         },
         "offers": {
           "@type": "Offer",
-          "url": "https://iclptech.in/courses/python/python-training-in-chennai",
+          "url": "https://iclptech.in/courses/python/python-training-in-chennai/",
           "availability": "https://schema.org/InStock"
         },
         "aggregateRating": {
@@ -14903,7 +14957,7 @@
             }
           }
         ],
-        "image": "/python-training.jpeg"
+        "image": "/CourseDetails/Python.jpg"
       }
     ]
   },
@@ -15122,7 +15176,7 @@
   ]
 },{
   "course_name": "VLSI",
-  "image": "/vlsi.jpeg",
+  "image": "/Logo.png",
   "path": "vlsi-training-in-chennai",
   "name": "VLSI Training in Chennai",
   "canonical_url": "https://iclptech.in/courses/vlsi/vlsi-training-in-chennai",
@@ -15137,10 +15191,10 @@
         "logo": "https://iclptech.in/favicon.png",
         "sameAs": [
           "https://www.instagram.com/iclp_technologies",
-          "https://facebook.com/iclp-technologies",
-          "http://linkedin.com/company/iclp-technologies",
-          "https://twitter.com/iclp_tech",
-          "https://youtube.com/@iclp_technologies"
+          "https://www.facebook.com/iclp-technologies",
+          "https://www.linkedin.com/company/iclp-technologies",
+          "https://x.com/iclp_tech",
+          "https://www.youtube.com/@iclp_technologies"
         ],
         "areaServed": {
           "@type": "Place",
@@ -15209,7 +15263,7 @@
         },
         "offers": {
           "@type": "Offer",
-          "url": "https://iclptech.in/courses/vlsi/vlsi-training-in-chennai",
+          "url": "https://iclptech.in/courses/vlsi/vlsi-training-in-chennai/",
           "availability": "https://schema.org/InStock"
         },
         "aggregateRating": {
@@ -15312,7 +15366,7 @@
             }
           }
         ],
-        "image": "/vlsi.jpeg"
+        "image": "/Logo.png"
       }
     ]
   },
@@ -15924,7 +15978,7 @@
           ],
           "duration": "45 hours",
           "skill_level": "Beginner to Advanced",
-          "image": "/CourseDetails/spring-boot.png",
+          "image": "/Logo.png",
           "placement_assurance": true,
           "projects": [
             "REST API with CRUD Operations",
@@ -15950,10 +16004,10 @@
         "logo": "https://iclptech.in/favicon.png",
         "sameAs": [
           "https://www.instagram.com/iclp_technologies",
-          "https://facebook.com/iclp-technologies",
-          "http://linkedin.com/company/iclp-technologies",
-          "https://twitter.com/iclp_tech",
-          "https://youtube.com/@iclp_technologies"
+          "https://www.facebook.com/iclp-technologies",
+          "https://www.linkedin.com/company/iclp-technologies",
+          "https://x.com/iclp_tech",
+          "https://www.youtube.com/@iclp_technologies"
         ],
         "areaServed": {
           "@type": "Place",
@@ -16009,7 +16063,7 @@
         },
         "offers": {
           "@type": "Offer",
-          "url": "https://iclptech.in/course/control-m-training-in-chennai",
+          "url": "https://iclptech.in/courses/programming/control-m-training-in-chennai/",
           "availability": "https://schema.org/InStock"
         }
       },
@@ -16338,10 +16392,10 @@
         "logo": "https://iclptech.in/favicon.png",
         "sameAs": [
           "https://www.instagram.com/iclp_technologies",
-          "https://facebook.com/iclp-technologies",
-          "http://linkedin.com/company/iclp-technologies",
-          "https://twitter.com/iclp_tech",
-          "https://youtube.com/@iclp_technologies"
+          "https://www.facebook.com/iclp-technologies",
+          "https://www.linkedin.com/company/iclp-technologies",
+          "https://x.com/iclp_tech",
+          "https://www.youtube.com/@iclp_technologies"
         ],
         "areaServed": {
           "@type": "Place",
@@ -16413,7 +16467,7 @@
         },
         "offers": {
           "@type": "Offer",
-          "url": "https://iclptech.in/courses/android/android-development-training-in-chennai",
+          "url": "https://iclptech.in/courses/android/android-development-training-in-chennai/",
           "availability": "https://schema.org/InStock"
         },
         "aggregateRating": {
@@ -16698,10 +16752,10 @@
         "logo": "https://iclptech.in/assets/logo/logo2.png",
         "sameAs": [
           "https://www.instagram.com/iclp_technologies",
-          "https://facebook.com/iclp-technologies",
-          "http://linkedin.com/company/iclp-technologies",
-          "https://twitter.com/iclp_tech",
-          "https://youtube.com/@iclp_technologies"
+          "https://www.facebook.com/iclp-technologies",
+          "https://www.linkedin.com/company/iclp-technologies",
+          "https://x.com/iclp_tech",
+          "https://www.youtube.com/@iclp_technologies"
         ],
         "areaServed": {
           "@type": "Place",
@@ -17022,7 +17076,7 @@
   ],
   "duration": "Flexible Batches",
   "skill_level": "Beginner to Advanced",
-  "image": "/lab-view.jfif",
+  "image": "/lab-view.jpg",
   "placement_assurance": true,
   "projects": [
     "Temperature Monitoring System",
@@ -17834,7 +17888,7 @@
           ],
           "duration": "40 hours",
           "skill_level": "Beginner to Intermediate",
-          "image": "/CourseDetails/cpp.png",
+          "image": "/Logo.png",
           "placement_assurance": true,
           "projects": [
             "Student Record System",
@@ -18790,377 +18844,262 @@
             "Dynamic Content Loader"
           ]
         },
-      {
-  "course_name": "Full Stack Java Training",
-  "name":"Full Stack Java Training in Chennai",
+    {
+  "course_name": "Full Stack Java",
+  "name": "Full Stack Java Training in Chennai",
   "path": "full-stack-java-training-in-chennai",
-  "description": "ICLP Technologies offers industry-focused Full Stack Java Training Online designed for freshers, working professionals, non-IT candidates, engineering graduates, and career switchers who want to build a successful career in Full Stack Java Development.Our Java Full Stack Developer Course in Chennai provides practical learning with real-time projects, live web application development, frontend and backend integration, database management, API development, and deployment techniques used in modern software companies. Students gain hands-on experience in Java Programming, Core Java, Advanced Java, Spring Boot, Hibernate, React JS, HTML5, CSS3, JavaScript, SQL, REST APIs, GitHub, and Full Stack Application Development.",
-  "meta_title": "Full Stack Java Training in Chennai | Java Full Stack Developer Course in Chennai| ICLP Technologies",
-  "meta_description": "Build strong programming foundations through Java Training in Chennai with OOP, collections, exception handling, databases and application development.",
-  "schema": {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "EducationalOrganization",
-        "@id": "https://iclptech.in/#organization",
-        "name": "ICLP Technologies",
-        "url": "https://iclptech.in",
-        "logo": "https://iclptech.in/favicon.png",
-        "sameAs": [
-          "https://www.instagram.com/iclp_technologies",
-          "https://facebook.com/iclp-technologies",
-          "http://linkedin.com/company/iclp-technologies",
-          "https://twitter.com/iclp_tech",
-          "https://youtube.com/@iclp_technologies"
-        ],
-        "areaServed": {
-          "@type": "Place",
-          "name": "Chennai"
-        },
-        "contactPoint": {
-          "@type": "ContactPoint",
-          "telephone": "+91-8681026181",
-          "contactType": "customer support",
-          "areaServed": "IN",
-          "availableLanguage": [
-            "English",
-            "Tamil"
-          ]
-        }
-      },
-      {
-        "@type": "Service",
-        "@id": "https://iclptech.in/course/full-stack-java-training-in-chennai/#service",
-        "name": "Full Stack Java Training in Chennai",
-        "provider": {
-          "@id": "https://iclptech.in/#organization"
-        },
-        "areaServed": "India",
-        "serviceType": "Full Stack Java Course with Placement Support"
-      },
-      {
-        "@type": "Course",
-        "@id": "https://iclptech.in/course/full-stack-java-training-in-chennai/#course",
-        "name": "Full Stack Java Training Online",
-        "description": "Join Full Stack Java Training Online at ICLP Technologies with Java, Spring Boot, Hibernate, React JS, SQL, REST APIs, real-time projects, and placement assistance.",
-        "provider": {
-          "@id": "https://iclptech.in/#organization"
-        },
-        "courseMode": [
-          "Online",
-          "Classroom"
-        ],
-        "inLanguage": "English",
-        "educationalLevel": "Beginner to Advanced",
-        "occupationalCredentialAwarded": "Course Completion Certificate",
-        "timeRequired": "PT40H",
-        "keywords": "Full Stack Java Training Online, Java Full Stack Developer Course in Chennai, Java Full Stack Training, Full Stack Java Course with Placement, Best Java Full Stack Institute in Chennai, Java Full Stack Certification Training, Spring Boot Training, React JS Training, Hibernate Training",
-        "about": [
-          {
-            "@type": "Thing",
-            "name": "Full Stack Java Development"
-          },
-          {
-            "@type": "Thing",
-            "name": "Java Programming"
-          },
-          {
-            "@type": "Thing",
-            "name": "Spring Boot"
-          },
-          {
-            "@type": "Thing",
-            "name": "Hibernate"
-          },
-          {
-            "@type": "Thing",
-            "name": "React JS"
-          }
-        ],
-        "audience": {
-          "@type": "EducationalAudience",
-          "educationalRole": "student"
-        },
-        "hasCourseInstance": {
-          "@type": "CourseInstance",
-          "courseMode": "Online",
-          "inLanguage": "English"
-        },
-        "offers": {
-          "@type": "Offer",
-          "url": "https://iclptech.in/course/full-stack-java-training-in-chennai/",
-          "price": "Contact for fees",
-          "priceCurrency": "INR",
-          "availability": "https://schema.org/InStock"
-        },
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "ratingCount": "2100"
-        }
-      },
-      {
-        "@type": "BreadcrumbList",
-        "@id": "https://iclptech.in/course/full-stack-java-training-in-chennai/#breadcrumb",
-        "itemListElement": [
-          {
-            "@type": "ListItem",
-            "position": 1,
-            "name": "Home",
-            "item": "https://iclptech.in/"
-          },
-          {
-            "@type": "ListItem",
-            "position": 2,
-            "name": "Courses",
-            "item": "https://iclptech.in/course/"
-          },
-          {
-            "@type": "ListItem",
-            "position": 3,
-            "name": "Full Stack Java Training Online",
-            "item": "https://iclptech.in/course/full-stack-java-training-online/"
-          }
-        ]
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://iclptech.in/course/full-stack-java-training-in-chennai/#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "What is Full Stack Java Training?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Full Stack Java Training helps students learn frontend and backend development using Java, Spring Boot, Hibernate, React JS, HTML, CSS, JavaScript, SQL, and REST APIs."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Is Full Stack Java good for freshers?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes. Freshers from IT and non-IT backgrounds can start a successful career in Full Stack Java Development."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Do you provide placement assistance?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes. ICLP Technologies provides placement support, interview preparation, coding guidance, and career assistance."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Is online Full Stack Java training available?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes. We provide online Full Stack Java Training with live instructor-led sessions and recorded classes."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Do I need coding knowledge?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "No. Beginners can learn Full Stack Java Development from basic programming concepts."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Can non-IT students learn Full Stack Java?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes. Non-IT candidates can easily learn Full Stack Java Development with practical training and project guidance."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What is the salary after Full Stack Java course?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Salary depends on skills, certifications, project knowledge, and company requirements. Skilled Full Stack Java Developers receive attractive salary packages."
-            }
-          }
-        ]
-      }
+  "image": "/Logo.png",
+  "canonical_url": "https://iclptech.in/courses/full-stack-development/full-stack-java-training-in-chennai/",
+  "meta_title": "Full Stack Java Training in Chennai | Course & Placement",
+  "meta_description": "Join Full Stack Java Training in Chennai at ICLP Technologies. Learn Core Java, Spring Boot, React JS, SQL and real-time projects with placement assistance.",
+  "description": "Looking to build a career in software development? Join Full Stack Java Training in Chennai at ICLP Technologies and develop the skills required to create modern web applications from frontend to backend. Our Full Stack Java Developer Course is designed for fresh graduates, working professionals, engineering students and career switchers who want to gain practical knowledge of Java-based application development. Learn Core Java, Advanced Java, Spring Boot, Hibernate, React JS, HTML, CSS, JavaScript and database technologies through structured lessons and hands-on exercises. Understand how frontend interfaces communicate with backend services, how databases manage application data and how REST APIs connect different components of a web application. Through practical assignments, application development exercises and real-time project scenarios, you can develop the technical foundation needed to explore opportunities in the software development industry. Whether you are searching for a Java Full Stack Developer Course in Chennai or flexible online training, ICLP Technologies provides industry-oriented learning with expert guidance and career assistance.",
+  "career_benefits": {
+    "heading": "Why Learn Full Stack Java Development?",
+    "description": "<strong>Full Stack Java Development</strong> combines frontend development, backend programming and database management to create complete web applications. Java is widely used for enterprise software, business applications, financial platforms, e-commerce systems and backend services. Learning Java along with modern frontend technologies gives developers a broader understanding of the software development process.",
+    "points": [
+      "<strong>Learn Complete Application Development:</strong> Understand how to develop both the user-facing interface and the server-side functionality of web applications. Learn how frontend and backend components work together.",
+      "<strong>Build Strong Java Programming Skills:</strong> Develop a foundation in Core Java, object-oriented programming, collections, exception handling and advanced programming concepts.",
+      "<strong>Understand Modern Backend Development:</strong> Learn how Spring Boot, Spring MVC and Hibernate support application development, database connectivity and backend business logic.",
+      "<strong>Develop Interactive Frontend Applications:</strong> Explore HTML, CSS, JavaScript and React JS to understand how modern websites and application interfaces are developed.",
+      "<strong>Gain Practical Database Knowledge:</strong> Work with SQL and MySQL to understand data storage, retrieval, database relationships and application integration.",
+      "<strong>Explore Software Development Careers:</strong> Full Stack Java skills can help you prepare for opportunities in Java development, backend development, web application development and software engineering."
     ]
   },
-  "faqs": [
-    {
-      "question": "What is Full Stack Java Training?",
-      "answer": "Full Stack Java Training helps students learn frontend and backend development using Java, Spring Boot, Hibernate, React JS, HTML, CSS, JavaScript, SQL, and REST APIs."
+  "curriculum_overview": {
+    "heading": "Comprehensive <strong>Full Stack Java Course Syllabus</strong>",
+    "intro": "Our <strong>Full Stack Java Training in Chennai</strong> follows a structured curriculum covering programming fundamentals, frontend technologies, backend frameworks, databases and application development."
+  },
+  "track_overview_primary": {
+    "heading": "Core Java and <strong>Frontend</strong> Modules Covered",
+    "description": "We cover the programming and frontend fundamentals needed for full stack development, including:",
+    "topics": [
+      "<strong>Core Java Programming:</strong> OOP Concepts, Collections Framework, Exception Handling, Multithreading, File Handling, Java Streams and Lambda Expressions",
+      "<strong>Advanced Java Development:</strong> JDBC, Servlets, JSP, Session Management and MVC Architecture",
+      "<strong>HTML and CSS:</strong> HTML5, Flexbox, CSS Grid, Responsive Web Design and Media Queries",
+      "<strong>JavaScript and React JS:</strong> ES6 Features, DOM Manipulation, Promises and Async/Await, Components, Hooks, React Router and REST API Integration"
+    ]
+  },
+  "track_overview_secondary": {
+    "heading": "Backend and <strong>Integration</strong> Modules Covered",
+    "description": "This section focuses on backend frameworks, databases and complete application development:",
+    "topics": [
+      "<strong>Spring Framework:</strong> Spring Core, Spring MVC, Spring Boot, RESTful Web Services, Spring Data JPA and Spring Security Fundamentals",
+      "<strong>Hibernate</strong> and <strong>Database Management:</strong> ORM Concepts, Entity Mapping, JPA, MySQL, SQL Queries, Joins and Subqueries",
+      "<strong>REST API</strong> and <strong>Backend Integration:</strong> REST Controllers, API Testing with Postman and React and Spring Boot Integration",
+      "<strong>Development Tools</strong> and <strong>Real-Time Projects:</strong> Git, GitHub, Maven, Eclipse IDE, Visual Studio Code and project-based application development."
+    ]
+  },
+  "certification_info": {
+    "heading": "<strong>Full Stack Java Certification</strong> and Career Preparation",
+    "intro": "A structured learning program can help you demonstrate your understanding of Java programming and full stack application development. At ICLP Technologies, learners can strengthen their technical knowledge through practical exercises, project work and interview preparation.",
+    "highlights": [
+      "<strong>ICLP Course Completion Certificate:</strong> Upon meeting the applicable course requirements, learners can receive an ICLP course completion certificate.",
+      "<strong>Additional Certifications:</strong> For learners interested in additional industry certifications, requirements may vary depending on the relevant certification provider.",
+      "<strong>Project-Based Learning:</strong> Understand application architecture, frontend and backend integration, database operations and testing through project-based exercises."
+    ]
+  },
+  "why_institute": {
+    "heading": "Why Choose <strong>ICLP Technologies</strong> for <strong>Full Stack Java Training in Chennai</strong>?",
+    "intro": "Selecting a suitable training institute is important when learning a technical subject. ICLP Technologies focuses on structured learning, practical development and career preparation.",
+    "instructor_expertise": {
+      "heading": "Experienced <strong>Trainer</strong> Guidance",
+      "description": "Understand software development concepts with guidance from experienced trainers and practical demonstrations. Work on coding exercises, database operations, API integration and application development scenarios."
     },
-    {
-      "question": "Is Full Stack Java good for freshers?",
-      "answer": "Yes. Freshers from IT and non-IT backgrounds can start a successful career in Full Stack Java Development."
+    "training_modes": {
+      "heading": "Flexible <strong>Full Stack Java Training</strong> Options (Online & Classroom)",
+      "description": "Explore available learning schedules designed to support students and working professionals:",
+      "options": [
+        "<strong>Full Stack Java Online Training:</strong> Learn Java Full Stack Development through online training sessions. Understand programming concepts, follow practical demonstrations and work on development exercises with trainer guidance.",
+        "<strong>Full Stack Java Classroom Training:</strong> Learn through structured instructor-led sessions with opportunities to discuss programming concepts, understand application architecture and clarify technical doubts."
+      ]
     },
-    {
-      "question": "Do you provide placement assistance?",
-      "answer": "Yes. ICLP Technologies provides placement support, interview preparation, coding guidance, and career assistance."
-    },
-    {
-      "question": "Is online Full Stack Java training available?",
-      "answer": "Yes. We provide online Full Stack Java Training with live instructor-led sessions and recorded classes."
-    },
-    {
-      "question": "Do I need coding knowledge?",
-      "answer": "No. Beginners can learn Full Stack Java Development from basic programming concepts."
-    },
-    {
-      "question": "Can non-IT students learn Full Stack Java?",
-      "answer": "Yes. Non-IT candidates can easily learn Full Stack Java Development with practical training and project guidance."
-    },
-    {
-      "question": "What is the salary after Full Stack Java course?",
-      "answer": "Salary depends on skills, certifications, project knowledge, and company requirements. Skilled Full Stack Java Developers receive attractive salary packages."
+    "placement_support": {
+      "heading": "<strong>Career Assistance</strong>",
+      "description": "Receive guidance with resume preparation, interview preparation and relevant job opportunities. Placement assistance does not guarantee employment."
     }
-  ],
+  },
   "what_youll_learn": [
-    "Java Fundamentals",
-    "OOPs Concepts",
-    "Collections Framework",
-    "Exception Handling",
-    "Multithreading",
-    "File Handling",
-    "Java Streams",
-    "Lambda Expressions",
-    "JDBC",
-    "Servlets",
-    "JSP",
-    "MVC Architecture",
-    "Spring Core",
-    "Spring Boot",
-    "Spring MVC",
-    "Spring Security",
-    "Spring Data JPA",
-    "ORM Concepts",
-    "Entity Mapping",
-    "CRUD Operations",
-    "Database Integration",
-    "HTML5",
-    "CSS3",
-    "Bootstrap",
-    "JavaScript",
-    "React JS",
-    "SQL",
-    "MySQL",
-    "Database Design",
-    "Query Optimization",
-    "Git & GitHub",
-    "Maven",
-    "Postman",
-    "VS Code",
-    "Eclipse IDE",
-    "Full Stack Application Development"
+    "Java Programming and OOP Concepts",
+    "Core Java and Advanced Java",
+    "Java Collections and Exception Handling",
+    "Spring Framework and Spring Boot",
+    "Hibernate and Spring Data JPA",
+    "HTML5, CSS3 and JavaScript",
+    "React JS Application Development",
+    "SQL and MySQL Database Management",
+    "REST API Development and Integration",
+    "Git and GitHub",
+    "Full Stack Application Development",
+    "Software Debugging and Testing"
   ],
   "syllabus": [
     {
-      "module": "Core Java Concepts",
+      "module": "Core Java Programming",
       "subtopics": [
-        "Java Fundamentals",
-        "OOPs Concepts",
-        "Collections Framework",
+        "Introduction to Java Programming",
+        "Java Features and Architecture",
+        "JDK, JRE and JVM",
+        "Variables and Data Types",
+        "Operators and Control Statements",
+        "Arrays and Strings",
+        "Classes and Objects",
+        "Object-Oriented Programming Concepts",
+        "Inheritance and Polymorphism",
+        "Encapsulation and Abstraction",
+        "Interfaces and Packages",
         "Exception Handling",
+        "Collections Framework",
         "Multithreading",
         "File Handling",
-        "Java Streams",
-        "Lambda Expressions"
+        "Java Streams and Lambda Expressions"
       ]
     },
     {
-      "module": "Advanced Java",
+      "module": "Advanced Java Development",
       "subtopics": [
-        "JDBC",
+        "JDBC Architecture",
+        "Database Connectivity",
         "Servlets",
-        "JSP",
-        "MVC Architecture"
+        "Servlet Lifecycle",
+        "JSP Fundamentals",
+        "Session Management",
+        "Request and Response Handling",
+        "MVC Architecture",
+        "Web Application Development",
+        "Introduction to Enterprise Java Concepts"
       ]
     },
     {
-      "module": "Spring Framework",
+      "module": "HTML and CSS",
       "subtopics": [
+        "Introduction to HTML5",
+        "HTML Elements and Attributes",
+        "Forms and Input Elements",
+        "Semantic HTML",
+        "CSS Fundamentals",
+        "Selectors and Properties",
+        "Box Model",
+        "Flexbox",
+        "CSS Grid",
+        "Responsive Web Design",
+        "Media Queries",
+        "Website Layout Development"
+      ]
+    },
+    {
+      "module": "JavaScript Programming",
+      "subtopics": [
+        "JavaScript Fundamentals",
+        "Variables and Data Types",
+        "Functions and Scope",
+        "Arrays and Objects",
+        "DOM Manipulation",
+        "Event Handling",
+        "ES6 Features",
+        "Arrow Functions",
+        "Promises and Async/Await",
+        "Fetch API",
+        "JSON Handling",
+        "API Integration"
+      ]
+    },
+    {
+      "module": "React JS Development",
+      "subtopics": [
+        "Introduction to React JS",
+        "Components and JSX",
+        "Props and State",
+        "Functional Components",
+        "React Hooks",
+        "useState and useEffect",
+        "Event Handling",
+        "Conditional Rendering",
+        "Lists and Keys",
+        "React Router",
+        "Form Handling",
+        "REST API Integration",
+        "Frontend Application Development"
+      ]
+    },
+    {
+      "module": "Advanced Java and Spring Framework",
+      "subtopics": [
+        "Introduction to Spring Framework",
+        "Spring Architecture",
+        "Dependency Injection",
+        "Inversion of Control",
+        "Spring Beans",
         "Spring Core",
-        "Spring Boot",
         "Spring MVC",
-        "Spring Security",
-        "Spring Data JPA"
+        "Spring Boot Fundamentals",
+        "Spring Boot Annotations",
+        "RESTful Web Services",
+        "Spring Data JPA",
+        "Spring Security Fundamentals",
+        "Application Configuration",
+        "Exception Handling in Spring Boot"
       ]
     },
     {
-      "module": "Hibernate",
+      "module": "Hibernate and Database Management",
       "subtopics": [
+        "Introduction to Hibernate",
         "ORM Concepts",
+        "Hibernate Architecture",
         "Entity Mapping",
         "CRUD Operations",
-        "Database Integration"
+        "Hibernate Query Language",
+        "JPA Fundamentals",
+        "Database Relationships",
+        "MySQL Fundamentals",
+        "SQL Queries",
+        "Joins and Subqueries",
+        "Database Integration",
+        "Query Optimization Basics"
       ]
     },
     {
-      "module": "Frontend Technologies",
+      "module": "REST API and Backend Integration",
       "subtopics": [
-        "HTML5",
-        "CSS3",
-        "Bootstrap",
-        "JavaScript",
-        "React JS"
-      ]
-    },
-    {
-      "module": "Database Technologies",
-      "subtopics": [
-        "SQL",
-        "MySQL",
-        "Database Design",
-        "Query Optimization"
-      ]
-    },
-    {
-      "module": "Development Tools",
-      "subtopics": [
-        "Git & GitHub",
-        "Maven",
+        "Introduction to REST APIs",
+        "HTTP Methods",
+        "API Request and Response",
+        "JSON Data Exchange",
+        "REST Controller Development",
+        "API Testing",
         "Postman",
-        "VS Code",
-        "Eclipse IDE"
+        "React and Spring Boot Integration",
+        "Backend Validation",
+        "API Error Handling"
       ]
     },
     {
-      "module": "Real-Time Projects",
+      "module": "Development Tools and Technologies",
+      "subtopics": [
+        "Git Fundamentals",
+        "GitHub Repository Management",
+        "Maven Build Tool",
+        "Eclipse IDE",
+        "Visual Studio Code",
+        "Postman",
+        "Application Debugging",
+        "Project Structure and Management",
+        "Introduction to Application Deployment"
+      ]
+    },
+    {
+      "module": "Real-Time Full Stack Java Projects",
       "subtopics": [
         "E-Commerce Application",
         "Employee Management System",
-        "Online Booking System",
-        "Full Stack Enterprise Projects"
+        "Online Booking Application",
+        "Full Stack Web Application",
+        "Database-Driven Management System",
+        "Application architecture, frontend and backend integration, database operations and testing"
       ]
     }
-  ],
-  "duration": "3-6 Months (Flexible Batches)",
-  "skill_level": "Beginner to Advanced (No Advanced Programming Knowledge Required)",
-  "image": "/CourseDetails/full-stack-java-training-online.png",
-  "placement_assurance": true,
-  "projects": [
-    "E-Commerce Application",
-    "Employee Management System",
-    "Online Booking System",
-    "REST API Development Project",
-    "Full Stack Enterprise Application"
-  ],
-  "career_benefits": {
-    "heading": "Career Benefits of <strong>Full Stack Java Training</strong>",
-    "description": "Full Stack Java Development is one of the most in-demand career opportunities in the software industry. Organizations actively hire Full Stack Java Developers for enterprise applications, cloud platforms, banking systems, and business software solutions.",
-    "points": [
-      "<strong>High Demand in MNC Companies:</strong> Companies across India and global markets actively hire Full Stack Java Developers for enterprise and web application roles",
-      "<strong>Attractive Salary Packages:</strong> Skilled Java Full Stack Developers receive competitive salaries based on project experience and technical expertise",
-      "<strong>Strong Career Growth:</strong> Build a career as Full Stack Java Developer, Backend Developer, Spring Boot Developer, React JS Developer, or Software Engineer",
-      "<strong>Global Job Opportunities:</strong> Companies in India, USA, UAE, Canada, Singapore, UK, and Europe are hiring Full Stack Java professionals",
-      "<strong>Enterprise Application Exposure:</strong> Learn technologies widely used in banking, cloud, e-commerce, and business software systems",
-      "<strong>Remote and Freelance Opportunities:</strong> Full Stack Java skills support remote jobs, freelance work, and long-term demand in modern development teams"
-    ]
-  }
-},
-      {
+  ]
+}, {
   "course_name": "Python Full Stack",
   "name":"Python Full Stack Developer Online Training in Chennai",
   "path": "python-full-stack-developer-online-training-in-chennai",
@@ -19178,10 +19117,10 @@
         "logo": "https://iclptech.in/favicon.png",
         "sameAs": [
           "https://www.instagram.com/iclp_technologies",
-          "https://facebook.com/iclp-technologies",
-          "http://linkedin.com/company/iclp-technologies",
-          "https://twitter.com/iclp_tech",
-          "https://youtube.com/@iclp_technologies"
+          "https://www.facebook.com/iclp-technologies",
+          "https://www.linkedin.com/company/iclp-technologies",
+          "https://x.com/iclp_tech",
+          "https://www.youtube.com/@iclp_technologies"
         ],
         "areaServed": {
           "@type": "Place",
@@ -19254,7 +19193,7 @@
         },
         "offers": {
           "@type": "Offer",
-          "url": "https://iclptech.in/course/python-full-stack-developer-online-training-in-chennai/",
+          "url": "https://iclptech.in/courses/full-stack-development/python-full-stack-developer-online-training-in-chennai/",
           "price": "Contact for fees",
           "priceCurrency": "INR",
           "availability": "https://schema.org/InStock"
@@ -19529,7 +19468,7 @@
   },
   "duration": "Practical, Structured Training Program",
   "skill_level": "Beginner to Advanced (No Advanced Coding Knowledge Required)",
-  "image": "/CourseDetails/python-full-stack-developer-online-training-in-chennai.png",
+  "image": "/Logo.png",
   "placement_assurance": true,
   "projects": [
     "Full Stack Web Application Development",
@@ -19788,10 +19727,10 @@
         "logo": "https://iclptech.in/favicon.png",
         "sameAs": [
           "https://www.instagram.com/iclp_technologies",
-          "https://facebook.com/iclp-technologies",
-          "http://linkedin.com/company/iclp-technologies",
-          "https://twitter.com/iclp_tech",
-          "https://youtube.com/@iclp_technologies"
+          "https://www.facebook.com/iclp-technologies",
+          "https://www.linkedin.com/company/iclp-technologies",
+          "https://x.com/iclp_tech",
+          "https://www.youtube.com/@iclp_technologies"
         ],
         "areaServed": {
           "@type": "Place",
@@ -19868,7 +19807,7 @@
         },
         "offers": {
           "@type": "Offer",
-          "url": "https://iclptech.in/course/full-stack-java-training-in-chennai/",
+          "url": "https://iclptech.in/courses/full-stack-development/full-stack-java-training-in-chennai/",
           "price": "Contact for fees",
           "priceCurrency": "INR",
           "availability": "https://schema.org/InStock"
@@ -20118,7 +20057,7 @@
   ],
   "duration": "3-6 Months (Flexible Batches)",
   "skill_level": "Beginner to Advanced (No Advanced Programming Knowledge Required)",
-  "image": "/CourseDetails/full-stack-java-training-online.png",
+  "image": "/Logo.png",
   "placement_assurance": true,
   "projects": [
     "E-Commerce Application",
@@ -20238,10 +20177,10 @@
         "logo": "https://iclptech.in/favicon.png",
         "sameAs": [
           "https://www.instagram.com/iclp_technologies",
-          "https://facebook.com/iclp-technologies",
-          "http://linkedin.com/company/iclp-technologies",
-          "https://twitter.com/iclp_tech",
-          "https://youtube.com/@iclp_technologies"
+          "https://www.facebook.com/iclp-technologies",
+          "https://www.linkedin.com/company/iclp-technologies",
+          "https://x.com/iclp_tech",
+          "https://www.youtube.com/@iclp_technologies"
         ],
         "areaServed": {
           "@type": "Place",
@@ -20314,7 +20253,7 @@
         },
         "offers": {
           "@type": "Offer",
-          "url": "https://iclptech.in/course/workday-finance-training-in-chennai/",
+          "url": "https://iclptech.in/courses/cloud-computing-devops/workday-finance-training-in-chennai/",
           "price": "Contact for fees",
           "priceCurrency": "INR",
           "availability": "https://schema.org/InStock"
@@ -20560,7 +20499,7 @@
   },
   "duration": "40+ Hours",
   "skill_level": "Beginner to Advanced (No Coding Required)",
-  "image": "/CourseDetails/workday-finance-training-in-chennai-chennai.png",
+  "image": "/Logo.png",
   "placement_assurance": true,
   "projects": [
     "Workday Finance Configuration Project",
@@ -21285,7 +21224,7 @@
           ],
           "duration": "80–100 hours",
           "skill_level": "Beginner to Advanced",
-          "image": "https://example.com/mern-stack-course.jpg",
+          "image": "/Logo.png",
           "placement_assurance": true,
           "projects": [
             "Complete E-commerce platform with authentication, cart, and payment integration",
@@ -21407,7 +21346,7 @@
           ],
           "duration": "50–65 hours",
           "skill_level": "Beginner to Advanced",
-          "image": "https://example.com/rpa-chennai-course.jpg",
+          "image": "/Logo.png",
           "placement_assurance": true,
           "projects": [
             "Complete invoice-to-pay automation with OCR, data extraction, and AP workflows",
@@ -21527,7 +21466,7 @@
           ],
           "duration": "45–60 hours",
           "skill_level": "Beginner to Advanced",
-          "image": "https://example.com/blue-prism-course.jpg",
+          "image": "/Logo.png",
           "placement_assurance": true,
           "projects": [
             "Complete invoice processing automation with OCR and exception handling",
@@ -21682,7 +21621,7 @@
           ],
           "duration": "45–60 hours",
           "skill_level": "Beginner to Advanced",
-          "image": "https://example.com/uipath-certification-course.jpg",
+          "image": "/Logo.png",
           "placement_assurance": true,
           "projects": [
             "Complete accounts payable automation with invoice processing and email integration",
@@ -21794,7 +21733,7 @@
           ],
           "duration": "50–70 hours",
           "skill_level": "Intermediate to Advanced",
-          "image": "https://example.com/azure-data-factory-course.jpg",
+          "image": "/Logo.png",
           "placement_assurance": true,
           "projects": [
             "Enterprise incremental ETL pipeline with 10+ tables and watermark management",
@@ -21942,7 +21881,7 @@
           ],
           "duration": "60–80 hours",
           "skill_level": "Intermediate to Advanced",
-          "image": "https://example.com/apache-spark-course.jpg",
+          "image": "/Logo.png",
           "placement_assurance": true,
           "projects": [
             "Real-time log analytics pipeline with Kafka, Spark Streaming, and Elasticsearch",
@@ -22069,7 +22008,7 @@
           ],
           "duration": "35–45 hours",
           "skill_level": "Intermediate to Advanced",
-          "image": "https://example.com/figma-advanced-course.jpg",
+          "image": "/Logo.png",
           "placement_assurance": true,
           "projects": [
             "Complete Dashboard UI Kit with responsive components and design system",
@@ -22192,7 +22131,7 @@
           ],
           "duration": "40–50 hours",
           "skill_level": "Beginner to Advanced",
-          "image": "https://example.com/palo-alto-course.jpg",
+          "image": "/Logo.png",
           "placement_assurance": true,
           "projects": [
             "Enterprise firewall deployment with zone-based security and App-ID policies",
@@ -22393,7 +22332,7 @@
           ],
           "duration": "70–90 hours",
           "skill_level": "Beginner to Advanced",
-          "image": "https://example.com/vmware-vsphere-course.jpg",
+          "image": "/Logo.png",
           "placement_assurance": true,
           "projects": [
             "Complete enterprise vSphere cluster with HA, DRS, and vMotion",
@@ -22578,7 +22517,7 @@
           ],
           "duration": "60–80 hours",
           "skill_level": "Beginner to Advanced",
-          "image": "https://example.com/linux-administrator-course.jpg",
+          "image": "/Logo.png",
           "placement_assurance": true,
           "projects": [
             "Complete enterprise Linux server deployment with Apache, DNS, and DHCP services",
@@ -22723,7 +22662,7 @@
           ],
           "duration": "40–55 hours",
           "skill_level": "Beginner to Advanced",
-          "image": "https://example.com/tableau-certification-course.jpg",
+          "image": "/Logo.png",
           "placement_assurance": true,
           "projects": [
             "Interactive sales performance dashboard with drill-down analytics",
@@ -22939,7 +22878,7 @@
           ],
           "duration": "60–80 hours",
           "skill_level": "Beginner to Advanced",
-          "image": "https://example.com/ceh-advanced-course.jpg",
+          "image": "/Logo.png",
           "placement_assurance": true,
           "projects": [
             "Complete enterprise penetration test following CEH 5-phase methodology",
@@ -23085,7 +23024,7 @@
           ],
           "duration": "40–50 hours",
           "skill_level": "Intermediate",
-          "image": "https://example.com/ccsk-foundation-course.jpg",
+          "image": "/Logo.png",
           "placement_assurance": true,
           "projects": [
             "Cloud security architecture design with governance and compliance framework",
@@ -23243,7 +23182,7 @@
           ],
           "duration": "35–45 hours",
           "skill_level": "Beginner to Intermediate",
-          "image": "https://example.com/system-network-security-course.jpg",
+          "image": "/Logo.png",
           "placement_assurance": true,
           "projects": [
             "Complete network security assessment with vulnerability scanning and firewall rules",
@@ -23426,7 +23365,7 @@
           ],
           "duration": "80–100 hours",
           "skill_level": "Advanced",
-          "image": "https://example.com/advanced-pentester-course.jpg",
+          "image": "/Logo.png",
           "placement_assurance": true,
           "projects": [
             "Complete enterprise penetration test with full kill-chain execution",
@@ -23524,7 +23463,7 @@
           ],
           "duration": "40–50 hours",
           "skill_level": "Intermediate",
-          "image": "https://example.com/soc-analyst-csa-course.jpg",
+          "image": "/Logo.png",
           "placement_assurance": true,
           "projects": [
             "Complete SIEM deployment with custom detection rules and alert triaging",
@@ -23675,7 +23614,7 @@
           ],
           "duration": "80–100 hours",
           "skill_level": "Beginner to Advanced",
-          "image": "https://example.com/dotnet-fullstack-course.jpg",
+          "image": "/Logo.png",
           "placement_assurance": true,
           "projects": [
             "Complete Employee Management System with authentication and role-based access",
@@ -23822,7 +23761,7 @@
           ],
           "duration": "30–45 hours",
           "skill_level": "Beginner to Advanced",
-          "image": "https://example.com/git-github-course.jpg",
+          "image": "/Logo.png",
           "placement_assurance": true,
           "projects": [
             "Collaborative full-stack web application with GitHub pull requests and CI/CD",
@@ -23957,7 +23896,7 @@
           ],
           "duration": "45–60 hours",
           "skill_level": "Beginner to Advanced",
-          "image": "https://example.com/terraform-course.jpg",
+          "image": "/Logo.png",
           "placement_assurance": true,
           "projects": [
             "Complete AWS multi-tier web application infrastructure (VPC, EC2, RDS, ALB)",
@@ -24126,7 +24065,7 @@
           ],
           "duration": "50–70 hours",
           "skill_level": "Beginner to Advanced",
-          "image": "https://example.com/kubernetes-course.jpg",
+          "image": "/Logo.png",
           "placement_assurance": true,
           "projects": [
             "Complete microservices deployment with Ingress, Services, and Persistent Storage",
@@ -24284,7 +24223,7 @@
           ],
           "duration": "40–55 hours",
           "skill_level": "Beginner to Advanced",
-          "image": "https://example.com/docker-course.jpg",
+          "image": "/Logo.png",
           "placement_assurance": true,
           "projects": [
             "Complete multi-tier web application with Docker Compose (frontend, backend, database)",
@@ -24902,7 +24841,7 @@
           ],
           "duration": "35 hours",
           "skill_level": "Advanced",
-          "image": "https://img.freepik.com/premium-photo/hacker-jacket-with-hood-with-laptop-sits-table_164357-56.jpg?semt=ais_hybrid",
+          "image": "https://img.magnific.com/premium-photo/hacker-jacket-with-hood-with-laptop-sits-table_164357-56.jpg?semt=ais_hybrid",
           "placement_assurance": true,
           "projects": [
             "Penetration Testing",
@@ -25667,10 +25606,10 @@
 "logo":"https://iclptech.in/favicon.png",
 "sameAs":[
 "https://www.instagram.com/iclp_technologies",
-"https://facebook.com/iclp-technologies",
-"http://linkedin.com/company/iclp-technologies",
-"https://twitter.com/iclp_tech",
-"https://youtube.com/@iclp_technologies"
+"https://www.facebook.com/iclp-technologies",
+"https://www.linkedin.com/company/iclp-technologies",
+"https://x.com/iclp_tech",
+"https://www.youtube.com/@iclp_technologies"
 ],
 "areaServed":{
 "@type":"Place",
@@ -25739,7 +25678,7 @@
 },
 "offers":{
 "@type":"Offer",
-"url":"https://iclptech.in/course/software-testing-training-in-chennai",
+"url":"https://iclptech.in/courses/software-testing-quality-assurance/software-testing-training-in-chennai/",
 "availability":"https://schema.org/InStock"
 },
 "aggregateRating":{
@@ -26023,7 +25962,7 @@
 ],
           "duration": "45 hours",
           "skill_level": "Beginner to Intermediate",
-          "image": "/CourseDetails/software-testing.png",
+          "image": "/Logo.png",
           "placement_assurance": true,
           "projects": [
             "Software Testing Certification Basic Application",
@@ -26048,10 +25987,10 @@
         "logo": "https://iclptech.in/favicon.png",
         "sameAs": [
           "https://www.instagram.com/iclp_technologies",
-          "https://facebook.com/iclp-technologies",
-          "http://linkedin.com/company/iclp-technologies",
-          "https://twitter.com/iclp_tech",
-          "https://youtube.com/@iclp_technologies"
+          "https://www.facebook.com/iclp-technologies",
+          "https://www.linkedin.com/company/iclp-technologies",
+          "https://x.com/iclp_tech",
+          "https://www.youtube.com/@iclp_technologies"
         ],
         "areaServed": {
           "@type": "Place",
@@ -26122,7 +26061,7 @@
         },
         "offers": {
           "@type": "Offer",
-          "url": "https://iclptech.in/course/rag-systems-ai-certification-course-training-in-chennai",
+          "url": "https://iclptech.in/courses/software-testing-quality-assurance/rag-systems-ai-certification-course-training-in-chennai/",
           "availability": "https://schema.org/InStock"
         },
         "aggregateRating": {
@@ -26407,7 +26346,7 @@
   ],
   "duration": "45 hours",
   "skill_level": "Beginner to Advanced",
-  "image": "/CourseDetails/rag-systems-ai.png",
+  "image": "/Logo.png",
   "placement_assurance": true,
   "projects": [
     "HR Policy & Documents Chatbot",
@@ -26433,10 +26372,10 @@
         "logo": "https://iclptech.in/favicon.png",
         "sameAs": [
           "https://www.instagram.com/iclp_technologies",
-          "https://facebook.com/iclp-technologies",
-          "http://linkedin.com/company/iclp-technologies",
-          "https://twitter.com/iclp_tech",
-          "https://youtube.com/@iclp_technologies"
+          "https://www.facebook.com/iclp-technologies",
+          "https://www.linkedin.com/company/iclp-technologies",
+          "https://x.com/iclp_tech",
+          "https://www.youtube.com/@iclp_technologies"
         ],
         "areaServed": {
           "@type": "Place",
@@ -26512,7 +26451,7 @@
         },
         "offers": {
           "@type": "Offer",
-          "url": "https://iclptech.in/course/r12-2-oracle-order-management-training-in-chennai",
+          "url": "https://iclptech.in/courses/software-testing-quality-assurance/r12-2-oracle-order-management-training-in-chennai/",
           "price": "Contact for fees",
           "priceCurrency": "INR",
           "availability": "https://schema.org/InStock"
@@ -26770,7 +26709,7 @@
   ],
   "duration": "4-6 Weeks (Flexible Batches)",
   "skill_level": "Beginner to Advanced (ERP Knowledge Helpful)",
-  "image": "/CourseDetails/r12-2-oracle-order-management-training-in-chennai-fundamentals-certification.png",
+  "image": "/Logo.png",
   "placement_assurance": true,
   "projects": [
     "Order to Cash Lifecycle Implementation",
@@ -26809,10 +26748,10 @@
         "logo": "https://iclptech.in/favicon.png",
         "sameAs": [
           "https://www.instagram.com/iclp_technologies",
-          "https://facebook.com/iclp-technologies",
-          "http://linkedin.com/company/iclp-technologies",
-          "https://twitter.com/iclp_tech",
-          "https://youtube.com/@iclp_technologies"
+          "https://www.facebook.com/iclp-technologies",
+          "https://www.linkedin.com/company/iclp-technologies",
+          "https://x.com/iclp_tech",
+          "https://www.youtube.com/@iclp_technologies"
         ],
         "areaServed": {
           "@type": "Place",
@@ -26883,7 +26822,7 @@
         },
         "offers": {
           "@type": "Offer",
-          "url": "https://iclptech.in/course/mobile-app-development-training-in-chennai",
+          "url": "https://iclptech.in/courses/software-testing-quality-assurance/mobile-app-development-training-in-chennai/",
           "availability": "https://schema.org/InStock"
         },
         "aggregateRating": {
@@ -27136,7 +27075,7 @@
   ],
   "duration": "45 hours",
   "skill_level": "Beginner to Advanced",
-  "image": "/CourseDetails/mobile-app-development.png",
+  "image": "/Logo.png",
   "placement_assurance": true,
   "projects": [
     "E-commerce Mobile Application",
@@ -27162,10 +27101,10 @@
         "logo": "https://iclptech.in/favicon.png",
         "sameAs": [
           "https://www.instagram.com/iclp_technologies",
-          "https://facebook.com/iclp-technologies",
-          "http://linkedin.com/company/iclp-technologies",
-          "https://twitter.com/iclp_tech",
-          "https://youtube.com/@iclp_technologies"
+          "https://www.facebook.com/iclp-technologies",
+          "https://www.linkedin.com/company/iclp-technologies",
+          "https://x.com/iclp_tech",
+          "https://www.youtube.com/@iclp_technologies"
         ],
         "areaServed": {
           "@type": "Place",
@@ -27236,7 +27175,7 @@
         },
         "offers": {
           "@type": "Offer",
-          "url": "https://iclptech.in/course/hospital-administration-training-in-chennai",
+          "url": "https://iclptech.in/courses/software-testing-quality-assurance/hospital-administration-training-in-chennai/",
           "availability": "https://schema.org/InStock"
         },
         "aggregateRating": {
@@ -27515,7 +27454,7 @@
   ],
   "duration": "45 hours",
   "skill_level": "Beginner to Advanced",
-  "image": "/CourseDetails/hospital-administration.png",
+  "image": "/Logo.png",
   "placement_assurance": true,
   "projects": [
     "Hospital Operations Management Simulation",
@@ -27541,10 +27480,10 @@
         "logo": "https://iclptech.in/favicon.png",
         "sameAs": [
           "https://www.instagram.com/iclp_technologies",
-          "https://facebook.com/iclp-technologies",
-          "http://linkedin.com/company/iclp-technologies",
-          "https://twitter.com/iclp_tech",
-          "https://youtube.com/@iclp_technologies"
+          "https://www.facebook.com/iclp-technologies",
+          "https://www.linkedin.com/company/iclp-technologies",
+          "https://x.com/iclp_tech",
+          "https://www.youtube.com/@iclp_technologies"
         ],
         "areaServed": {
           "@type": "Place",
@@ -27615,7 +27554,7 @@
         },
         "offers": {
           "@type": "Offer",
-          "url": "https://iclptech.in/course/clinical-research-pharmacovigilance-training-in-chennai",
+          "url": "https://iclptech.in/courses/software-testing-quality-assurance/clinical-research-pharmacovigilance-training-in-chennai/",
           "availability": "https://schema.org/InStock"
         },
         "aggregateRating": {
@@ -27900,7 +27839,7 @@
   ],
   "duration": "45 hours",
   "skill_level": "Beginner to Advanced",
-  "image": "/CourseDetails/clinical-research-pharmacovigilance.png",
+  "image": "/Logo.png",
   "placement_assurance": true,
   "projects": [
     "Clinical Trial Protocol Development Project",
@@ -28166,7 +28105,7 @@
         },
         {
   "course_name": "Gen AI",
-  "image": "/gen-ai.jpeg",
+  "image": "/Logo.png",
   "path": "gen-ai-training-in-chennai",
   "name": "Gen AI Training in Chennai ",
   "canonical_url": "https://iclptech.in/courses/artificial-intelligence/gen-ai-training-in-chennai",
@@ -28181,10 +28120,10 @@
         "logo": "https://iclptech.in/favicon.png",
         "sameAs": [
           "https://www.instagram.com/iclp_technologies",
-          "https://facebook.com/iclp-technologies",
-          "http://linkedin.com/company/iclp-technologies",
-          "https://twitter.com/iclp_tech",
-          "https://youtube.com/@iclp_technologies"
+          "https://www.facebook.com/iclp-technologies",
+          "https://www.linkedin.com/company/iclp-technologies",
+          "https://x.com/iclp_tech",
+          "https://www.youtube.com/@iclp_technologies"
         ],
         "areaServed": {
           "@type": "Place",
@@ -28248,7 +28187,7 @@
         },
         "offers": {
           "@type": "Offer",
-          "url": "https://iclptech.in/courses/artificial-intelligence/gen-ai-training-in-chennai",
+          "url": "https://iclptech.in/courses/artificial-intelligence/gen-ai-training-in-chennai/",
           "availability": "https://schema.org/InStock"
         }
       },
@@ -28346,7 +28285,7 @@
             }
           }
         ],
-        "image": "/gen-ai.jpeg"
+        "image": "/Logo.png"
       }
     ]
   },
@@ -28524,7 +28463,7 @@
   ]
 },{
   "course_name": "Agentic AI",
-  "image": "/agentic-ai.jpeg",
+  "image": "/Logo.png",
   "path": "agentic-ai-training-in-chennai",
   "name": "Agentic AI Training in Chennai ",
   "canonical_url": "https://iclptech.in/courses/artificial-intelligence/agentic-ai-training-in-chennai",
@@ -28539,10 +28478,10 @@
         "logo": "https://iclptech.in/favicon.png",
         "sameAs": [
           "https://www.instagram.com/iclp_technologies",
-          "https://facebook.com/iclp-technologies",
-          "http://linkedin.com/company/iclp-technologies",
-          "https://twitter.com/iclp_tech",
-          "https://youtube.com/@iclp_technologies"
+          "https://www.facebook.com/iclp-technologies",
+          "https://www.linkedin.com/company/iclp-technologies",
+          "https://x.com/iclp_tech",
+          "https://www.youtube.com/@iclp_technologies"
         ],
         "areaServed": {
           "@type": "Place",
@@ -28606,7 +28545,7 @@
         },
         "offers": {
           "@type": "Offer",
-          "url": "https://iclptech.in/courses/artificial-intelligence/agentic-ai-training-in-chennai",
+          "url": "https://iclptech.in/courses/artificial-intelligence/agentic-ai-training-in-chennai/",
           "availability": "https://schema.org/InStock"
         }
       },
@@ -28704,7 +28643,7 @@
             }
           }
         ],
-        "image": "/agentic-ai.jpeg"
+        "image": "/Logo.png"
       }
     ]
   },
@@ -29092,7 +29031,7 @@
           ],
           "duration": "50 hours",
           "skill_level": "Beginner to Advanced",
-          "image": "/CourseDetails/business-analyst.png",
+          "image": "/Logo.png",
           "placement_assurance": true,
           "projects": [
             "Requirements Gathering and Documentation Project",
@@ -29227,189 +29166,268 @@
             "Image Recognition Model"
           ]
         },
-        {
-          "course_name": "Data Science",
-          "name":"Data Science Training in Chennai",
-          "path": "data-science-training-in-chennai",
-          "meta_title":"Data Science Training in Chennai",
-          "meta_description":"Start a data career with Data Science Training in Chennai covering Python, statistics, visualization, machine learning and analytical techniques.",
-          "description": "Master Data Science with AI & ML training at ICLP Technologies. Comprehensive program covering Python, data analysis, machine learning, SQL, visualization, and real-world projects with placement support.",
-          "career_benefits": {
-  "heading": "Career Benefits of <strong>Data Science Training</strong>",
-  "description": "Data Science is one of the most in-demand careers globally. Our comprehensive training program prepares you for high-paying roles in analytics, machine learning, and AI across industries.",
-  "points": [
-    "<strong>High Salary Potential:</strong> Data Scientists earn ₹6-25 LPA in India, with senior roles commanding ₹30+ LPA",
-    "<strong>Industry Demand:</strong> 97,000+ Data Science job openings in India with demand growing 45% annually",
-    "<strong>Career Flexibility:</strong> Work across healthcare, finance, e-commerce, tech, consulting, and more",
-    "<strong>Future-Proof Skills:</strong> AI and ML expertise ensures long-term career relevance and growth",
-    "<strong>Remote Work Opportunities:</strong> Data Science roles offer excellent work-from-home flexibility",
-    "<strong>Innovation & Impact:</strong> Solve real-world problems using data-driven insights and predictive models"
-  ]
-},
-"curriculum_overview": {
-  "heading": "Comprehensive Data Science Curriculum",
-  "intro": "Our 200+ hour program covers the complete Data Science ecosystem - from Python fundamentals to advanced machine learning, AI concepts, and real-world project deployment. Learn industry-standard tools like Python, SQL, Tableau, Power BI, and cloud platforms."
-},
-"track_overview_primary": {
-  "heading": "Core Data Science Track",
-  "description": "Master the foundational and advanced concepts of Data Science with hands-on practice:",
-  "topics": [
-    "<strong>Python Programming:</strong> NumPy, Pandas, data structures, and analytics libraries",
-    "<strong>Statistics & Probability:</strong> Hypothesis testing, distributions, regression analysis",
-    "<strong>Data Visualization:</strong> Matplotlib, Seaborn, Tableau, Power BI dashboards",
-    "<strong>SQL Mastery:</strong> Database management, complex queries, optimization techniques",
-    "<strong>Machine Learning:</strong> Supervised & unsupervised learning, model evaluation",
-    "<strong>Deep Learning Basics:</strong> Neural networks, NLP, and recommendation systems"
-  ]
-},
-"track_overview_secondary": {
-  "heading": "Advanced Analytics & Deployment Track",
-  "description": "Go beyond theory with practical implementation and industry-ready skills:",
-  "topics": [
-    "<strong>Real-Time Projects:</strong> Customer segmentation, sales forecasting, loan prediction",
-    "<strong>Business Intelligence:</strong> Creating interactive dashboards and reports",
-    "<strong>Model Deployment:</strong> Cloud integration and production-ready ML systems",
-    "<strong>Time Series Analysis:</strong> ARIMA models and forecasting techniques",
-    "<strong>AI Automation:</strong> Building intelligent decision-making systems",
-    "<strong>Career Preparation:</strong> Portfolio building, mock interviews, placement support"
-  ]
-},
-"certification_info": {
-  "heading": "Data Science Certification & Recognition",
-  "intro": "Earn an industry-recognized Data Science certification from ICLP Technologies that validates your expertise in Python, ML, AI, and analytics.",
-  "highlights": [
-    "<strong>ISO-Certified Training:</strong> Globally recognized certification enhancing your resume",
-    "<strong>Project Portfolio:</strong> Showcase 5+ real-world Data Science projects to employers",
-    "<strong>LinkedIn Endorsement:</strong> Add verified skills and certification to your profile",
-    "<strong>Lifetime Access:</strong> Course materials, updates, and community support forever",
-    "<strong>Interview Preparation:</strong> Mock interviews and technical assessment practice",
-    "<strong>Placement Assistance:</strong> 100% job support with resume building and referrals"
-  ]
-},
-"why_institute": {
-  "heading": "Why Choose ICLP Technologies for Data Science?",
-  "intro": "ICLP Technologies offers India's most comprehensive Data Science training with expert mentors, hands-on projects, and guaranteed placement support.",
-  "instructor_expertise": {
-    "heading": "Expert Industry Mentors",
-    "description": "Learn from Data Scientists with 10+ years of experience in top companies like Amazon, Microsoft, and Accenture. Get personalized guidance, doubt-clearing sessions, and industry insights throughout your learning journey."
-  },
-  "training_modes": {
-    "heading": "Flexible Learning Options",
-    "description": "Choose the training mode that fits your schedule and learning style:",
-    "options": [
-      "<strong>Classroom Training:</strong> Interactive sessions in Hyderabad with hands-on labs",
-      "<strong>Online Live Classes:</strong> Real-time instruction with screen sharing and Q&A",
-      "<strong>Self-Paced Learning:</strong> Recorded videos with lifetime access and support",
-      "<strong>Corporate Training:</strong> Customized programs for teams and organizations"
+       {
+  "course_name": "Data Science with Python",
+  "name": "Data Science with Python Training in Chennai",
+  "path": "data-science-training-in-chennai",
+  "image": "/Logo.png",
+  "canonical_url": "https://iclptech.in/courses/data-science-artificial-intelligence/data-science-training-in-chennai/",
+  "meta_title": "Data Science with Python Training in Chennai | ICLP",
+  "meta_description": "Join Data Science with Python Training in Chennai at ICLP Technologies. Learn Python, NumPy, Pandas, Machine Learning, data visualization and real-time projects.",
+  "description": "Are you interested in building a career in data science, analytics and machine learning? Join Data Science with Python Training in Chennai at ICLP Technologies and develop the technical skills required to work with real-world data. Our Data Science with Python Course is designed for fresh graduates, engineering students, working professionals, software developers and aspiring data scientists who want to understand how data is collected, processed, analyzed and transformed into meaningful business insights. Learn Python programming, data manipulation, statistical analysis, data visualization and machine learning through a structured learning approach. Explore popular Python libraries such as NumPy, Pandas, Matplotlib and Seaborn, and understand how these technologies are used in practical data science applications. Through hands-on exercises, practical assignments and industry-oriented project scenarios, you can develop the foundation required to work with data-driven applications. Whether you are searching for a Data Science Course in Chennai or Python for Data Science Training, ICLP Technologies helps you build practical knowledge with expert guidance. Start Learning Data Science Today!",
+  "career_benefits": {
+    "heading": "Why Learn Data Science with Python?",
+    "description": "<strong>Data science</strong> combines programming, mathematics, statistics and analytical techniques to extract useful information from large amounts of data. Organizations across industries use data science to understand customer behaviour, identify business trends, improve operational efficiency and support better decision-making. Python has become a popular programming language for data science because of its simple syntax, extensive libraries and capabilities for data processing, visualization and machine learning.",
+    "points": [
+      "<strong>Understand Data Analysis:</strong> Learn how to collect, organize, clean and analyze datasets using Python. Understand how to identify patterns, trends and relationships within data.",
+      "<strong>Develop Python Programming Skills:</strong> Build a strong foundation in Python programming, including variables, data structures, functions, loops, modules and object-oriented programming.",
+      "<strong>Work with Data Science Libraries:</strong> Explore Python libraries such as NumPy and Pandas for data manipulation, along with Matplotlib and Seaborn for data visualization.",
+      "<strong>Learn Statistical Analysis:</strong> Understand descriptive statistics, probability, distributions, correlation and other statistical concepts used in data analysis.",
+      "<strong>Explore Machine Learning:</strong> Learn the fundamentals of machine learning and understand how algorithms can identify patterns, make predictions and support automated decision-making.",
+      "<strong>Apply Data Science to Real-World Problems:</strong> Work with practical datasets and project scenarios to understand how data science techniques can be applied to business and industry challenges."
     ]
-  }
+  },
+  "curriculum_overview": {
+    "heading": "Comprehensive <strong>Data Science with Python Course Syllabus</strong>",
+    "intro": "Our <strong>Data Science with Python Training in Chennai</strong> covers programming fundamentals, data analysis, statistical concepts, visualization and machine learning. The curriculum is structured to help learners progress from Python basics to practical data science applications."
+  },
+  "track_overview_primary": {
+    "heading": "Python and <strong>Data Analysis</strong> Modules Covered",
+    "description": "We cover the programming and data analysis foundations of data science, including:",
+    "topics": [
+      "<strong>Python Programming Fundamentals:</strong> Variables, Data Types, Loops, Functions, Modules, Data Structures and Object-Oriented Programming",
+      "<strong>NumPy</strong> and <strong>Pandas:</strong> Arrays, Series, DataFrames, Data Cleaning, Grouping, Merging and Joining",
+      "<strong>Data Visualization:</strong> Matplotlib, Seaborn, Line Charts, Histograms, Scatter Plots, Heatmaps and Analytical Reports",
+      "<strong>Statistics and Probability:</strong> Descriptive Statistics, Probability Distributions, Sampling, Correlation and Hypothesis Testing"
+    ]
+  },
+  "track_overview_secondary": {
+    "heading": "Machine Learning and <strong>Advanced</strong> Modules Covered",
+    "description": "This section focuses on exploratory analysis, machine learning and practical projects:",
+    "topics": [
+      "<strong>Exploratory Data Analysis:</strong> Data Quality Assessment, Outlier Detection, Univariate, Bivariate and Multivariate Analysis",
+      "<strong>Machine Learning Fundamentals:</strong> Supervised and Unsupervised Learning, Regression, Decision Trees, Random Forest, K-Means and Model Evaluation",
+      "<strong>Advanced Data Science Concepts:</strong> Feature Engineering, Cross-Validation, Performance Metrics, Ensemble Learning, Deep Learning and NLP Introduction",
+      "<strong>Real-Time Data Science Projects</strong> using Python, Scikit-learn and Jupyter Notebook."
+    ]
+  },
+  "certification_info": {
+    "heading": "<strong>Data Science Certification</strong> and Career Preparation",
+    "intro": "Developing practical knowledge is important for building a career in data science. At ICLP Technologies, the training approach focuses on Python programming, analytical techniques, machine learning fundamentals and practical assignments.",
+    "highlights": [
+      "<strong>ICLP Course Completion Certificate:</strong> Learners who complete the applicable course requirements can receive an ICLP course completion certificate.",
+      "<strong>Additional Certifications:</strong> For candidates interested in additional industry certifications, preparation requirements depend on the certification provider and examination syllabus.",
+      "<strong>Project-Based Learning:</strong> Understand how Python, statistics, data visualization and machine learning work together to solve data-related problems through project exercises."
+    ]
+  },
+  "why_institute": {
+    "heading": "Why Choose <strong>ICLP Technologies</strong> for <strong>Data Science Training in Chennai</strong>?",
+    "intro": "Choosing a suitable training institute is an important step when starting your data science learning journey. ICLP Technologies focuses on structured technical learning, practical exercises and career-oriented guidance.",
+    "instructor_expertise": {
+      "heading": "Expert <strong>Trainer</strong> Guidance",
+      "description": "Get guidance from experienced trainers who help learners understand technical concepts and practical applications. Understand concepts through coding exercises, datasets, analytical tasks and project-based learning."
+    },
+    "training_modes": {
+      "heading": "Flexible <strong>Data Science Training</strong> Options (Online & Classroom)",
+      "description": "Explore suitable online and classroom learning schedules based on your requirements:",
+      "options": [
+        "<strong>Data Science Online Training:</strong> Learn Python programming and data science concepts through online learning sessions. Understand practical demonstrations, work with datasets and explore analytical techniques with trainer guidance.",
+        "<strong>Data Science Classroom Training:</strong> Learn through structured instructor-led sessions with opportunities to interact with trainers, understand programming concepts and clarify technical doubts."
+      ]
+    },
+    "placement_support": {
+      "heading": "<strong>Career Preparation</strong>",
+      "description": "Develop your professional profile through resume guidance, technical interview preparation and career assistance. Placement assistance does not guarantee employment."
+    }
+  },
+  "what_youll_learn": [
+    "Python Programming",
+    "Data Structures and Functions",
+    "NumPy and Pandas",
+    "Data Cleaning and Data Transformation",
+    "Exploratory Data Analysis",
+    "Statistical Analysis",
+    "Probability Fundamentals",
+    "Data Visualization",
+    "Matplotlib and Seaborn",
+    "Machine Learning Fundamentals",
+    "Regression and Classification",
+    "Clustering Techniques",
+    "Model Evaluation",
+    "Practical Data Science Projects",
+    "Analytical Problem-Solving"
+  ],
+  "syllabus": [
+    {
+      "module": "Introduction to Data Science",
+      "subtopics": [
+        "Introduction to Data Science",
+        "What Is Data Science?",
+        "Data Science Lifecycle",
+        "Data Collection and Data Processing",
+        "Structured and Unstructured Data",
+        "Data Science Applications",
+        "Understanding Business Problems",
+        "Introduction to Python for Data Science",
+        "Overview of Data Science Tools"
+      ]
+    },
+    {
+      "module": "Python Programming Fundamentals",
+      "subtopics": [
+        "Introduction to Python",
+        "Python Installation and Environment Setup",
+        "Variables and Data Types",
+        "Operators and Expressions",
+        "Conditional Statements",
+        "Loops and Iterations",
+        "Functions and Modules",
+        "Lists, Tuples, Sets and Dictionaries",
+        "String Manipulation",
+        "File Handling",
+        "Exception Handling",
+        "Object-Oriented Programming",
+        "Working with Python Packages"
+      ]
+    },
+    {
+      "module": "NumPy for Numerical Computing",
+      "subtopics": [
+        "Introduction to NumPy",
+        "NumPy Arrays",
+        "Array Creation and Manipulation",
+        "Array Indexing and Slicing",
+        "Mathematical Operations",
+        "Statistical Functions",
+        "Broadcasting",
+        "Matrix Operations",
+        "Data Transformation",
+        "Numerical Computation"
+      ]
+    },
+    {
+      "module": "Data Analysis Using Pandas",
+      "subtopics": [
+        "Introduction to Pandas",
+        "Series and DataFrames",
+        "Importing and Exporting Datasets",
+        "Reading CSV and Excel Files",
+        "Data Selection and Filtering",
+        "Data Cleaning",
+        "Handling Missing Values",
+        "Removing Duplicate Records",
+        "Data Transformation",
+        "Grouping and Aggregation",
+        "Merging and Joining DataFrames",
+        "Exploratory Data Analysis"
+      ]
+    },
+    {
+      "module": "Data Visualization with Python",
+      "subtopics": [
+        "Introduction to Data Visualization",
+        "Data Visualization Techniques",
+        "Matplotlib Fundamentals",
+        "Line Charts",
+        "Bar Charts",
+        "Pie Charts",
+        "Histograms",
+        "Scatter Plots",
+        "Seaborn Library",
+        "Heatmaps",
+        "Distribution Plots",
+        "Pair Plots",
+        "Visual Data Interpretation",
+        "Creating Analytical Reports"
+      ]
+    },
+    {
+      "module": "Statistics and Probability for Data Science",
+      "subtopics": [
+        "Introduction to Statistics",
+        "Descriptive Statistics",
+        "Mean, Median and Mode",
+        "Variance and Standard Deviation",
+        "Probability Fundamentals",
+        "Probability Distributions",
+        "Normal Distribution",
+        "Sampling Techniques",
+        "Correlation and Covariance",
+        "Hypothesis Testing",
+        "Statistical Interpretation",
+        "Practical Statistical Analysis"
+      ]
+    },
+    {
+      "module": "Exploratory Data Analysis (EDA)",
+      "subtopics": [
+        "Introduction to Exploratory Data Analysis",
+        "Understanding Dataset Structure",
+        "Data Quality Assessment",
+        "Data Cleaning Techniques",
+        "Identifying Missing Values",
+        "Outlier Detection",
+        "Univariate Analysis",
+        "Bivariate Analysis",
+        "Multivariate Analysis",
+        "Feature Relationships",
+        "Data Visualization",
+        "Extracting Business Insights"
+      ]
+    },
+    {
+      "module": "Machine Learning Fundamentals",
+      "subtopics": [
+        "Introduction to Machine Learning",
+        "Types of Machine Learning",
+        "Supervised Learning",
+        "Unsupervised Learning",
+        "Regression Algorithms",
+        "Linear Regression",
+        "Logistic Regression",
+        "Decision Trees",
+        "Random Forest",
+        "K-Nearest Neighbors",
+        "Clustering Techniques",
+        "K-Means Clustering",
+        "Model Training and Testing",
+        "Model Evaluation",
+        "Overfitting and Underfitting"
+      ]
+    },
+    {
+      "module": "Advanced Data Science Concepts",
+      "subtopics": [
+        "Feature Engineering",
+        "Feature Selection",
+        "Data Preprocessing",
+        "Model Optimization",
+        "Cross-Validation",
+        "Performance Metrics",
+        "Confusion Matrix",
+        "Precision and Recall",
+        "Introduction to Ensemble Learning",
+        "Introduction to Deep Learning",
+        "Introduction to Natural Language Processing",
+        "Model Interpretation"
+      ]
+    },
+    {
+      "module": "Real-Time Data Science Projects",
+      "subtopics": [
+        "Customer Segmentation Analysis",
+        "House Price Prediction",
+        "Sales Forecasting",
+        "Customer Churn Prediction",
+        "Exploratory Data Analysis",
+        "Employee Data Analysis",
+        "Product Recommendation Analysis",
+        "Business Performance Analysis",
+        "How Python, statistics, data visualization and machine learning work together to solve data-related problems"
+      ]
+    }
+  ]
 },
-          "what_youll_learn": [
-            "Python programming for Data Science",
-            "Data analysis & visualization with Pandas, NumPy, Power BI, Tableau",
-            "Machine Learning algorithms (regression, classification, clustering)",
-            "SQL for data management and extraction",
-            "Artificial Intelligence basics",
-            "Statistical analysis and predictive modeling",
-            "Business intelligence and real-time project implementation"
-          ],
-          "syllabus": [
-            {
-              "module": "Introduction to Data Science",
-              "subtopics": [
-                "Data Science lifecycle and fundamentals",
-                "Role of statistics, probability, and business intelligence",
-                "Overview of Python, SQL, ML, AI, and data visualization",
-                "Setting up development environment"
-              ]
-            },
-            {
-              "module": "Python Programming Fundamentals",
-              "subtopics": [
-                "Python basics for analytics and machine learning",
-                "Data structures, functions, and libraries",
-                "NumPy arrays and Pandas DataFrames",
-                "Data wrangling and exploratory data analysis"
-              ]
-            },
-            {
-              "module": "Data Analysis and Visualization",
-              "subtopics": [
-                "Data manipulation with Pandas and NumPy",
-                "Matplotlib, Seaborn, Tableau, Power BI",
-                "Data cleaning, transformation, and visualization techniques",
-                "Exploratory data analysis (EDA)"
-              ]
-            },
-            {
-              "module": "Statistics and Probability",
-              "subtopics": [
-                "Descriptive and inferential statistics",
-                "Hypothesis testing and distributions",
-                "Correlation, regression analysis",
-                "Statistical significance and A/B testing"
-              ]
-            },
-            {
-              "module": "SQL for Data Management",
-              "subtopics": [
-                "SQL queries for data extraction and management",
-                "Joins, subqueries, window functions",
-                "Database optimization and large dataset handling",
-                "Integration with Python"
-              ]
-            },
-            {
-              "module": "Machine Learning Fundamentals",
-              "subtopics": [
-                "Supervised learning: regression and classification",
-                "Unsupervised learning: clustering and dimensionality reduction",
-                "Decision trees, random forests, ensemble methods",
-                "Model evaluation, cross-validation, hyperparameter tuning"
-              ]
-            },
-            {
-              "module": "Advanced Machine Learning and AI",
-              "subtopics": [
-                "Time series forecasting and ARIMA",
-                "Natural Language Processing basics",
-                "Recommendation systems",
-                "Introduction to deep learning and neural networks",
-                "AI concepts for automation and decision-making"
-              ]
-            },
-            {
-              "module": "Real-Time Projects and Deployment",
-              "subtopics": [
-                "Customer segmentation analysis",
-                "Sales forecasting models",
-                "Loan approval prediction systems",
-                "Business intelligence dashboards",
-                "Model deployment and cloud integration"
-              ]
-            },
-            {
-              "module": "Career Preparation",
-              "subtopics": [
-                "Resume building and portfolio creation",
-                "Mock interviews and technical preparation",
-                "Placement assistance and industry trends",
-                "Soft skills for Data Science roles"
-              ]
-            }
-          ],
-          "duration": "6 months (200+ hours)",
-          "skill_level": "Beginner to Advanced",
-          "image": "/CourseDetails/data-science-2026.png",
-          "placement_assurance": true,
-          "projects": [
-            "Customer segmentation analysis",
-            "Sales forecasting models",
-            "Predictive analytics systems",
-            "Business intelligence dashboards",
-            "Loan approval prediction models"
-          ]
-        },
         {
   "course_name": "AWS DevOps",
   "name":"AWS DevOps Training in Chennai",
@@ -29589,7 +29607,7 @@
   ],
   "duration": "6 months (200+ hours)",
   "skill_level": "Beginner to Advanced",
-  "image": "/CourseDetails/aws-devops-2026.png",
+  "image": "/Logo.png",
   "placement_assurance": true,
   "projects": [
     "Automated CI/CD pipeline implementation",
@@ -29798,13 +29816,13 @@
         "@id": "https://iclptech.in/#organization",
         "name": "ICLP Technologies",
         "url": "https://iclptech.in",
-        "logo": "https://iclptech.in/images/logo.png",
+        "logo": "https://iclptech.in/Logo.png",
         "sameAs": [
           "https://www.instagram.com/iclp_technologies",
-          "https://facebook.com/iclp-technologies",
-          "http://linkedin.com/company/iclp-technologies",
-          "https://twitter.com/iclp_tech",
-          "https://youtube.com/@iclp_technologies"
+          "https://www.facebook.com/iclp-technologies",
+          "https://www.linkedin.com/company/iclp-technologies",
+          "https://x.com/iclp_tech",
+          "https://www.youtube.com/@iclp_technologies"
         ],
         "areaServed": {
           "@type": "Place",
@@ -29876,7 +29894,7 @@
         },
         "offers": {
           "@type": "Offer",
-          "url": "https://iclptech.in/course/certified-scrum-master-training-in-chennai",
+          "url": "https://iclptech.in/courses/data-science-artificial-intelligence/certified-scrum-master-training-in-chennai/",
           "price": "Contact for fees",
           "priceCurrency": "INR",
           "availability": "https://schema.org/InStock"
@@ -30107,7 +30125,7 @@
   ],
   "duration": "16 hours (2 days)",
   "skill_level": "Intermediate (No prerequisites)",
-  "image": "/CourseDetails/csm-training-chennai.png",
+  "image": "/Logo.png",
   "placement_assurance": true,
   "projects": [
     "Sprint Planning Simulation",
@@ -30135,10 +30153,10 @@
         "logo": "https://iclptech.in/favicon.png",
         "sameAs": [
           "https://www.instagram.com/iclp_technologies",
-          "https://facebook.com/iclp-technologies",
-          "http://linkedin.com/company/iclp-technologies",
-          "https://twitter.com/iclp_tech",
-          "https://youtube.com/@iclp_technologies"
+          "https://www.facebook.com/iclp-technologies",
+          "https://www.linkedin.com/company/iclp-technologies",
+          "https://x.com/iclp_tech",
+          "https://www.youtube.com/@iclp_technologies"
         ],
         "areaServed": {
           "@type": "Place",
@@ -30210,7 +30228,7 @@
         },
         "offers": {
           "@type": "Offer",
-          "url": "https://iclptech.in/course/artificial-intelligence-course-online-training-in-chennai/",
+          "url": "https://iclptech.in/courses/data-science-artificial-intelligence/artificial-intelligence-course-online-training-in-chennai/",
           "price": "Contact for fees",
           "priceCurrency": "INR",
           "availability": "https://schema.org/InStock"
@@ -30483,7 +30501,7 @@
   },
   "duration": "Practical, Structured Training Program",
   "skill_level": "Beginner to Advanced (No Professional Programming Experience Required)",
-  "image": "/CourseDetails/artificial-intelligence-course-online-training-in-chennai.png",
+  "image": "/Logo.png",
   "placement_assurance": true,
   "projects": [
     "Practical AI Project Development",
@@ -30717,7 +30735,7 @@
           ],
           "duration": "30–35 hours",
           "skill_level": "Intermediate",
-          "image": "https://example.com/alation-data-catalog-training-in-chennai.jpg",
+          "image": "/Logo.png",
           "placement_assurance": false,
           "projects": [
             "Implementing an enterprise data catalog in Alation",
@@ -30841,7 +30859,7 @@
           ],
           "duration": "30–35 hours",
           "skill_level": "Beginner",
-          "image": "https://example.com/programming-basics-course.jpg",
+          "image": "/Logo.png",
           "placement_assurance": false,
           "projects": [
             "Console-based calculator application",
@@ -30986,7 +31004,7 @@
           ],
           "duration": "35–40 hours",
           "skill_level": "Intermediate",
-          "image": "https://example.com/oops-concepts-course.jpg",
+          "image": "/Logo.png",
           "placement_assurance": false,
           "projects": [
             "Library management system using OOPS principles",
@@ -31237,7 +31255,7 @@
           ],
           "duration": "60–70 hours",
           "skill_level": "Beginner to Intermediate",
-          "image": "https://example.com/medical-coding-cpc-training-in-chennai.jpg",
+          "image": "/Logo.png",
           "placement_assurance": false,
           "projects": [
             "Complete 50+ real medical records coding exercises across specialties",
@@ -31500,7 +31518,7 @@
           ],
           "duration": "65–75 hours",
           "skill_level": "Beginner to Intermediate",
-          "image": "https://example.com/healthcare-analytics-training-in-chennai.jpg",
+          "image": "/Logo.png",
           "placement_assurance": false,
           "projects": [
             "Build a comprehensive hospital performance dashboard with key operational metrics",
@@ -31742,7 +31760,7 @@
           ],
           "duration": "70–80 hours",
           "skill_level": "Beginner to Intermediate",
-          "image": "https://example.com/food-technology-training-in-chennai.jpg",
+          "image": "/Logo.png",
           "placement_assurance": false,
           "projects": [
             "Develop a new functional food product from concept to prototype",
@@ -31937,7 +31955,7 @@
           ],
           "duration": "50–60 hours",
           "skill_level": "Intermediate to Advanced",
-          "image": "https://example.com/ai-for-automation-course.jpg",
+          "image": "/Logo.png",
           "placement_assurance": false,
           "projects": [
             "Build an intelligent invoice processing system with OCR and data extraction",
@@ -32163,7 +32181,7 @@
           ],
           "duration": "45–50 hours",
           "skill_level": "Beginner to Intermediate",
-          "image": "https://example.com/linux-certification-course.jpg",
+          "image": "/Logo.png",
           "placement_assurance": false,
           "projects": [
             "Set up and configure a complete Linux web server environment",
@@ -32369,7 +32387,7 @@
           ],
           "duration": "40–45 hours",
           "skill_level": "Intermediate",
-          "image": "https://example.com/api-testing-certification-course.jpg",
+          "image": "/Logo.png",
           "placement_assurance": false,
           "projects": [
             "Build complete WooCommerce API test automation suite",
@@ -32576,7 +32594,7 @@
           ],
           "duration": "50–60 hours",
           "skill_level": "Beginner to Advanced",
-          "image": "https://example.com/automation-testing-course.jpg",
+          "image": "/Logo.png",
           "placement_assurance": false,
           "projects": [
             "Build a complete Selenium automation framework with Page Object Model",
@@ -32909,7 +32927,7 @@
           ],
           "duration": "60–70 hours",
           "skill_level": "Intermediate to Advanced",
-          "image": "https://example.com/postgresql-admin-course.jpg",
+          "image": "/Logo.png",
           "placement_assurance": false,
           "projects": [
             "Set up a complete PostgreSQL cluster with streaming replication",
@@ -33094,7 +33112,7 @@
           ],
           "duration": "40–45 hours",
           "skill_level": "Beginner to Intermediate",
-          "image": "https://example.com/asp-net-course.jpg",
+          "image": "/Logo.png",
           "placement_assurance": false,
           "projects": [
             "Build a student management system with CRUD operations",
@@ -33272,7 +33290,7 @@
           ],
           "duration": "30–35 hours",
           "skill_level": "Beginner to Intermediate",
-          "image": "https://example.com/bootstrap-course.jpg",
+          "image": "/Logo.png",
           "placement_assurance": false,
           "projects": [
             "Build a fully responsive portfolio website with multiple pages",
@@ -33429,7 +33447,7 @@
           ],
           "duration": "45–50 hours",
           "skill_level": "Intermediate to Advanced",
-          "image": "https://example.com/databricks-spark-certification-course.jpg",
+          "image": "/Logo.png",
           "placement_assurance": false,
           "projects": [
             "Build a large-scale ETL pipeline processing millions of records",
@@ -33583,7 +33601,7 @@
           ],
           "duration": "40–45 hours",
           "skill_level": "Intermediate to Advanced",
-          "image": "https://example.com/snowflake-certification-course.jpg",
+          "image": "/Logo.png",
           "placement_assurance": false,
           "projects": [
             "Build a real-time data pipeline using Snowpipe and Streams",
@@ -33724,7 +33742,7 @@
           ],
           "duration": "30–40 hours",
           "skill_level": "Beginner",
-          "image": "https://example.com/digital-literacy-course.jpg",
+          "image": "/Logo.png",
           "placement_assurance": false,
           "projects": [
             "Complete a full digital workflow: search, document, email, and cloud share",
@@ -33889,7 +33907,7 @@
           ],
           "duration": "80–100 hours",
           "skill_level": "Intermediate to Advanced",
-          "image": "https://example.com/sap-fico-consultant-course.jpg",
+          "image": "/sap-fico.jpeg",
           "placement_assurance": true,
           "projects": [
             "Complete SAP FICO enterprise structure configuration project",
@@ -34046,7 +34064,7 @@
           ],
           "duration": "45–55 hours",
           "skill_level": "Beginner to Intermediate",
-          "image": "https://example.com/hr-analytics-course.jpg",
+          "image": "/Logo.png",
           "placement_assurance": true,
           "projects": [
             "Build comprehensive HR dashboard with attrition and recruitment analytics",
@@ -34170,7 +34188,7 @@
           ],
           "duration": "40–50 hours",
           "skill_level": "Intermediate",
-          "image": "https://example.com/data-steward-course.jpg",
+          "image": "/Logo.png",
           "placement_assurance": true,
           "projects": [
             "Design and implement a data quality monitoring dashboard",
@@ -34274,7 +34292,7 @@
           ],
           "duration": "60–80 hours",
           "skill_level": "Beginner to Intermediate",
-          "image": "https://example.com/mobile-development-course.jpg",
+          "image": "/Logo.png",
           "placement_assurance": true,
           "projects": [
             "Build a complete e-commerce mobile app with payment integration",
@@ -34420,7 +34438,7 @@
           ],
           "duration": "40–45 hours",
           "skill_level": "Beginner to Intermediate",
-          "image": "https://example.com/soft-tech-skills-training-in-chennai.jpg",
+          "image": "/Logo.png",
           "placement_assurance": true,
           "projects": [
             "Mock interview and feedback report",
@@ -34548,7 +34566,7 @@
           ],
           "duration": "50 hours",
           "skill_level": "Beginner to Intermediate",
-          "image": "https://example.com/basic-graphic-designing-course.jpg",
+          "image": "/Logo.png",
           "placement_assurance": true,
           "projects": [
             "Complete brand identity package with logo and style guide",
@@ -34680,7 +34698,7 @@
           ],
           "duration": "40 hours",
           "skill_level": "Beginner",
-          "image": "https://example.com/basic-web-designing-course.jpg",
+          "image": "/Logo.png",
           "placement_assurance": false,
           "projects": [
             "Responsive personal portfolio website",
@@ -34806,7 +34824,7 @@
           ],
           "duration": "25–30 hours",
           "skill_level": "Beginner",
-          "image": "https://example.com/internet-network-basics-course.jpg",
+          "image": "/Logo.png",
           "placement_assurance": false,
           "projects": [
             "Configuring a basic home Wi-Fi and LAN setup",
@@ -34935,7 +34953,7 @@
           ],
           "duration": "30 hours",
           "skill_level": "Beginner",
-          "image": "https://example.com/computer-fundamentals-course.jpg",
+          "image": "/Logo.png",
           "placement_assurance": false,
           "projects": [
             "Setting up and organizing a personal computer workspace",
@@ -35054,7 +35072,7 @@
           ],
           "duration": "40 hours",
           "skill_level": "Beginner to Intermediate",
-          "image": "https://example.com/tally-accounting-course.jpg",
+          "image": "/Logo.png",
           "placement_assurance": true,
           "projects": [
             "End-to-end accounting setup for a small business",
@@ -35662,7 +35680,7 @@
           "course_name": "Workday Integration Training",
           "name": "Workday Integration Training in Chennai",
           "path": "workday-integration-training-in-chennai",
-          "image": "/workday-integration-training-in-chennai.jpg",
+          "image": "/Logo.png",
         "meta_title": "Workday Integration Training in Chennai | Workday Integration Certification Course in Chennai",
           "meta_description": "Master Workday Integration with hands-on training. Learn EIB, Core Connectors, Studio, Calculated Fields, Business Processes and integration architecture.",
           "description": "Comprehensive hands-on Workday Integration training covering EIB, Workday Studio, Core Connectors, Calculated Fields, security groups, data loads, business process configuration and real-time HR transaction automation.",
@@ -35922,7 +35940,7 @@
           ],
           "duration": "50–70 hours",
           "skill_level": "Beginner to Advanced",
-          "image": "https://example.com/autocad-course.jpg",
+          "image": "/Logo.png",
           "placement_assurance": true,
           "projects": [
             "Complete 2D architectural floor plan with dimensions and plotting",
@@ -36058,7 +36076,7 @@
           ],
           "duration": "60–80 hours",
           "skill_level": "Intermediate to Advanced",
-          "image": "https://example.com/plc-scada-course.jpg",
+          "image": "/Logo.png",
           "placement_assurance": true,
           "projects": [
             "Complete PLC-SCADA system for water treatment plant automation",
@@ -36223,7 +36241,7 @@
           ],
           "duration": "35–45 hours",
           "skill_level": "Intermediate",
-          "image": "https://example.com/cyber-law-course.jpg",
+          "image": "/Logo.png",
           "placement_assurance": true,
           "projects": [
             "Cyber law compliance audit for a corporate organization",
@@ -36425,7 +36443,7 @@
           ],
           "duration": "60–75 hours",
           "skill_level": "Beginner to Intermediate",
-          "image": "https://example.com/hardware-networking-course.jpg",
+          "image": "/Logo.png",
           "placement_assurance": true,
           "projects": [
             "Complete PC assembly and hardware troubleshooting project",
@@ -36600,7 +36618,7 @@
           ],
           "duration": "40–50 hours",
           "skill_level": "Beginner to Intermediate",
-          "image": "https://example.com/tally-gst-course.jpg",
+          "image": "/Logo.png",
           "placement_assurance": true,
           "projects": [
             "Complete company setup with GST configuration and masters creation",
@@ -36765,7 +36783,7 @@
           ],
           "duration": "45–60 hours",
           "skill_level": "Beginner to Intermediate",
-          "image": "https://example.com/motion-graphics-course.jpg",
+          "image": "/Logo.png",
           "placement_assurance": true,
           "projects": [
             "Professional logo reveal and brand intro animation",
@@ -36930,7 +36948,7 @@
           ],
           "duration": "50–65 hours",
           "skill_level": "Beginner to Intermediate",
-          "image": "https://example.com/video-editing-course.jpg",
+          "image": "/Logo.png",
           "placement_assurance": true,
           "projects": [
             "Complete YouTube video editing project with motion graphics",
@@ -36944,7 +36962,7 @@
           "course_name": "Workday Payroll Training",
           "name": "Workday Payroll Training in Chennai",
           "path": "workday-payroll-training-in-chennai",
-          "image": "/workday-payroll-training-in-chennai.jpg",
+          "image": "/Logo.png",
           "meta_title": "Workday Payroll Training in Chennai",
           "meta_description": "Build payroll expertise with Workday Payroll Training in Chennai covering configuration, calculations, deductions, reporting and employee payments.",
           "description": "Complete Workday Payroll training covering payroll frameworks, period schedules, tax setup, payroll accounting, banking configuration, security, processing workflow and real-time payroll operations.",
@@ -37207,7 +37225,7 @@
           ],
           "duration": "40 hours",
           "skill_level": "Intermediate to Advanced",
-          "image": "/CourseDetails/workday-studio.png",
+          "image": "/Logo.png",
           "placement_assurance": true,
           "projects": [
             "CSV to XML Transformation Integration",
@@ -37447,7 +37465,7 @@
   ],
   "duration": "Flexible Batches",
   "skill_level": "Beginner to Advanced (No Coding Required)",
-  "image": "/CourseDetails/digital-marketing-online-training.png",
+  "image": "/Logo.png",
   "placement_assurance": true,
   "projects": [
     "SEO Optimization Project",
@@ -37471,10 +37489,10 @@
         "logo": "https://iclptech.in/favicon.png",
         "sameAs": [
           "https://www.instagram.com/iclp_technologies",
-          "https://facebook.com/iclp-technologies",
-          "http://linkedin.com/company/iclp-technologies",
-          "https://twitter.com/iclp_tech",
-          "https://youtube.com/@iclp_technologies"
+          "https://www.facebook.com/iclp-technologies",
+          "https://www.linkedin.com/company/iclp-technologies",
+          "https://x.com/iclp_tech",
+          "https://www.youtube.com/@iclp_technologies"
         ],
         "areaServed": {
           "@type": "Place",
@@ -37547,7 +37565,7 @@
         },
         "offers": {
           "@type": "Offer",
-          "url": "https://iclptech.in/course/digital-marketing-training-in-chennai/",
+          "url": "https://iclptech.in/courses/digital-marketing-business-tools/digital-marketing-training-in-chennai/",
           "price": "Contact for fees",
           "priceCurrency": "INR",
           "availability": "https://schema.org/InStock"
@@ -37656,10 +37674,10 @@
         "logo": "https://iclptech.in/assets/logo/logo2.png",
         "sameAs": [
           "https://www.instagram.com/iclp_technologies",
-          "https://facebook.com/iclp-technologies",
-          "http://linkedin.com/company/iclp-technologies",
-          "https://twitter.com/iclp_tech",
-          "https://youtube.com/@iclp_technologies"
+          "https://www.facebook.com/iclp-technologies",
+          "https://www.linkedin.com/company/iclp-technologies",
+          "https://x.com/iclp_tech",
+          "https://www.youtube.com/@iclp_technologies"
         ],
         "areaServed": {
           "@type": "Place",
@@ -37732,7 +37750,7 @@
         },
         "offers": {
           "@type": "Offer",
-          "url": "https://iclptech.in/courses/pega-training-in-chennai/",
+          "url": "https://iclptech.in/courses/digital-marketing-business-tools/pega-training-in-chennai/",
           "price": "Contact for fees",
           "priceCurrency": "INR",
           "availability": "https://schema.org/InStock"
@@ -37945,7 +37963,7 @@
   ],
   "duration": "Flexible Batches",
   "skill_level": "Beginner to Advanced",
-  "image": "/CourseDetails/pega-training-chennai.png",
+  "image": "/Logo.png",
   "placement_assurance": true,
   "projects": [
     "Pega Case Management Project",
@@ -38193,7 +38211,7 @@
   ],
   "duration": "4-8 Weeks (Flexible Batches)",
   "skill_level": "Beginner to Advanced (No Strict Prerequisites)",
-  "image": "/CourseDetails/pega-online-training-in-chennai.png",
+  "image": "/Logo.png",
   "placement_assurance": true,
   "projects": [
     "Pega Case Management Application",
@@ -38215,10 +38233,10 @@
         "logo": "https://iclptech.in/favicon.png",
         "sameAs": [
           "https://www.instagram.com/iclp_technologies",
-          "https://facebook.com/iclp-technologies",
-          "http://linkedin.com/company/iclp-technologies",
-          "https://twitter.com/iclp_tech",
-          "https://youtube.com/@iclp_technologies"
+          "https://www.facebook.com/iclp-technologies",
+          "https://www.linkedin.com/company/iclp-technologies",
+          "https://x.com/iclp_tech",
+          "https://www.youtube.com/@iclp_technologies"
         ],
         "areaServed": {
           "@type": "Place",
@@ -38287,7 +38305,7 @@
         },
         "offers": {
           "@type": "Offer",
-          "url": "https://iclptech.in/course/pega-online-training-in-chennai",
+          "url": "https://iclptech.in/courses/digital-marketing-business-tools/pega-online-training-in-chennai/",
           "price": "Contact for fees",
           "priceCurrency": "INR",
           "availability": "https://schema.org/InStock"
@@ -38388,10 +38406,10 @@
         "logo": "https://iclptech.in/assets/logo/logo2.png",
         "sameAs": [
           "https://www.instagram.com/iclp_technologies",
-          "https://facebook.com/iclp-technologies",
-          "http://linkedin.com/company/iclp-technologies",
-          "https://twitter.com/iclp_tech",
-          "https://youtube.com/@iclp_technologies"
+          "https://www.facebook.com/iclp-technologies",
+          "https://www.linkedin.com/company/iclp-technologies",
+          "https://x.com/iclp_tech",
+          "https://www.youtube.com/@iclp_technologies"
         ],
         "areaServed": {
           "@type": "Place",
@@ -38447,7 +38465,7 @@
         },
         "offers": {
           "@type": "Offer",
-          "url": "https://iclptech.in/courses/salesforce-developer-training-in-chennai/",
+          "url": "https://iclptech.in/courses/cloud-computing-devops/salesforce-developer-training-in-chennai/",
           "price": "Contact for fees",
           "priceCurrency": "INR",
           "availability": "https://schema.org/InStock"
@@ -38645,7 +38663,7 @@
   ],
   "duration": "Flexible Batches",
   "skill_level": "Beginner to Advanced",
-  "image": "/CourseDetails/salesforce-developer-training-in-chennai.png",
+  "image": "/Logo.png",
   "placement_assurance": true,
   "projects": [
     "Salesforce Apex Triggers and Class Development Project",
@@ -38715,10 +38733,10 @@
         "logo": "https://iclptech.in/favicon.png",
         "sameAs": [
           "https://www.instagram.com/iclp_technologies",
-          "https://facebook.com/iclp-technologies",
-          "http://linkedin.com/company/iclp-technologies",
-          "https://twitter.com/iclp_tech",
-          "https://youtube.com/@iclp_technologies"
+          "https://www.facebook.com/iclp-technologies",
+          "https://www.linkedin.com/company/iclp-technologies",
+          "https://x.com/iclp_tech",
+          "https://www.youtube.com/@iclp_technologies"
         ],
         "areaServed": {
           "@type": "Place",
@@ -38790,7 +38808,7 @@
         },
         "offers": {
           "@type": "Offer",
-          "url": "https://iclptech.in/course/ibm-cloud-online-training-in-chennai/",
+          "url": "https://iclptech.in/courses/digital-marketing-business-tools/ibm-cloud-online-training-in-chennai/",
           "price": "Contact for fees",
           "priceCurrency": "INR",
           "availability": "https://schema.org/InStock"
@@ -39113,7 +39131,7 @@
   },
   "duration": "Comprehensive 15-Module Training Program",
   "skill_level": "Beginner to Advanced (No Advanced Coding Knowledge Required)",
-  "image": "/CourseDetails/ibm-cloud-online-training-in-chennai.png",
+  "image": "/Logo.png",
   "placement_assurance": true,
   "projects": [
     "IBM Cloud VPC and Networking Setup",
@@ -39152,10 +39170,10 @@
         "logo": "https://iclptech.in/assets/logo/logo2.png",
         "sameAs": [
           "https://www.instagram.com/iclp_technologies",
-          "https://facebook.com/iclp-technologies",
-          "http://linkedin.com/company/iclp-technologies",
-          "https://twitter.com/iclp_tech",
-          "https://youtube.com/@iclp_technologies"
+          "https://www.facebook.com/iclp-technologies",
+          "https://www.linkedin.com/company/iclp-technologies",
+          "https://x.com/iclp_tech",
+          "https://www.youtube.com/@iclp_technologies"
         ],
         "areaServed": {
           "@type": "Place",
@@ -39507,7 +39525,7 @@
   ],
   "duration": "Flexible Batches",
   "skill_level": "Beginner to Advanced",
-  "image": "/CourseDetails/ibm-maximo-training.png",
+  "image": "/Logo.png",
   "placement_assurance": true,
   "projects": [
     "IBM Maximo Asset Lifecycle Management Project",
@@ -39853,7 +39871,7 @@
   ],
   "duration": "45 Days (100+ Hours) - Weekend/Weekday",
   "skill_level": "Beginner (No Coding Required)",
-  "image": "/CourseDetails/salesforce-admin-certification-india.png",
+  "image": "/Logo.png",
   "placement_assurance": true,
   "projects": [
     "End-to-end CRM implementation",
@@ -40000,7 +40018,7 @@
           ]
         },{
   "course_name": "PMP Certification",
-  "image": "/pmp-certification.jpeg",
+  "image": "/Logo.png",
   "path": "pmp-certification-training-in-chennai",
   "name": "PMP Certification Training in Chennai ",
   "canonical_url": "https://iclptech.in/courses/project-management/pmp-certification-training-in-chennai",
@@ -40015,10 +40033,10 @@
         "logo": "https://iclptech.in/favicon.png",
         "sameAs": [
           "https://www.instagram.com/iclp_technologies",
-          "https://facebook.com/iclp-technologies",
-          "http://linkedin.com/company/iclp-technologies",
-          "https://twitter.com/iclp_tech",
-          "https://youtube.com/@iclp_technologies"
+          "https://www.facebook.com/iclp-technologies",
+          "https://www.linkedin.com/company/iclp-technologies",
+          "https://x.com/iclp_tech",
+          "https://www.youtube.com/@iclp_technologies"
         ],
         "areaServed": {
           "@type": "Place",
@@ -40092,7 +40110,7 @@
         },
         "offers": {
           "@type": "Offer",
-          "url": "https://iclptech.in/courses/project-management/pmp-certification-training-in-chennai",
+          "url": "https://iclptech.in/courses/project-management/pmp-certification-training-in-chennai/",
           "availability": "https://schema.org/InStock"
         }
       },
@@ -40190,7 +40208,7 @@
             }
           }
         ],
-        "image": "/pmp-certification.jpeg"
+        "image": "/Logo.png"
       }
     ]
   },
@@ -41157,10 +41175,10 @@
         "logo": "https://iclptech.in/favicon.png",
         "sameAs": [
           "https://www.instagram.com/iclp_technologies",
-          "https://facebook.com/iclp-technologies",
-          "http://linkedin.com/company/iclp-technologies",
-          "https://twitter.com/iclp_tech",
-          "https://youtube.com/@iclp_technologies"
+          "https://www.facebook.com/iclp-technologies",
+          "https://www.linkedin.com/company/iclp-technologies",
+          "https://x.com/iclp_tech",
+          "https://www.youtube.com/@iclp_technologies"
         ],
         "areaServed": {
           "@type": "Place",
@@ -41595,7 +41613,7 @@
   },
   "duration": "Contact for Duration",
   "skill_level": "Beginner to Advanced (No Coding Knowledge Required)",
-  "image": "/CourseDetails/advanced-excel-with-ai-online-training-in-chennai.png",
+  "image": "/Logo.png",
   "placement_assurance": true,
   "projects": [
     "Sales Performance Analysis and Financial Reporting Projects",
@@ -42134,7 +42152,7 @@
         },
        {
   "course_name": "Informatica MDM",
-  "image": "/informatica-mdm.jpeg",
+  "image": "/Logo.png",
   "path": "informatica-mdm-training-in-chennai",
   "name": "Informatica MDM Training in Chennai ",
   "canonical_url": "https://iclptech.in/courses/data-management/informatica-mdm-training-in-chennai",
@@ -42149,10 +42167,10 @@
         "logo": "https://iclptech.in/favicon.png",
         "sameAs": [
           "https://www.instagram.com/iclp_technologies",
-          "https://facebook.com/iclp-technologies",
-          "http://linkedin.com/company/iclp-technologies",
-          "https://twitter.com/iclp_tech",
-          "https://youtube.com/@iclp_technologies"
+          "https://www.facebook.com/iclp-technologies",
+          "https://www.linkedin.com/company/iclp-technologies",
+          "https://x.com/iclp_tech",
+          "https://www.youtube.com/@iclp_technologies"
         ],
         "areaServed": {
           "@type": "Place",
@@ -42222,7 +42240,7 @@
         },
         "offers": {
           "@type": "Offer",
-          "url": "https://iclptech.in/courses/data-management/informatica-mdm-training-in-chennai",
+          "url": "https://iclptech.in/courses/data-management/informatica-mdm-training-in-chennai/",
           "availability": "https://schema.org/InStock"
         }
       },
@@ -42344,7 +42362,7 @@
             }
           }
         ],
-        "image": "/informatica-mdm.jpeg"
+        "image": "/Logo.png"
       }
     ]
   },
@@ -42683,10 +42701,10 @@
         "logo": "https://iclptech.in/favicon.png",
         "sameAs": [
           "https://www.instagram.com/iclp_technologies",
-          "https://facebook.com/iclp-technologies",
-          "http://linkedin.com/company/iclp-technologies",
-          "https://twitter.com/iclp_tech",
-          "https://youtube.com/@iclp_technologies"
+          "https://www.facebook.com/iclp-technologies",
+          "https://www.linkedin.com/company/iclp-technologies",
+          "https://x.com/iclp_tech",
+          "https://www.youtube.com/@iclp_technologies"
         ],
         "areaServed": {
           "@type": "Place",
@@ -43064,7 +43082,7 @@
   },
   "duration": "40+ Hours",
   "skill_level": "Beginner to Advanced (No Advanced Coding Knowledge Required)",
-  "image": "/CourseDetails/data-analytics-training-in-chennai.png",
+  "image": "/Logo.png",
   "placement_assurance": true,
   "projects": [
     "Practical Data Analysis Assignments",
@@ -43102,10 +43120,10 @@
         "logo": "https://iclptech.in/assets/logo/logo2.png",
         "sameAs": [
           "https://www.instagram.com/iclp_technologies",
-          "https://facebook.com/iclp-technologies",
-          "http://linkedin.com/company/iclp-technologies",
-          "https://twitter.com/iclp_tech",
-          "https://youtube.com/@iclp_technologies"
+          "https://www.facebook.com/iclp-technologies",
+          "https://www.linkedin.com/company/iclp-technologies",
+          "https://x.com/iclp_tech",
+          "https://www.youtube.com/@iclp_technologies"
         ],
         "areaServed": {
           "@type": "Place",
@@ -43154,7 +43172,7 @@
         "provider": {
           "@id": "https://iclptech.in/#organization"
         },
-        "url": "https://iclptech.in/course/collibra-training-in-chennai/",
+        "url": "https://iclptech.in/courses/data-integration/collibra-training-in-chennai/",
         "courseMode": [
           "Online",
           "Classroom"
@@ -43198,7 +43216,7 @@
         },
         "offers": {
           "@type": "Offer",
-          "url": "https://iclptech.in/course/collibra-training-in-chennai/",
+          "url": "https://iclptech.in/courses/data-integration/collibra-training-in-chennai/",
           "price": "Contact for fees",
           "priceCurrency": "INR",
           "availability": "https://schema.org/InStock"
@@ -43406,7 +43424,7 @@
   ],
   "duration": "4-8 Weeks (Flexible Batches)",
   "skill_level": "Beginner to Advanced",
-  "image": "/CourseDetails/collibra-training-chennai.png",
+  "image": "/Logo.png",
   "placement_assurance": true,
   "projects": [
     "Business Glossary Implementation Project",
@@ -43557,7 +43575,7 @@
           ],
           "duration": "40 hours",
           "skill_level": "Intermediate",
-          "image": "/CourseDetails/alation.png",
+          "image": "/Logo.png",
           "placement_assurance": true,
           "projects": [
             "Data Governance Implementation Project",
@@ -43574,7 +43592,7 @@
           "course_name": "Kofax TotalAgility Training",
           "name":"Kofax TotalAgility Training in Chennai",
           "path": "kofax-totalagility-training",
-          "image": "/kofax-courses.jpg",
+          "image": "/Logo.png",
           "meta_title": "Kofax TotalAgility Training in Chennai | Kofax Certification Course in Chennai",
           "meta_description": "Master Kofax TotalAgility with hands-on online training. Learn capture workflow, classification, extraction, forms, case management, and end-to-end automation.",
           "description": "Comprehensive training on Kofax TotalAgility covering installation, capture workflows, classification, extraction, forms, case-based processes, integration, mobile input, MFP setup and end-to-end automation.",
@@ -43907,7 +43925,7 @@
           ],
           "duration": "50 hours",
           "skill_level": "Beginner to Advanced",
-          "image": "/CourseDetails/teamcenter-plm.png",
+          "image": "/Logo.png",
           "placement_assurance": true,
           "projects": [
             "Item and BOM Creation Project",
@@ -44301,7 +44319,7 @@
           ],
           "duration": "40 hours",
           "skill_level": "Advanced",
-          "image": "/CourseDetails/ibm-datapower.png",
+          "image": "/Logo.png",
           "placement_assurance": true,
           "projects": [
             "Secure Gateway Implementation",
@@ -44324,10 +44342,10 @@
         "logo": "https://iclptech.in/favicon.png",
         "sameAs": [
           "https://www.instagram.com/iclp_technologies",
-          "https://facebook.com/iclp-technologies",
-          "http://linkedin.com/company/iclp-technologies",
-          "https://twitter.com/iclp_tech",
-          "https://youtube.com/@iclp_technologies"
+          "https://www.facebook.com/iclp-technologies",
+          "https://www.linkedin.com/company/iclp-technologies",
+          "https://x.com/iclp_tech",
+          "https://www.youtube.com/@iclp_technologies"
         ],
         "areaServed": {
           "@type": "Place",
@@ -44396,7 +44414,7 @@
         },
         "offers": {
           "@type": "Offer",
-          "url": "https://iclptech.in/courses/microsoft-dynamics-crm-online-training-in-chennai",
+          "url": "https://iclptech.in/courses/ibm/microsoft-dynamics-crm-online-training-in-chennai/",
           "availability": "https://schema.org/InStock"
         },
         "aggregateRating": {
@@ -44763,10 +44781,10 @@
         "logo": "https://iclptech.in/favicon.png",
         "sameAs": [
           "https://www.instagram.com/iclp_technologies",
-          "https://facebook.com/iclp-technologies",
-          "http://linkedin.com/company/iclp-technologies",
-          "https://twitter.com/iclp_tech",
-          "https://youtube.com/@iclp_technologies"
+          "https://www.facebook.com/iclp-technologies",
+          "https://www.linkedin.com/company/iclp-technologies",
+          "https://x.com/iclp_tech",
+          "https://www.youtube.com/@iclp_technologies"
         ],
         "areaServed": {
           "@type": "Place",
@@ -44837,7 +44855,7 @@
         },
         "offers": {
           "@type": "Offer",
-          "url": "https://iclptech.in/courses/chatgpt-online-course-training-in-chennai",
+          "url": "https://iclptech.in/courses/ibm/chatgpt-online-course-training-in-chennai/",
           "availability": "https://schema.org/InStock"
         },
         "aggregateRating": {
@@ -45452,7 +45470,7 @@
           ],
           "duration": "45 hours",
           "skill_level": "Intermediate",
-          "image": "/CourseDetails/ibm-cognos-training-in-chennai.png",
+          "image": "/Logo.png",
           "placement_assurance": true,
           "projects": [
             "Enterprise Reporting System",
@@ -45478,10 +45496,10 @@
         "logo": "https://iclptech.in/assets/logo/logo2.png",
         "sameAs": [
           "https://www.instagram.com/iclp_technologies",
-          "https://facebook.com/iclp-technologies",
-          "http://linkedin.com/company/iclp-technologies",
-          "https://twitter.com/iclp_tech",
-          "https://youtube.com/@iclp_technologies"
+          "https://www.facebook.com/iclp-technologies",
+          "https://www.linkedin.com/company/iclp-technologies",
+          "https://x.com/iclp_tech",
+          "https://www.youtube.com/@iclp_technologies"
         ],
         "areaServed": {
           "@type": "Place",
@@ -45839,7 +45857,7 @@
   ],
   "duration": "Flexible Batches",
   "skill_level": "Beginner to Advanced",
-  "image": "/power-bi-otf.jfif",
+  "image": "/power-bi-otf.jpg",
   "placement_assurance": true,
   "projects": [
     "Executive OTIF Dashboard",
@@ -45908,10 +45926,10 @@
         "logo": "https://iclptech.in/favicon.png",
         "sameAs": [
           "https://www.instagram.com/iclp_technologies",
-          "https://facebook.com/iclp-technologies",
-          "http://linkedin.com/company/iclp-technologies",
-          "https://twitter.com/iclp_tech",
-          "https://youtube.com/@iclp_technologies"
+          "https://www.facebook.com/iclp-technologies",
+          "https://www.linkedin.com/company/iclp-technologies",
+          "https://x.com/iclp_tech",
+          "https://www.youtube.com/@iclp_technologies"
         ],
         "areaServed": {
           "@type": "Place",
@@ -45979,7 +45997,7 @@
         },
         "offers": {
           "@type": "Offer",
-          "url": "https://iclptech.in/courses/power-bi-training-in-chennai",
+          "url": "https://iclptech.in/courses/ibm/power-bi-training-in-chennai/",
           "availability": "https://schema.org/InStock"
         },
         "aggregateRating": {
@@ -46342,10 +46360,10 @@
         "logo": "https://iclptech.in/favicon.png",
         "sameAs": [
           "https://www.instagram.com/iclp_technologies",
-          "https://facebook.com/iclp-technologies",
-          "http://linkedin.com/company/iclp-technologies",
-          "https://twitter.com/iclp_tech",
-          "https://youtube.com/@iclp_technologies"
+          "https://www.facebook.com/iclp-technologies",
+          "https://www.linkedin.com/company/iclp-technologies",
+          "https://x.com/iclp_tech",
+          "https://www.youtube.com/@iclp_technologies"
         ],
         "areaServed": {
           "@type": "Place",
@@ -46414,7 +46432,7 @@
         },
         "offers": {
           "@type": "Offer",
-          "url": "https://iclptech.in/courses/excel-macros-vba-online-training-in-chennai",
+          "url": "https://iclptech.in/courses/ibm/excel-macros-vba-online-training-in-chennai/",
           "availability": "https://schema.org/InStock"
         },
         "aggregateRating": {
@@ -46757,10 +46775,10 @@
         "logo": "https://iclptech.in/favicon.png",
         "sameAs": [
           "https://www.instagram.com/iclp_technologies",
-          "https://facebook.com/iclp-technologies",
-          "http://linkedin.com/company/iclp-technologies",
-          "https://twitter.com/iclp_tech",
-          "https://youtube.com/@iclp_technologies"
+          "https://www.facebook.com/iclp-technologies",
+          "https://www.linkedin.com/company/iclp-technologies",
+          "https://x.com/iclp_tech",
+          "https://www.youtube.com/@iclp_technologies"
         ],
         "areaServed": {
           "@type": "Place",
@@ -46825,7 +46843,7 @@
         },
         "offers": {
           "@type": "Offer",
-          "url": "https://iclptech.in/courses/mean-stack-training-in-chennnai",
+          "url": "https://iclptech.in/courses/ibm/mean-stack-training-in-chennnai/",
           "availability": "https://schema.org/InStock"
         },
         "aggregateRating": {
@@ -47153,10 +47171,10 @@
         "logo": "https://iclptech.in/favicon.png",
         "sameAs": [
           "https://www.instagram.com/iclp_technologies",
-          "https://facebook.com/iclp-technologies",
-          "http://linkedin.com/company/iclp-technologies",
-          "https://twitter.com/iclp_tech",
-          "https://youtube.com/@iclp_technologies"
+          "https://www.facebook.com/iclp-technologies",
+          "https://www.linkedin.com/company/iclp-technologies",
+          "https://x.com/iclp_tech",
+          "https://www.youtube.com/@iclp_technologies"
         ],
         "areaServed": {
           "@type": "Place",
@@ -47233,7 +47251,7 @@
         },
         "offers": {
           "@type": "Offer",
-          "url": "https://iclptech.in/courses/vue-js-training-in-chennai",
+          "url": "https://iclptech.in/courses/ibm/vue-js-training-in-chennai/",
           "availability": "https://schema.org/InStock"
         },
         "aggregateRating": {
@@ -47677,10 +47695,10 @@
         "logo": "https://iclptech.in/favicon.png",
         "sameAs": [
           "https://www.instagram.com/iclp_technologies",
-          "https://facebook.com/iclp-technologies",
-          "http://linkedin.com/company/iclp-technologies",
-          "https://twitter.com/iclp_tech",
-          "https://youtube.com/@iclp_technologies"
+          "https://www.facebook.com/iclp-technologies",
+          "https://www.linkedin.com/company/iclp-technologies",
+          "https://x.com/iclp_tech",
+          "https://www.youtube.com/@iclp_technologies"
         ],
         "areaServed": {
           "@type": "Place",
@@ -47746,7 +47764,7 @@
         },
         "offers": {
           "@type": "Offer",
-          "url": "https://iclptech.in/courses/microservices-training-in-chennai",
+          "url": "https://iclptech.in/courses/ibm/microservices-training-in-chennai/",
           "availability": "https://schema.org/InStock"
         },
         "aggregateRating": {
@@ -48062,10 +48080,10 @@
         "logo": "https://iclptech.in/favicon.png",
         "sameAs": [
           "https://www.instagram.com/iclp_technologies",
-          "https://facebook.com/iclp-technologies",
-          "http://linkedin.com/company/iclp-technologies",
-          "https://twitter.com/iclp_tech",
-          "https://youtube.com/@iclp_technologies"
+          "https://www.facebook.com/iclp-technologies",
+          "https://www.linkedin.com/company/iclp-technologies",
+          "https://x.com/iclp_tech",
+          "https://www.youtube.com/@iclp_technologies"
         ],
         "areaServed": {
           "@type": "Place",
@@ -48137,7 +48155,7 @@
         },
         "offers": {
           "@type": "Offer",
-          "url": "https://iclptech.in/courses/mongodb-online-training-in-chennai",
+          "url": "https://iclptech.in/courses/ibm/mongodb-online-training-in-chennai/",
           "availability": "https://schema.org/InStock"
         },
         "aggregateRating": {
@@ -48521,10 +48539,10 @@
         "logo": "https://iclptech.in/favicon.png",
         "sameAs": [
           "https://www.instagram.com/iclp_technologies",
-          "https://facebook.com/iclp-technologies",
-          "http://linkedin.com/company/iclp-technologies",
-          "https://twitter.com/iclp_tech",
-          "https://youtube.com/@iclp_technologies"
+          "https://www.facebook.com/iclp-technologies",
+          "https://www.linkedin.com/company/iclp-technologies",
+          "https://x.com/iclp_tech",
+          "https://www.youtube.com/@iclp_technologies"
         ],
         "areaServed": {
           "@type": "Place",
@@ -48588,7 +48606,7 @@
         },
         "offers": {
           "@type": "Offer",
-          "url": "https://iclptech.in/courses/mobile-testing-online-training-in-chennai",
+          "url": "https://iclptech.in/courses/ibm/mobile-testing-online-training-in-chennai/",
           "availability": "https://schema.org/InStock"
         },
         "aggregateRating": {
@@ -48892,10 +48910,10 @@
         "logo": "https://iclptech.in/favicon.png",
         "sameAs": [
           "https://www.instagram.com/iclp_technologies",
-          "https://facebook.com/iclp-technologies",
-          "http://linkedin.com/company/iclp-technologies",
-          "https://twitter.com/iclp_tech",
-          "https://youtube.com/@iclp_technologies"
+          "https://www.facebook.com/iclp-technologies",
+          "https://www.linkedin.com/company/iclp-technologies",
+          "https://x.com/iclp_tech",
+          "https://www.youtube.com/@iclp_technologies"
         ],
         "areaServed": {
           "@type": "Place",
@@ -48971,7 +48989,7 @@
         },
         "offers": {
           "@type": "Offer",
-          "url": "https://iclptech.in/courses/hadoop-online-training-in-chennai",
+          "url": "https://iclptech.in/courses/ibm/hadoop-online-training-in-chennai/",
           "availability": "https://schema.org/InStock"
         },
         "aggregateRating": {
@@ -49539,7 +49557,7 @@
           ],
           "duration": "25 hours",
           "skill_level": "Beginner",
-          "image": "/CourseDetails/ibm-watson.png",
+          "image": "/Logo.png",
           "placement_assurance": true,
           "projects": [
             "Predictive Analytics Dashboard",
@@ -49656,7 +49674,7 @@
           ],
           "duration": "35 hours",
           "skill_level": "Intermediate",
-          "image": "/CourseDetails/ibm-spss-training-in-chennai.png",
+          "image": "/Logo.png",
           "placement_assurance": true,
           "projects": [
             "Market Research Analysis",
@@ -49726,7 +49744,7 @@
           ],
           "duration": "30 hours",
           "skill_level": "Beginner",
-          "image": "/CourseDetails/ibm-cloud.png",
+          "image": "/Logo.png",
           "placement_assurance": true,
           "projects": [
             "Cloud Migration Strategy",
@@ -49787,7 +49805,7 @@
           ],
           "duration": "25 hours",
           "skill_level": "Intermediate",
-          "image": "/CourseDetails/ibm-bluemix-training-in-chennai.png",
+          "image": "/Logo.png",
           "placement_assurance": true,
           "projects": [
             "Cloud-Native Application",
@@ -49895,7 +49913,7 @@
           ],
           "duration": "40 hours",
           "skill_level": "Advanced",
-          "image": "/CourseDetails/ibm-qradar.png",
+          "image": "/Logo.png",
           "placement_assurance": true,
           "projects": [
             "SIEM Implementation",
@@ -50008,7 +50026,7 @@
           ],
           "duration": "35 hours",
           "skill_level": "Advanced",
-          "image": "/CourseDetails/ibm-bpm.png",
+          "image": "/Logo.png",
           "placement_assurance": true,
           "projects": [
             "Process Automation System",
@@ -50128,7 +50146,7 @@
           ],
           "duration": "30 hours",
           "skill_level": "Intermediate",
-          "image": "/CourseDetails/ibm-sterling-training-in-chennai.png",
+          "image": "/Logo.png",
           "placement_assurance": true,
           "projects": [
             "Enterprise Job Automation",
@@ -50137,7 +50155,7 @@
         },
      {
   "course_name": "WebSphere Application Server",
-  "image": "/websphere-application-server.jpeg",
+  "image": "/Logo.png",
   "path": "websphere-application-server-training-in-chennai",
   "name": "WebSphere Application Server Training in Chennai ",
   "canonical_url": "https://iclptech.in/courses/middleware/websphere-application-server-training-in-chennai",
@@ -50152,10 +50170,10 @@
         "logo": "https://iclptech.in/favicon.png",
         "sameAs": [
           "https://www.instagram.com/iclp_technologies",
-          "https://facebook.com/iclp-technologies",
-          "http://linkedin.com/company/iclp-technologies",
-          "https://twitter.com/iclp_tech",
-          "https://youtube.com/@iclp_technologies"
+          "https://www.facebook.com/iclp-technologies",
+          "https://www.linkedin.com/company/iclp-technologies",
+          "https://x.com/iclp_tech",
+          "https://www.youtube.com/@iclp_technologies"
         ],
         "areaServed": {
           "@type": "Place",
@@ -50226,7 +50244,7 @@
         },
         "offers": {
           "@type": "Offer",
-          "url": "https://iclptech.in/courses/middleware/websphere-application-server-training-in-chennai",
+          "url": "https://iclptech.in/courses/middleware/websphere-application-server-training-in-chennai/",
           "availability": "https://schema.org/InStock"
         },
         "aggregateRating": {
@@ -50329,7 +50347,7 @@
             }
           }
         ],
-        "image": "/websphere-application-server.jpeg"
+        "image": "/Logo.png"
       }
     ]
   },
@@ -50606,7 +50624,7 @@
   ]
 },{
   "course_name": "FinOps",
-  "image": "/finops.jpeg",
+  "image": "/Logo.png",
   "path": "finops-training-in-chennai",
   "name": "FinOps Training in Chennai ",
   "canonical_url": "https://iclptech.in/courses/cloud/finops-training-in-chennai",
@@ -50621,10 +50639,10 @@
         "logo": "https://iclptech.in/favicon.png",
         "sameAs": [
           "https://www.instagram.com/iclp_technologies",
-          "https://facebook.com/iclp-technologies",
-          "http://linkedin.com/company/iclp-technologies",
-          "https://twitter.com/iclp_tech",
-          "https://youtube.com/@iclp_technologies"
+          "https://www.facebook.com/iclp-technologies",
+          "https://www.linkedin.com/company/iclp-technologies",
+          "https://x.com/iclp_tech",
+          "https://www.youtube.com/@iclp_technologies"
         ],
         "areaServed": {
           "@type": "Place",
@@ -50697,7 +50715,7 @@
         },
         "offers": {
           "@type": "Offer",
-          "url": "https://iclptech.in/courses/cloud/finops-training-in-chennai",
+          "url": "https://iclptech.in/courses/cloud/finops-training-in-chennai/",
           "availability": "https://schema.org/InStock"
         },
         "aggregateRating": {
@@ -50800,7 +50818,7 @@
             }
           }
         ],
-        "image": "/finops.jpeg"
+        "image": "/Logo.png"
       }
     ]
   },
@@ -51357,7 +51375,7 @@
           ],
           "duration": "45 hours",
           "skill_level": "Advanced",
-          "image": "/CourseDetails/ibm-aix-training-in-chennai.png",
+          "image": "/Logo.png",
           "placement_assurance": true,
           "projects": [
             "Enterprise AIX Deployment",
@@ -51477,7 +51495,7 @@
           ],
           "duration": "30 hours",
           "skill_level": "Intermediate",
-          "image": "/CourseDetails/ibm-mainframe.png",
+          "image": "/Logo.png",
           "placement_assurance": true,
           "projects": [
             "Enterprise Batch Processing System",
@@ -51586,7 +51604,7 @@
           ],
           "duration": "35 hours",
           "skill_level": "Advanced",
-          "image": "/CourseDetails/ibm-tivoli-training-in-chennai.png",
+          "image": "/Logo.png",
           "placement_assurance": true,
           "projects": [
             "Enterprise Monitoring System",
@@ -51869,7 +51887,7 @@
         {
           "course_name": "AWS DevOps",
           "path": "aws-devops-training-in-chennai",
-          "image": "/aws-devops-courses.jpg",
+          "image": "/Logo.png",
           "canonical_url": "https://iclptech.in/courses/cloud-devops/aws-devops",
           "meta_title": "AWS DevOps Course Online | AWS DevOps Training | AWS DevOps Certification",
           "meta_description": "Master AWS DevOps with comprehensive training on AWS services, CI/CD, infrastructure automation, and cloud deployment strategies.",

@@ -687,7 +687,7 @@ const FreelanceTrainer = () => {
 
       await emailjs.send("service_9uysd3c", "template_luo4vus", templateParams);
       setFormData({ name: "", email: "", phone: "", location: "", languages: "", technologies: "", domainExperience: "", trainingExperience: "", availability: "", resumeLink: "" });
-      window.location.href = "/thank-you";
+      window.location.href = "/thank-you/";
     } catch (error) {
       console.error("Error sending email:", error);
       setSubmitStatus({

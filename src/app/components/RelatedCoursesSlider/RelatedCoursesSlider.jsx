@@ -60,7 +60,7 @@
 //       <section className="bt-courses-section">
 //         <div className="bt-section-header">
 //           <h2 className="bt-section-title">Our Courses</h2>
-//           <Link to="/courses" className="bt-view-all">View All</Link>
+//           <Link to="/courses/" className="bt-view-all">View All</Link>
 //         </div>
 
 //         <div className="bt-courses-filter">
@@ -314,7 +314,7 @@ const CourseListing = () => {
             </span>
           </h2>
           <Link 
-            href="/courses" 
+            href="/courses/" 
             className="px-6 py-2 bg-[#01377d] hover:bg-blue-600 text-white font-semibold rounded-lg transition-colors duration-300"
           >
             View All

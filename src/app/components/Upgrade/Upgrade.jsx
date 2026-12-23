@@ -60,7 +60,7 @@ const UpgradeCareer = () => {
 
             <div className="rounded-[36px] overflow-hidden shadow-2xl border-[3px] border-[#1e0f6e]/20">
               <img
-                src="/upgrade-carrer.jfif"
+                src="/upgrade-carrer.jpg"
                 alt="Upgrade Your Career"
                 className="w-full h-full object-cover"
               />

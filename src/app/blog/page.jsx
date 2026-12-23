@@ -81,7 +81,7 @@ export default function Blog() {
             {filtered.map((blog) => (
               <a
                 key={blog.id}
-                href={`/blog/${encodeURIComponent(blog.slug)}`}
+                href={`/blog/${encodeURIComponent(blog.slug)}/`}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="bg-white rounded-2xl border-2 border-slate-100 hover:border-blue-400 hover:shadow-xl transition-all cursor-pointer group flex flex-col overflow-hidden"

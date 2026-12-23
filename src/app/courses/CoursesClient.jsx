@@ -47,7 +47,7 @@ const TopCategories = ({ categories }) => {
   const pathname = usePathname();
 
   const handleSeeAllClick = () => {
-    router.push(`/courses`);
+    router.push(`/courses/`);
   };
 
 // ✅ assign the filter result to a variable first
@@ -107,7 +107,7 @@ const displayedCategories = isCoursesPage
             displayedCategories.map((category, index) => (
               <motion.a
                 key={index}
-                href={`/courses/${category.path}`}
+                href={`/courses/${category.path}/`}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="category-card"
