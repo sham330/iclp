@@ -295,10 +295,6 @@ const Contact = () => {
     setFormData({ ...formData, [e.target.name]: e.target.value });
   };
 
-  const handleWhatsAppClick = () => {
-    window.open("https://wa.me/8681026181", "_blank");
-  };
-
   const sendEmail = async (e) => {
     e.preventDefault();
     setIsSubmitting(true);
@@ -328,14 +324,6 @@ const Contact = () => {
   return (
     <div className="min-h-screen bg-white">
       <Head />
-
-      {/* WhatsApp Floating Button */}
-      <div
-        className="fixed bottom-6 right-6 z-50 bg-[#39FF14] hover:bg-[#2de000] p-4 rounded-full shadow-2xl cursor-pointer transition-all hover:scale-110 shadow-[#39FF14]/50"
-        onClick={handleWhatsAppClick}
-      >
-        <FaWhatsapp className="text-[#01377d] text-3xl" />
-      </div>
 
       {/* Hero Section */}
       <div className="bg-gradient-to-r from-[#01377d] to-[#014a9f] py-16">

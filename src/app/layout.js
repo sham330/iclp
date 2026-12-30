@@ -7,6 +7,7 @@ import Footer from "./components/Footer/footer";
 import AppBar from "./components/AppBar/appbar";
 import SnowfallEffect from "./SnowFall";
 import SantaCall from "./components/SantaCall/SantaCall";
+import FloatingContact from "./components/FloatingContact/FloatingContact";
 
 export const metadata = {
   metadataBase: new URL("https://iclptech.in"),
@@ -90,6 +91,7 @@ export default function RootLayout({ children }) {
         <Footer />
         <SnowfallEffect />
         <SantaCall />
+        <FloatingContact />
         <Script
           id="tawk-script"
           strategy="afterInteractive"

@@ -1,0 +1,23 @@
+CREATE TABLE IF NOT EXISTS enquiries (
+  id BIGINT GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
+  name TEXT NOT NULL,
+  email TEXT NOT NULL,
+  phone TEXT NOT NULL,
+  course TEXT NOT NULL,
+  qualification TEXT,
+  experience TEXT,
+  notes TEXT,
+  created_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
+);
+
+CREATE TABLE IF NOT EXISTS registrations (
+  id BIGINT GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
+  name TEXT NOT NULL,
+  email TEXT,
+  phone TEXT,
+  course TEXT NOT NULL,
+  state TEXT,
+  city TEXT,
+  contact TEXT,
+  created_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
+);

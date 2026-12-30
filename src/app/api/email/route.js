@@ -1,9 +1,9 @@
 import { NextResponse } from "next/server";
 import nodemailer from "nodemailer";
-import mysql from "mysql2/promise";
+import { getDb } from "@/lib/db";
 
 export async function POST(request) {
-  console.log("📥 API Hit: /api/register");
+  console.log("📥 API Hit: /api/email");
 
   try {
     const body = await request.json();
@@ -33,21 +33,15 @@ export async function POST(request) {
       return NextResponse.json({ message: "Invalid email format" }, { status: 400 });
     }
 
-    // ✅ Save to MySQL
+    // Save to Postgres (Neon)
+    let dbSaved = false;
     try {
-      const db = await mysql.createConnection({
-        host: process.env.DB_HOST,
-        user: process.env.DB_USER,
-        password: process.env.DB_PASS,
-        database: process.env.DB_NAME,
-        port: Number(process.env.DB_PORT) || 3306,
-      });
-      await db.execute(
+      await getDb().query(
         `INSERT INTO enquiries (name, email, phone, course, qualification, experience, notes, created_at)
-         VALUES (?, ?, ?, ?, ?, ?, ?, NOW())`,
+         VALUES ($1, $2, $3, $4, $5, $6, $7, NOW())`,
         [name, email, phone, course, qualification || null, experience || null, notes || null]
       );
-      await db.end();
+      dbSaved = true;
       console.log("✅ Saved to DB");
     } catch (dbErr) {
       console.error("⚠️ DB save failed (continuing):", dbErr.message);
@@ -76,8 +70,16 @@ export async function POST(request) {
     }
 
     if (!transporter) {
-      console.warn("⚠️ All email accounts failed — data already saved to DB");
-      return NextResponse.json({ success: true, message: "Enquiry received successfully" });
+      console.warn(`⚠️ All email accounts failed — database save ${dbSaved ? "succeeded" : "failed"}`);
+      return NextResponse.json(
+        {
+          success: dbSaved,
+          message: dbSaved
+            ? "Enquiry received successfully"
+            : "We could not save your enquiry. Please try again later.",
+        },
+        { status: dbSaved ? 200 : 503 }
+      );
     }
 
     // ✅ Email contents
